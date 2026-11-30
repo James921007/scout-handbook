@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="360" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="180" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#b45309">5. 藏信記號（含方向與步數）</text>
+  <!-- 信封 -->
+  <rect x="44" y="74" width="100" height="66" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="3.5"/>
+  <polyline points="44,74 94,112 144,74" fill="none" stroke="#b45309" stroke-width="3.5"/>
+  <!-- 箭頭 -->
+  <line x1="164" y1="107" x2="256" y2="107" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round"/>
+  <polyline points="236,92 260,107 236,122" fill="none" stroke="#1e293b" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 步數 -->
+  <text x="292" y="118" text-anchor="middle" font-size="34" font-weight="700" fill="#b45309">5</text>
+  <text x="180" y="176" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">沿箭頭方向走 5 步處藏有指示紙條</text>
+  <text x="180" y="200" text-anchor="middle" font-size="12.5" fill="#475569">（信件裝防水袋壓石防風，讀後依指示處理）</text>
+</svg>

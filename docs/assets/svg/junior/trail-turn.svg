@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="360" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="180" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">2. 向右轉 ／ 向左轉</text>
+  <!-- 左轉箭頭 -->
+  <polyline points="118,108 118,68 72,68" fill="none" stroke="#1d4ed8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="88,54 70,68 88,82" fill="none" stroke="#1d4ed8" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="95" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#1d4ed8">左轉</text>
+  <!-- 右轉箭頭 -->
+  <polyline points="242,108 242,68 288,68" fill="none" stroke="#166534" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="272,54 290,68 272,82" fill="none" stroke="#166534" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="265" y="128" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">右轉</text>
+  <!-- 石頭示意（小石放右側=右轉） -->
+  <ellipse cx="172" cy="156" rx="22" ry="12" fill="#94a3b8" stroke="#475569" stroke-width="2"/>
+  <ellipse cx="172" cy="142" rx="13" ry="8" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+  <circle cx="208" cy="158" r="8" fill="#64748b" stroke="#334155" stroke-width="2"/>
+  <text x="180" y="188" text-anchor="middle" font-size="13" fill="#475569">旁置小石在右＝右轉，在左＝左轉</text>
+  <text x="180" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">草束尖端彎向哪側即往該側轉</text>
+</svg>

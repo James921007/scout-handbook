@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="360" height="220" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="180" y="34" text-anchor="middle" font-size="18" font-weight="700" fill="#dc2626">6. 危險記號（請注意危險）</text>
+  <!-- 紅色驚嘆號三角形 -->
+  <polygon points="116,58 64,146 168,146" fill="#fef2f2" stroke="#dc2626" stroke-width="5" stroke-linejoin="round"/>
+  <line x1="116" y1="86" x2="116" y2="118" stroke="#dc2626" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="116" cy="133" r="4.5" fill="#dc2626"/>
+  <!-- 三石疊高 -->
+  <ellipse cx="250" cy="138" rx="32" ry="13" fill="#94a3b8" stroke="#475569" stroke-width="2.5"/>
+  <ellipse cx="250" cy="117" rx="23" ry="11" fill="#cbd5e1" stroke="#475569" stroke-width="2.5"/>
+  <ellipse cx="250" cy="98" rx="15" ry="9" fill="#e2e8f0" stroke="#475569" stroke-width="2.5"/>
+  <text x="180" y="178" text-anchor="middle" font-size="13" fill="#475569">野外常以「三顆石頭由大到小疊高」表示</text>
+  <text x="180" y="202" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">前方有懸崖、落石、蜂窩或毒蛇，務必減速警覺</text>
+</svg>

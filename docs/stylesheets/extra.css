@@ -40,10 +40,10 @@
   padding-left: 0.4rem;
 }
 
-/* ===== 圖片尺寸控制（避免過大佔滿螢幕，點擊仍可放大） ===== */
+/* ===== 圖片尺寸控制（照片限高防爆版；SVG 向量圖滿寬清晰不擠壓） ===== */
 figure {
-  margin: 1.1rem auto;
-  max-width: 760px;
+  margin: 1.15rem auto;
+  max-width: 100%;
   text-align: center;
   padding: 0.65rem;
   border-radius: 10px;
@@ -51,8 +51,8 @@ figure {
   border: 1px solid var(--md-default-fg-color--lightest);
 }
 
-/* 一般照片與繩結實拍限制最大寬高，保持視覺俐落 */
-figure img {
+/* 一般實拍照片與繩結圖限制最大寬高，保持視覺俐落 */
+figure img:not([src$=".svg"]) {
   display: block;
   margin: 0 auto;
   max-width: min(100%, 540px);
@@ -63,11 +63,33 @@ figure img {
   border-radius: 6px;
 }
 
-/* SVG 向量圖解允許稍寬以確保圖表文字清晰 */
+/* SVG 向量圖解滿寬呈現，不設限高避免多格圖被壓扁變小 */
 figure img[src$=".svg"] {
-  max-width: min(100%, 740px);
-  max-height: 440px;
-  width: auto;
+  display: block;
+  margin: 0 auto;
+  width: 100%;
+  max-width: 920px;
+  max-height: none;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* 單格圖卡網格（如追蹤記號 6 大獨立圖卡） */
+.diagram-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.4rem 0;
+}
+
+.diagram-grid figure {
+  margin: 0;
+  padding: 0.45rem;
+}
+
+.diagram-grid figure img[src$=".svg"] {
+  width: 100%;
+  max-width: 100%;
   height: auto;
 }
 
@@ -296,14 +318,20 @@ figcaption {
     margin: 0.85rem auto;
   }
 
-  figure img {
+  figure img:not([src$=".svg"]) {
     max-width: 100%;
     max-height: 240px;
   }
 
   figure img[src$=".svg"] {
+    width: 100%;
     max-width: 100%;
-    max-height: 300px;
+    max-height: none;
+  }
+
+  .diagram-grid {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
   }
 
   .badges-row {

@@ -9,10 +9,32 @@
 !!! quote "進程合格標準"
     1. 能在日常生活及活動中，應用下列各種記號：前進記號、止步記號、藏信記號、我已回記號、危險記號。
 
+<div class="diagram-grid" markdown>
 <figure markdown="span">
-  ![童軍追蹤記號一覽圖：前進、轉向、止步、我已回、藏信、危險記號與製作方式](../assets/svg/junior/trail-signs.svg)
-  <figcaption>圖 3-1：童軍常用追蹤記號及石頭、樹枝、草束製作法</figcaption>
+  ![前進記號](../assets/svg/junior/trail-forward.svg)
+  <figcaption>前進記號</figcaption>
 </figure>
+<figure markdown="span">
+  ![向右轉／向左轉記號](../assets/svg/junior/trail-turn.svg)
+  <figcaption>向右轉／向左轉記號</figcaption>
+</figure>
+<figure markdown="span">
+  ![止步記號（此路不通）](../assets/svg/junior/trail-stop.svg)
+  <figcaption>止步記號（此路不通）</figcaption>
+</figure>
+<figure markdown="span">
+  ![我已回記號](../assets/svg/junior/trail-gone-home.svg)
+  <figcaption>我已回記號</figcaption>
+</figure>
+<figure markdown="span">
+  ![藏信記號](../assets/svg/junior/trail-letter.svg)
+  <figcaption>藏信記號（含方向與步數）</figcaption>
+</figure>
+<figure markdown="span">
+  ![危險記號](../assets/svg/junior/trail-danger.svg)
+  <figcaption>危險記號</figcaption>
+</figure>
+</div>
 
 ### 常用追蹤記號對照表
 
@@ -39,12 +61,12 @@
 !!! quote "進程合格標準"
     2. 能辨認常用的手勢訊號、警笛訊號及營地訊號。
 
-<figure markdown="span">
-  ![常用集合手勢訊號與警笛長短音節奏圖解](../assets/svg/junior/hand-whistle-signals.svg)
-  <figcaption>圖 3-2：常用手勢隊形訊號與警笛長短音節奏一覽表</figcaption>
-</figure>
-
 ### (1) 常用手勢訊號（Hand Signals）
+
+<figure markdown="span">
+  ![常用集合與管制手勢訊號](../assets/svg/junior/hand-signals.svg)
+  <figcaption>圖 3-1：常用手勢隊形訊號（點擊可放大）</figcaption>
+</figure>
 
 當指揮者需要無聲指揮隊伍或環境吵雜時，透過明確的手臂動作下達隊形與管制指令：
 
@@ -60,6 +82,11 @@
 | **停止／立定** | 單手高舉過頭，掌心朝前（五指併攏）靜止不動。 | 行進中的隊伍立刻停止前進。 |
 
 ### (2) 常用警笛訊號（Whistle Signals）
+
+<figure markdown="span">
+  ![常用警笛長短音節奏圖解](../assets/svg/junior/whistle-signals.svg)
+  <figcaption>圖 3-2：常用警笛長短音節奏（點擊可放大）</figcaption>
+</figure>
 
 警笛訊號以「**長音（▬，約 1.5～2 秒）**」與「**短音（●，約 0.3 秒）**」的節奏組合傳遞命令：
 
