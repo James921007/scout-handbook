@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="840" height="320" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="839" height="319" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="840" height="46" fill="#9a3412" rx="12"/>
+  <rect x="0" y="32" width="840" height="14" fill="#9a3412"/>
+  <text x="420" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">刀、斧、鋸安全圈（無人區）與正確握背遞交法</text>
+
+  <!-- Left Panel: Safety Circle -->
+  <g transform="translate(16, 58)">
+    <rect width="412" height="248" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <text x="206" y="24" text-anchor="middle" fill="#9a3412" font-size="15" font-weight="700">一、360° 安全圈（Blood Circle 無人區）</text>
+
+    <!-- Top-down Safety Circle centered at (154, 134) -->
+    <text x="154" y="48" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">半徑＝手臂＋工具＋一步（無人區）</text>
+    <g transform="translate(154, 134)">
+      <!-- Danger zone circle -->
+      <circle cx="0" cy="0" r="74" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2" stroke-dasharray="7,4"/>
+      <circle cx="0" cy="0" r="42" fill="none" stroke="#fca5a5" stroke-width="1.2" stroke-dasharray="3,3"/>
+
+      <!-- Scout top-down shoulders & head -->
+      <ellipse cx="0" cy="0" rx="13" ry="20" fill="#1e40af"/>
+      <circle cx="0" cy="0" r="9.5" fill="#334155"/>
+      <!-- Extended arm + tool -->
+      <line x1="8" y1="-8" x2="42" y2="-8" stroke="#1e40af" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="42" y1="-8" x2="64" y2="-8" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+      <polygon points="62,-14 72,-8 62,-2" fill="#64748b"/>
+
+      <!-- Radius arrow -->
+      <line x1="0" y1="22" x2="71" y2="22" stroke="#b91c1c" stroke-width="2"/>
+      <polygon points="0,22 8,18 8,26" fill="#b91c1c"/>
+      <polygon points="73,22 65,18 65,26" fill="#b91c1c"/>
+      <text x="37" y="40" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">約 2 公尺</text>
+
+      <!-- Bystander safely outside circle -->
+      <g transform="translate(156, -12)">
+        <circle cx="0" cy="-16" r="10" fill="#16a34a"/>
+        <rect x="-10" y="-4" width="20" height="22" rx="6" fill="#22c55e"/>
+        <text x="0" y="38" text-anchor="middle" fill="#15803d" font-size="13.5" font-weight="700">✓ 夥伴站圈外</text>
+        <text x="0" y="57" text-anchor="middle" fill="#475569" font-size="13">嚴禁跨入安全圈</text>
+      </g>
+    </g>
+
+    <!-- Bottom warning inside left panel -->
+    <rect x="12" y="216" width="388" height="24" fill="#fff7ed" stroke="#fed7aa" rx="5"/>
+    <text x="206" y="232" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="700">※ 斧頭安全圈含頭頂上方 360°（防勾樹枝與帳繩）</text>
+  </g>
+
+  <!-- Right Panel: Safe Passing Method -->
+  <g transform="translate(440, 58)">
+    <rect width="384" height="248" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <text x="192" y="24" text-anchor="middle" fill="#9a3412" font-size="15" font-weight="700">二、正確握背遞交法（說「謝謝」才放手）</text>
+
+    <!-- Row 1: Straight Knife Passing -->
+    <g transform="translate(14, 38)">
+      <rect width="356" height="82" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+      <!-- Knife Graphic: spine pinched on left, handle pointing right -->
+      <g transform="translate(22, 42)">
+        <!-- Blade pointing left/downward edge -->
+        <path d="M56,-8 L10,-8 C4,-8 0,-4 4,4 L56,6 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.6"/>
+        <!-- Sharp edge highlighted in red at bottom -->
+        <line x1="6" y1="5" x2="54" y2="6" stroke="#dc2626" stroke-width="2"/>
+        <!-- Handle pointing right -->
+        <rect x="56" y="-9" width="52" height="16" rx="5" fill="#92400e" stroke="#451a03" stroke-width="1.5"/>
+        <!-- Giver pinch marker on spine -->
+        <circle cx="34" cy="-12" r="5" fill="#2563eb"/>
+        <text x="34" y="-22" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">捏刀背</text>
+        <text x="30" y="24" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="700">刃朝下</text>
+        <text x="82" y="-17" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">柄朝對方 →</text>
+      </g>
+      <!-- Text explanation -->
+      <text x="150" y="26" fill="#0f172a" font-size="14" font-weight="700">直刀／小刀遞交</text>
+      <text x="150" y="48" fill="#334155" font-size="13">捏住刀背、刃朝下，刀柄朝對方</text>
+      <text x="150" y="68" fill="#475569" font-size="13">折疊刀務必先「完全收合」再遞</text>
+    </g>
+
+    <!-- Row 2: Axe & Saw Passing -->
+    <g transform="translate(14, 128)">
+      <rect width="356" height="82" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+      <!-- Axe Graphic: grip metal head, edge facing out/left, handle toward receiver -->
+      <g transform="translate(22, 44)">
+        <!-- Axe Head -->
+        <path d="M16,-18 L48,-12 L48,10 L16,16 C10,6 10,-8 16,-18 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.6"/>
+        <!-- Sharp blade edge on far left -->
+        <path d="M15,-17 C10,-6 10,6 15,15" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+        <!-- Wooden Handle pointing right -->
+        <rect x="48" y="-6" width="60" height="11" rx="4" fill="#d97706" stroke="#78350f" stroke-width="1.5"/>
+        <!-- Hand grip marker on head -->
+        <circle cx="34" cy="-14" r="5" fill="#2563eb"/>
+        <text x="34" y="-24" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">握斧頭</text>
+        <text x="12" y="30" text-anchor="middle" fill="#dc2626" font-size="12" font-weight="700">刃朝外</text>
+        <text x="80" y="-14" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">柄朝對方 →</text>
+      </g>
+      <!-- Text explanation -->
+      <text x="150" y="26" fill="#0f172a" font-size="14" font-weight="700">手斧與鋸子遞交</text>
+      <text x="150" y="48" fill="#334155" font-size="13">單手握斧頭、刃朝外，斧柄遞出</text>
+      <text x="150" y="68" fill="#475569" font-size="13">折疊鋸收合鎖定；弓鋸握弓背遞</text>
+    </g>
+
+    <!-- Bottom rule -->
+    <rect x="14" y="216" width="356" height="24" fill="#fef2f2" stroke="#fecaca" rx="5"/>
+    <text x="192" y="232" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">鐵則：對方握穩並說「謝謝」後，交遞者才可鬆手！</text>
+  </g>
+</svg>

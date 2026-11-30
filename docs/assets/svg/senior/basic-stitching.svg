@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="860" height="320" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">簡易縫補四種基本針法（平針・回針・藏針・縫鈕扣）</text>
+
+  <!-- ==================== 1. 平針縫 ==================== -->
+  <rect x="20" y="48" width="194" height="256" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="32" y="58" width="170" height="26" rx="13" fill="#0f766e"/>
+  <text x="117" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">① 平針縫（疏縫）</text>
+
+  <!-- 布料與平針示意 -->
+  <rect x="34" y="96" width="166" height="114" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <!-- 縫線（正反面虛線交替） -->
+  <line x1="48" y1="152" x2="74" y2="152" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="74" y1="152" x2="96" y2="152" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,3" opacity="0.5"/>
+  <line x1="96" y1="152" x2="122" y2="152" stroke="#dc2626" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="122" y1="152" x2="144" y2="152" stroke="#dc2626" stroke-width="1.8" stroke-dasharray="3,3" opacity="0.5"/>
+  <!-- 縫針穿出 -->
+  <line x1="142" y1="154" x2="180" y2="132" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="178" cy="133" r="2" fill="#f8fafc"/>
+  <!-- 進針編號 -->
+  <text x="48" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">出</text>
+  <text x="74" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">入</text>
+  <text x="96" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">出</text>
+  <text x="122" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">入</text>
+  <text x="117" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">等距上下穿梭</text>
+
+  <text x="34" y="234" font-size="13" font-weight="700" fill="#1e293b">• 速度最快、操作簡單</text>
+  <text x="34" y="256" font-size="13" fill="#334155">• 適合薄布臨時修補、</text>
+  <text x="34" y="276" font-size="13" fill="#334155">  布邊固定與定位疏縫</text>
+
+  <!-- ==================== 2. 回針縫 ==================== -->
+  <rect x="229" y="48" width="194" height="256" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="241" y="58" width="170" height="26" rx="13" fill="#b91c1c"/>
+  <text x="326" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">② 回針縫（最牢固）</text>
+
+  <!-- 布料與回針示意 -->
+  <rect x="243" y="96" width="166" height="114" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.2"/>
+  <!-- 連續實線 -->
+  <line x1="256" y1="154" x2="342" y2="154" stroke="#dc2626" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- 退回前孔箭頭弧線 -->
+  <path d="M368,150 Q355,126 344,148" fill="none" stroke="#1d4ed8" stroke-width="2.2"/>
+  <polygon points="341,143 343,152 349,146" fill="#1d4ed8"/>
+  <!-- 背面往前跨步虛線 -->
+  <path d="M342,158 Q364,178 390,158" fill="none" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="3,2"/>
+  <!-- 針孔標記 -->
+  <g fill="#78350f">
+    <circle cx="284" cy="154" r="2.8"/><circle cx="312" cy="154" r="2.8"/>
+    <circle cx="342" cy="154" r="3.2"/><circle cx="368" cy="154" r="3.2"/>
+  </g>
+  <text x="355" y="122" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">退回前孔</text>
+  <text x="326" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">正面呈連續實線</text>
+
+  <text x="243" y="234" font-size="13" font-weight="700" fill="#1e293b">• 強度媲美縫紉機</text>
+  <text x="243" y="256" font-size="13" fill="#334155">• 適合褲檔、肩線、</text>
+  <text x="243" y="276" font-size="13" fill="#334155">  背包背帶等高受力處</text>
+
+  <!-- ==================== 3. 藏針縫 ==================== -->
+  <rect x="438" y="48" width="194" height="256" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="450" y="58" width="170" height="26" rx="13" fill="#7e22ce"/>
+  <text x="535" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">③ 藏針縫（階梯縫）</text>
+
+  <!-- 兩片相對折邊布料 -->
+  <rect x="452" y="96" width="166" height="114" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2"/>
+  <!-- 上下兩塊布的折邊 -->
+  <rect x="462" y="106" width="146" height="32" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="462" y="156" width="146" height="32" rx="4" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+  <!-- 階梯狀縫線在兩側摺痕內輪流水平挑針 -->
+  <polyline points="476,138 496,138 496,156 516,156 516,138 536,138 536,156 556,156 556,138 576,138 576,156 594,156" fill="none" stroke="#9333ea" stroke-width="2.6" stroke-linejoin="round"/>
+  <text x="535" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">上布折邊</text>
+  <text x="535" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">下布折邊</text>
+  <text x="535" y="203" text-anchor="middle" font-size="12" font-weight="700" fill="#7e22ce">拉緊線頭即可隱藏線跡</text>
+
+  <text x="452" y="234" font-size="13" font-weight="700" fill="#1e293b">• 兩側摺痕輪流水平挑針</text>
+  <text x="452" y="256" font-size="13" fill="#334155">• 拉緊後外觀完全不露線</text>
+  <text x="452" y="276" font-size="13" fill="#334155">• 適合外套破口、抱枕收口</text>
+
+  <!-- ==================== 4. 縫四孔鈕扣（留線腳） ==================== -->
+  <rect x="647" y="48" width="193" height="256" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="659" y="58" width="169" height="26" rx="13" fill="#1d4ed8"/>
+  <text x="743" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">④ 四孔鈕扣（留線腳）</text>
+
+  <!-- 上圖：墊牙籤交叉縫 -->
+  <rect x="661" y="96" width="165" height="114" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2"/>
+  <!-- 鈕扣俯視（左） -->
+  <circle cx="702" cy="134" r="24" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <circle cx="695" cy="127" r="2.6" fill="#78350f"/>
+  <circle cx="709" cy="127" r="2.6" fill="#78350f"/>
+  <circle cx="695" cy="141" r="2.6" fill="#78350f"/>
+  <circle cx="709" cy="141" r="2.6" fill="#78350f"/>
+  <!-- 墊一根牙籤 -->
+  <line x1="672" y1="134" x2="732" y2="134" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+  <!-- 交叉縫線 -->
+  <line x1="695" y1="127" x2="709" y2="141" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="709" y1="127" x2="695" y2="141" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="702" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">1. 墊牙籤縫</text>
+
+  <!-- 鈕扣側視：抽出牙籤纏線腳（右） -->
+  <!-- 布料 -->
+  <rect x="752" y="152" width="62" height="8" rx="2" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+  <!-- 線腳纏繞 3~4 圈 -->
+  <rect x="778" y="132" width="10" height="20" fill="#dc2626"/>
+  <line x1="775" y1="138" x2="791" y2="138" stroke="#991b1b" stroke-width="2"/>
+  <line x1="775" y1="143" x2="791" y2="143" stroke="#991b1b" stroke-width="2"/>
+  <line x1="775" y1="148" x2="791" y2="148" stroke="#991b1b" stroke-width="2"/>
+  <!-- 鈕扣側面 -->
+  <rect x="760" y="122" width="46" height="10" rx="4" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+  <text x="783" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">2. 繞出線腳</text>
+  <text x="743" y="200" text-anchor="middle" font-size="11" fill="#0369a1">線腳讓厚布扣眼更好扣！</text>
+
+  <text x="661" y="234" font-size="13" font-weight="700" fill="#1e293b">• 墊牙籤交叉縫 4～6 趟</text>
+  <text x="661" y="256" font-size="13" fill="#334155">• 抽牙籤、底部繞 3～4 圈</text>
+  <text x="661" y="276" font-size="13" fill="#334155">• 穿回布背面打結收尾</text>
+</svg>

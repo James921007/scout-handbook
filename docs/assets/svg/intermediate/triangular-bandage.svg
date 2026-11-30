@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="860" height="340" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="859" height="339" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="860" height="46" fill="#0f766e" rx="12"/>
+  <rect x="0" y="32" width="860" height="14" fill="#0f766e"/>
+  <text x="430" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">三角巾與彈性繃帶四大部位包紮圖解</text>
+
+  <!-- Card 1: 頭部帽式包紮 -->
+  <g transform="translate(16, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#e0f2fe" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#e0f2fe"/>
+    <text x="99" y="22" text-anchor="middle" fill="#0c4a6e" font-size="15" font-weight="700">1. 頭部帽式包紮</text>
+
+    <!-- Head Illustration -->
+    <g transform="translate(99, 102)">
+      <!-- Neck & Face -->
+      <rect x="-12" y="28" width="24" height="18" fill="#fed7aa" stroke="#9a3412" stroke-width="1.4"/>
+      <ellipse cx="0" cy="4" rx="28" ry="34" fill="#fed7aa" stroke="#9a3412" stroke-width="1.6"/>
+      <!-- Eyes & Neutral expression -->
+      <circle cx="-9" cy="6" r="2.2" fill="#334155"/>
+      <circle cx="9" cy="6" r="2.2" fill="#334155"/>
+      <path d="M-6,20 Q0,23 6,20" fill="none" stroke="#7c2d12" stroke-width="1.5"/>
+      <!-- Triangular Cap Bandage -->
+      <path d="M-30,-4 C-30,-38 30,-38 30,-4 Z" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <!-- Folded brow hem -->
+      <path d="M-30,-4 Q0,-10 30,-4 L29,-14 Q0,-19 -29,-14 Z" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <!-- Flat knot at forehead -->
+      <circle cx="0" cy="-11" r="5" fill="#0284c7"/>
+      <line x1="-12" y1="-13" x2="12" y2="-9" stroke="#0369a1" stroke-width="2.5" stroke-linecap="round"/>
+      <text x="48" y="-12" text-anchor="middle" fill="#0369a1" font-size="12.5" font-weight="700">平結</text>
+    </g>
+
+    <line x1="14" y1="162" x2="184" y2="162" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="185" text-anchor="middle" fill="#1e293b" font-size="13.5" font-weight="700">底邊反摺置前額眉上</text>
+    <text x="99" y="207" text-anchor="middle" fill="#475569" font-size="13">後腦交叉繞回前額平結</text>
+    <text x="99" y="226" text-anchor="middle" fill="#475569" font-size="13">後方頂角上摺塞入固定</text>
+  </g>
+
+  <!-- Card 2: 手掌包紮 -->
+  <g transform="translate(226, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#e0f2fe" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#e0f2fe"/>
+    <text x="99" y="22" text-anchor="middle" fill="#0c4a6e" font-size="15" font-weight="700">2. 手掌包紮（三角巾）</text>
+
+    <!-- Hand Wrapped Illustration -->
+    <g transform="translate(99, 108)">
+      <!-- Forearm -->
+      <rect x="-15" y="16" width="30" height="28" rx="4" fill="#fed7aa" stroke="#9a3412" stroke-width="1.5"/>
+      <!-- Hand inside bandage -->
+      <path d="M-24,14 C-26,-20 -12,-34 0,-34 C12,-34 26,-20 24,14 Z" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+      <!-- Crossed diagonal wrap lines -->
+      <path d="M-22,2 L20,18 M22,2 L-20,18" stroke="#0284c7" stroke-width="2"/>
+      <!-- Wrist wrap band -->
+      <rect x="-18" y="15" width="36" height="14" rx="3" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+      <!-- Flat knot on wrist -->
+      <circle cx="0" cy="22" r="4.5" fill="#0284c7"/>
+      <text x="52" y="26" text-anchor="middle" fill="#0369a1" font-size="12.5" font-weight="700">腕背平結</text>
+      <text x="0" y="-44" text-anchor="middle" fill="#0c4a6e" font-size="12.5" font-weight="700">頂角反摺蓋住手背</text>
+    </g>
+
+    <line x1="14" y1="162" x2="184" y2="162" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="185" text-anchor="middle" fill="#1e293b" font-size="13.5" font-weight="700">手置巾上、指尖朝頂角</text>
+    <text x="99" y="207" text-anchor="middle" fill="#475569" font-size="13">頂角反摺完全覆蓋手背</text>
+    <text x="99" y="226" text-anchor="middle" fill="#475569" font-size="13">兩底角繞腕打平結固定</text>
+  </g>
+
+  <!-- Card 3: 膝／足踝八字包紮 -->
+  <g transform="translate(436, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#e0f2fe" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#e0f2fe"/>
+    <text x="99" y="22" text-anchor="middle" fill="#0c4a6e" font-size="15" font-weight="700">3. 膝／足踝八字包紮</text>
+
+    <!-- Ankle Figure-8 Illustration -->
+    <g transform="translate(94, 100)">
+      <!-- Lower leg & Foot at 90 degrees -->
+      <path d="M-24,-46 L2,-46 L4,14 L46,24 C54,26 54,40 42,40 L-16,40 C-26,40 -26,28 -24,14 Z" fill="#fed7aa" stroke="#9a3412" stroke-width="1.6" stroke-linejoin="round"/>
+      <!-- Figure-8 Elastic Bandage Wraps -->
+      <rect x="-25" y="-22" width="29" height="16" rx="2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+      <polygon points="-24,-6 4,-2 32,20 26,38 -20,12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <polygon points="4,-12 -24,6 10,38 24,34 4,2" fill="#ffffff" stroke="#0284c7" stroke-width="1.6" fill-opacity="0.9"/>
+      <!-- Exposed toes label -->
+      <text x="58" y="14" text-anchor="middle" fill="#dc2626" font-size="12.5" font-weight="700">露腳趾</text>
+      <path d="M52,18 L46,27" stroke="#dc2626" stroke-width="1.5"/>
+      <text x="-48" y="-6" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="700">8 字</text>
+      <text x="-48" y="12" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="700">交錯</text>
+    </g>
+
+    <line x1="14" y1="162" x2="184" y2="162" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="185" text-anchor="middle" fill="#1e293b" font-size="13.5" font-weight="700">膝微彎／足踝維持 90°</text>
+    <text x="99" y="207" text-anchor="middle" fill="#475569" font-size="13">遠心向近心呈 8 字纏繞</text>
+    <text x="99" y="226" text-anchor="middle" fill="#475569" font-size="13">露出腳趾觀察末梢循環</text>
+  </g>
+
+  <!-- Card 4: 手臂懸掛三角巾 -->
+  <g transform="translate(646, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#e0f2fe" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#e0f2fe"/>
+    <text x="99" y="22" text-anchor="middle" fill="#0c4a6e" font-size="15" font-weight="700">4. 手臂懸掛三角巾</text>
+
+    <!-- Arm Sling Illustration -->
+    <g transform="translate(99, 102)">
+      <!-- Head & Torso -->
+      <circle cx="0" cy="-34" r="13" fill="#fed7aa" stroke="#9a3412" stroke-width="1.5"/>
+      <path d="M-34,-14 Q0,-20 34,-14 L28,46 L-28,46 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.6"/>
+      <!-- Neck strap & Knot at side of neck -->
+      <line x1="-14" y1="-16" x2="-22" y2="14" stroke="#0284c7" stroke-width="3"/>
+      <line x1="14" y1="-16" x2="22" y2="14" stroke="#0284c7" stroke-width="3"/>
+      <circle cx="15" cy="-18" r="4" fill="#dc2626"/>
+      <text x="52" y="-20" text-anchor="middle" fill="#dc2626" font-size="12.5" font-weight="700">頸側平結</text>
+      <!-- Triangular Sling supporting forearm -->
+      <polygon points="-28,10 24,2 24,24 -32,26" fill="#ffffff" stroke="#0284c7" stroke-width="2" stroke-linejoin="round"/>
+      <!-- Exposed hand/fingers slightly elevated -->
+      <ellipse cx="29" cy="11" rx="8" ry="6" fill="#fed7aa" stroke="#9a3412" stroke-width="1.4"/>
+      <text x="-48" y="24" text-anchor="middle" fill="#0369a1" font-size="12.5" font-weight="700">收肘角</text>
+    </g>
+
+    <line x1="14" y1="162" x2="184" y2="162" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="185" text-anchor="middle" fill="#1e293b" font-size="13.5" font-weight="700">屈肘 90°・腕略高於肘</text>
+    <text x="99" y="207" text-anchor="middle" fill="#475569" font-size="13">兩端於頸側後方打平結</text>
+    <text x="99" y="226" text-anchor="middle" fill="#475569" font-size="13">避開頸椎正後、收摺肘角</text>
+  </g>
+
+  <!-- Bottom Universal Principles -->
+  <rect x="16" y="304" width="828" height="28" fill="#ccfbf1" stroke="#5eead4" rx="6"/>
+  <text x="430" y="323" text-anchor="middle" fill="#115e59" font-size="13.5" font-weight="700">包紮共通原則：遠心向近心纏繞・覆蓋 1/2～2/3・三角巾一律打平結・四肢露出指趾末端觀察血循！</text>
+</svg>

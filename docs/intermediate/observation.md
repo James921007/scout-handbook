@@ -56,8 +56,8 @@
 4. **葉脈**：**羽狀脈**（中肋向兩側分出側脈）、**三出脈**（基部附近分出三條明顯主脈，如樟樹）、**掌狀脈**（如楓香）。
 
 <figure markdown="span">
-  ![台灣常見樹葉形態與中央氣象署雲層高度天氣對照圖](../assets/svg/intermediate/leaves-insects-clouds.svg)
-  <figcaption>圖 1：台灣校園與公園常見 6 種樹葉形態特徵（左）與十屬雲高度及天氣對照（右）</figcaption>
+  ![樹葉四大辨識特徵圖解](../assets/svg/intermediate/leaf-morphology.svg)
+  <figcaption>圖 1：樹葉四大辨識特徵（單葉／羽狀複葉／掌狀裂葉、葉緣、葉序與葉脈）</figcaption>
 </figure>
 
 ### 台灣校園與公園常見 6 種樹木特徵表
@@ -162,6 +162,11 @@
 - **中雲族（2,000～6,000 公尺，水滴與冰晶混合）**：高積雲、高層雲
 - **低雲族（2,000 公尺以下，小水滴組成）**：層雲、層積雲、雨層雲
 - **直展雲族（垂直發展極旺盛）**：積雲、積雨雲
+
+<figure markdown="span">
+  ![高中低三層雲海高度剖面與天氣預報圖](../assets/svg/intermediate/cloud-altitude-weather.svg)
+  <figcaption>圖 2：高中低三層雲海高度剖面與直展雲（積雲、積雨雲）天氣預報對照</figcaption>
+</figure>
 
 ### 野外活動最必認識的 5 種代表性雲層
 

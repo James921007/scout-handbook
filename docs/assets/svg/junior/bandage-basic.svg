@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="360" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#166534">創傷出血處理、傷口清潔與簡易繃帶包紮</text>
+
+  <!-- 左半部：止血與傷口清潔 -->
+  <rect x="20" y="50" width="392" height="254" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
+  <path d="M 20,60 Q 20,50 30,50 L 402,50 Q 412,50 412,60 L 412,84 L 20,84 Z" fill="#dc2626"/>
+  <text x="216" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">一、傷口清潔與無菌紗布加壓止血</text>
+
+  <!-- 步驟 1：直接加壓止血 -->
+  <rect x="32" y="94" width="368" height="94" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+  <!-- 圖示：手臂＋無菌紗布＋加壓箭頭 -->
+  <g transform="translate(106, 150)">
+    <!-- 前臂 -->
+    <rect x="-62" y="-12" width="124" height="26" rx="13" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 傷口小紅點 -->
+    <ellipse cx="0" cy="-1" rx="10" ry="4" fill="#dc2626"/>
+    <!-- 疊加無菌紗布 -->
+    <rect x="-22" y="-16" width="44" height="14" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="4,2"/>
+    <!-- 戴手套加壓手掌示意 -->
+    <path d="M -18,-36 L 18,-36 Q 24,-36 24,-28 L 24,-20 L -24,-20 L -24,-28 Q -24,-36 -18,-36 Z" fill="#bae6fd" stroke="#0284c7" stroke-width="1.8"/>
+    <!-- 向下加壓箭頭 -->
+    <line x1="-8" y1="-48" x2="-8" y2="-39" stroke="#dc2626" stroke-width="2.2"/>
+    <polygon points="-8,-36 -12,-42 -4,-42" fill="#dc2626"/>
+    <line x1="8" y1="-48" x2="8" y2="-39" stroke="#dc2626" stroke-width="2.2"/>
+    <polygon points="8,-36 4,-42 12,-42" fill="#dc2626"/>
+    <text x="0" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#b91c1c">戴手套直接加壓</text>
+  </g>
+  <text x="184" y="118" font-size="14.5" font-weight="700" fill="#b91c1c">1. 無菌紗布加壓止血</text>
+  <text x="184" y="144" font-size="13.5" fill="#334155">覆蓋傷口穩定按壓 5～10 分鐘</text>
+  <text x="184" y="168" font-size="13.5" fill="#334155">滲血勿撕除，直接疊加新紗布</text>
+
+  <!-- 步驟 2：清潔傷口與無菌覆蓋 -->
+  <rect x="32" y="198" width="368" height="94" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <!-- 圖示：生理食鹽水沖洗＋無菌紗布 -->
+  <g transform="translate(106, 254)">
+    <rect x="-62" y="-10" width="124" height="24" rx="12" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 生理食鹽水瓶傾斜沖洗 -->
+    <g transform="translate(-28, -34) rotate(32)">
+      <rect x="-12" y="-12" width="24" height="20" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1.8"/>
+      <polygon points="12,-6 22,-2 12,2" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+    </g>
+    <!-- 沖洗水柱 -->
+    <path d="M -6,-26 Q 4,-16 4,-6" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="3,2"/>
+    <circle cx="8" cy="-8" r="2.2" fill="#38bdf8"/>
+    <circle cx="-2" cy="-8" r="2.2" fill="#38bdf8"/>
+    <!-- 滅菌紗布 -->
+    <rect x="18" y="-14" width="34" height="18" rx="3" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.6"/>
+    <text x="35" y="-1" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e3a8a">紗布</text>
+    <text x="0" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">食鹽水沖洗→覆蓋</text>
+  </g>
+  <text x="184" y="222" font-size="14.5" font-weight="700" fill="#1d4ed8">2. 清潔傷口並覆蓋紗布</text>
+  <text x="184" y="248" font-size="13.5" fill="#334155">生理食鹽水由中心向外沖淨</text>
+  <text x="184" y="272" font-size="13.5" fill="#334155">忌倒酒精；手勿碰紗布內面</text>
+
+  <!-- 右半部：環形包紮與螺旋形包紮 -->
+  <rect x="428" y="50" width="392" height="254" rx="10" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.8"/>
+  <path d="M 428,60 Q 428,50 438,50 L 810,50 Q 820,50 820,60 L 820,84 L 428,84 Z" fill="#15803d"/>
+  <text x="624" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">二、環形包紮與螺旋形包紮步驟</text>
+
+  <!-- 步驟 3：環形包紮（定帶起結） -->
+  <rect x="440" y="94" width="368" height="94" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2"/>
+  <g transform="translate(514, 144)">
+    <rect x="-62" y="-13" width="124" height="26" rx="13" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 環形繃帶與折角 -->
+    <rect x="-14" y="-15" width="26" height="30" rx="2" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="-14,-15 -30,-3 -14,-3" fill="#7dd3fc" stroke="#0284c7" stroke-width="1.6"/>
+    <!-- 折回箭頭 -->
+    <path d="M -26,-16 Q -18,-26 -6,-18" fill="none" stroke="#0369a1" stroke-width="1.8"/>
+    <polygon points="-3,-16 -10,-16 -6,-22" fill="#0369a1"/>
+    <text x="0" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0369a1">斜露小角→折回壓住</text>
+  </g>
+  <text x="592" y="118" font-size="14.5" font-weight="700" fill="#0369a1">3. 環形包紮（定帶起結）</text>
+  <text x="592" y="144" font-size="13.5" fill="#334155">於遠心端斜露小角繞 1 圈折回</text>
+  <text x="592" y="168" font-size="13.5" fill="#334155">再重疊環繞 1～2 圈固定不滑脫</text>
+
+  <!-- 步驟 4：螺旋形包紮 -->
+  <rect x="440" y="198" width="368" height="94" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+  <g transform="translate(514, 248)">
+    <rect x="-62" y="-13" width="124" height="26" rx="13" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 螺旋重疊纏繞 -->
+    <rect x="-44" y="-15" width="17" height="30" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <rect x="-30" y="-15" width="17" height="30" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <rect x="-16" y="-15" width="17" height="30" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <rect x="-2" y="-15" width="17" height="30" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <rect x="12" y="-15" width="17" height="30" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <rect x="26" y="-15" width="17" height="30" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.6" transform="skewX(-12)"/>
+    <!-- 膠帶固定 -->
+    <rect x="34" y="-6" width="18" height="12" rx="2" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+    <!-- 方向箭頭：遠心端 → 近心端 -->
+    <line x1="-42" y1="-26" x2="36" y2="-26" stroke="#15803d" stroke-width="2"/>
+    <polygon points="42,-26 34,-30 34,-22" fill="#15803d"/>
+    <text x="0" y="34" text-anchor="middle" font-size="12.5" font-weight="700" fill="#15803d">遠心端 → 近心端</text>
+  </g>
+  <text x="592" y="222" font-size="14.5" font-weight="700" fill="#15803d">4. 螺旋形包紮（四肢覆蓋）</text>
+  <text x="592" y="248" font-size="13.5" fill="#334155">每圈覆蓋前一圈寬度 1/2～2/3</text>
+  <text x="592" y="272" font-size="13.5" fill="#334155">肢體外側以透氣膠帶固定結帶</text>
+
+  <!-- 底部重要提醒 -->
+  <rect x="20" y="314" width="800" height="34" rx="8" fill="#fef3c7" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="420" y="336" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">重要檢查：包紮完成後務必確認指尖／腳趾膚色、溫度與知覺，若發紫、冰冷或麻痛須立刻放鬆重綁！</text>
+</svg>

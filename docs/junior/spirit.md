@@ -87,12 +87,12 @@
 !!! quote "進程合格標準"
     (三) 知道中華民國童軍徽的意義和佩戴法，以及童軍制服的榮譽表徵和穿著法。
 
-<figure markdown="span">
-  ![中華民國童軍徽各部位意涵與童軍制服徽章佩戴位置圖解](../assets/svg/junior/scout-emblem-uniform.svg)
-  <figcaption>圖 1-1：中華民國童軍徽各部位意涵與童軍制服正面徽章佩戴位置示意圖</figcaption>
-</figure>
-
 ### 1. 中華民國童軍徽的意義
+
+<figure markdown="span">
+  ![中華民國童軍徽六大部位意義標示圖解](../assets/svg/junior/scout-emblem-meaning.svg)
+  <figcaption>圖 1-1：中華民國童軍徽六大部位意涵標示圖</figcaption>
+</figure>
 
 中華民國童軍徽融合了世界童軍百合花徽與我國文化精神：
 
@@ -104,6 +104,11 @@
 6. **日行一善繩結**：捲帶下方垂掛一個單結，提醒童軍每天都要「**日行一善**」。
 
 ### 2. 童軍制服的榮譽表徵與標準佩戴法
+
+<figure markdown="span">
+  ![童軍制服正面標準佩戴位置示意圖](../assets/svg/junior/scout-uniform-badges.svg)
+  <figcaption>圖 1-2：童軍制服正面徽章標準佩戴位置示意圖（觀者視角）</figcaption>
+</figure>
 
 童軍制服象徵平等、紀律與榮譽——穿上制服時，你的言行舉止代表全體童軍的形象。
 
@@ -124,17 +129,17 @@
 !!! quote "進程合格標準"
     (四) 知道童軍三指符號及左握的含意，並能行各種敬禮的方法。
 
-<figure markdown="span">
-  ![童軍三指符號、三種基本敬禮與左握含意圖解](../assets/svg/junior/salute-left-handshake.svg)
-  <figcaption>圖 1-2：童軍三指符號、全禮／半禮／持棍禮姿勢與童軍左握雙重意涵</figcaption>
-</figure>
-
 ### 1. 童軍三指符號的含意
 
 - **右手食指、中指、無名指併攏伸直向上**：代表**童軍諾言的三件事**。
 - **大拇指彎曲壓在小指指甲上**：大拇指代表強者、年長者，小指代表弱者、年幼者，象徵**「以大助小、以強扶弱」**；兩指相扣成圓環，也象徵世界童軍手足相連、團結互助。
 
 ### 2. 三種基本敬禮方式
+
+<figure markdown="span">
+  ![童軍三指符號與三種基本敬禮方式圖解](../assets/svg/junior/three-finger-salute.svg)
+  <figcaption>圖 1-3：童軍三指符號與全禮、半禮（諾言禮）、持棍禮示範圖</figcaption>
+</figure>
 
 | 敬禮名稱 | 標準動作要領 | 使用時機 |
 | :--- | :--- | :--- |
@@ -143,6 +148,11 @@
 | **持棍禮** | 持棍立正時（右手握棍直立於右腳外側），**左手平舉過胸**，做三指符號橫觸於童軍棍上（掌心向下、手指伸直）。 | 手持童軍棍立正或行進中需要敬禮時。 |
 
 ### 3. 童軍左握（Left Handshake）的含意
+
+<figure markdown="span">
+  ![童軍左握雙重含意圖解](../assets/svg/junior/left-handshake.svg)
+  <figcaption>圖 1-4：童軍左握（Left Handshake）雙重含意圖解</figcaption>
+</figure>
 
 世界各國童軍彼此見面時，不使用一般人的右手握手，而是伸出**左手**相握，背後有兩個深刻意義：
 

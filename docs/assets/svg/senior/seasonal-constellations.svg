@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="860" height="360" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">四季代表星座速記與月相方位判讀</text>
+
+  <!-- ==================== 上半部：四季代表星座 4 張夜空卡 ==================== -->
+  <!-- 春季卡片 -->
+  <rect x="22" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="34" y="56" width="170" height="26" rx="13" fill="#166534"/>
+  <text x="119" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">春季（3～5 月）</text>
+  <!-- 春季大曲線示意 -->
+  <polyline points="48,118 68,112 88,114 106,126 102,144 82,142 88,114" fill="none" stroke="#86efac" stroke-width="1.8"/>
+  <path d="M48,118 Q84,96 144,108 Q174,116 190,144" fill="none" stroke="#fde047" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <!-- 獅子座鐮刀小圖 -->
+  <path d="M138,144 Q130,130 144,126 Q156,126 156,138 L156,154" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <g fill="#fef08a">
+    <circle cx="48" cy="118" r="3.2"/><circle cx="68" cy="112" r="3.2"/><circle cx="88" cy="114" r="3.2"/>
+    <circle cx="106" cy="126" r="3.2"/><circle cx="102" cy="144" r="3.2"/><circle cx="82" cy="142" r="3.2"/>
+    <circle cx="144" cy="108" r="4.5" fill="#fb923c"/>
+    <circle cx="190" cy="144" r="4.2" fill="#93c5fd"/>
+  </g>
+  <text x="148" y="102" font-size="11" fill="#fdba74">大角</text>
+  <text x="166" y="160" font-size="11" fill="#93c5fd">角宿一</text>
+  <text x="119" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#bbf7d0">北斗七星・獅子座</text>
+  <text x="119" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">順勺柄找「春季大曲線」</text>
+
+  <!-- 夏季卡片 -->
+  <rect x="230" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="242" y="56" width="170" height="26" rx="13" fill="#b91c1c"/>
+  <text x="327" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">夏季（6～8 月）</text>
+  <!-- 夏季大三角 + 天蠍座 -->
+  <polygon points="266,108 334,98 308,144" fill="#fde047" fill-opacity="0.14" stroke="#fde047" stroke-width="1.8"/>
+  <g fill="#fef08a">
+    <circle cx="266" cy="108" r="4.4"/><circle cx="334" cy="98" r="4.2"/><circle cx="308" cy="144" r="4.2"/>
+  </g>
+  <text x="242" y="99" font-size="11" fill="#fef08a">織女</text>
+  <text x="342" y="102" font-size="11" fill="#fef08a">天津四</text>
+  <text x="276" y="156" font-size="11" fill="#fef08a">牛郎</text>
+  <!-- 天蠍 S 形 -->
+  <polyline points="374,116 382,126 378,138 386,152 400,156 406,148" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
+  <circle cx="382" cy="126" r="4.2" fill="#ef4444"/>
+  <text x="390" y="128" font-size="11" fill="#fca5a5">心宿二</text>
+  <text x="327" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#fecaca">夏季大三角・天蠍座</text>
+  <text x="327" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">南方低空見 S 形天蠍</text>
+
+  <!-- 秋季卡片 -->
+  <rect x="438" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="450" y="56" width="170" height="26" rx="13" fill="#b45309"/>
+  <text x="535" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">秋季（9～11 月）</text>
+  <!-- 飛馬座四邊形 -->
+  <polygon points="468,104 522,100 526,148 472,152" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-width="1.8"/>
+  <g fill="#fef08a">
+    <circle cx="468" cy="104" r="4"/><circle cx="522" cy="100" r="4"/>
+    <circle cx="526" cy="148" r="4"/><circle cx="472" cy="152" r="4"/>
+  </g>
+  <text x="496" y="131" text-anchor="middle" font-size="11" fill="#fde68a">飛馬方框</text>
+  <!-- 仙后座 W -->
+  <polyline points="552,114 564,138 578,122 592,144 608,118" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <g fill="#fef08a">
+    <circle cx="552" cy="114" r="3.4"/><circle cx="564" cy="138" r="3.4"/><circle cx="578" cy="122" r="3.4"/>
+    <circle cx="592" cy="144" r="3.4"/><circle cx="608" cy="118" r="3.4"/>
+  </g>
+  <text x="580" y="106" text-anchor="middle" font-size="11" fill="#d8b4fe">W 仙后</text>
+  <text x="535" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#fde68a">飛馬四邊形・仙后座</text>
+  <text x="535" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">天頂大框、北空見 W</text>
+
+  <!-- 冬季卡片 -->
+  <rect x="646" y="46" width="192" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+  <rect x="658" y="56" width="168" height="26" rx="13" fill="#1d4ed8"/>
+  <text x="742" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">冬季（12～2 月）</text>
+  <!-- 獵戶座沙漏 + 冬季大三角 -->
+  <polyline points="676,102 718,98 708,128 724,154 680,158 692,128 676,102" fill="none" stroke="#93c5fd" stroke-width="1.8"/>
+  <line x1="692" y1="128" x2="708" y2="128" stroke="#ffffff" stroke-width="2"/>
+  <!-- 冬季大三角虛線 -->
+  <polygon points="718,98 796,118 766,154" fill="#93c5fd" fill-opacity="0.14" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <circle cx="718" cy="98" r="4.5" fill="#fb923c"/>
+  <circle cx="676" cy="102" r="3.4" fill="#fef08a"/>
+  <circle cx="680" cy="158" r="4" fill="#bae6fd"/>
+  <circle cx="724" cy="154" r="3.4" fill="#fef08a"/>
+  <circle cx="692" cy="128" r="3" fill="#ffffff"/>
+  <circle cx="700" cy="128" r="3" fill="#ffffff"/>
+  <circle cx="708" cy="128" r="3" fill="#ffffff"/>
+  <circle cx="766" cy="154" r="5" fill="#e0f2fe"/>
+  <circle cx="796" cy="118" r="3.8" fill="#fef08a"/>
+  <text x="794" y="158" text-anchor="middle" font-size="11" fill="#7dd3fc">天狼星</text>
+  <text x="796" y="109" text-anchor="middle" font-size="11" fill="#fef08a">南河三</text>
+  <text x="742" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#bfdbfe">獵戶座・冬季大三角</text>
+  <text x="742" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">腰帶三星指全天最亮星</text>
+
+  <!-- ==================== 下半部：月相與方位速記 ==================== -->
+  <rect x="22" y="230" width="816" height="116" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="38" y="255" font-size="15" font-weight="700" fill="#1e293b">月相方位推測口訣：</text>
+  <rect x="184" y="238" width="236" height="24" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="302" y="255" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">「上上上西西，下下下東東」</text>
+  <text x="434" y="255" font-size="13" fill="#475569">（月亮亮面永遠朝向太陽所在方向）</text>
+
+  <!-- 上弦月 -->
+  <rect x="36" y="268" width="252" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="72" cy="301" r="21" fill="#1e293b"/>
+  <path d="M72,280 A21,21 0 0,1 72,322 Z" fill="#facc15"/>
+  <text x="104" y="289" font-size="14" font-weight="700" fill="#0f172a">上弦月（初七、八）</text>
+  <text x="104" y="308" font-size="13" font-weight="700" fill="#b45309">西邊亮（右亮左暗）</text>
+  <text x="104" y="326" font-size="12" fill="#475569">18時正南 → 00時西落</text>
+
+  <!-- 滿月 -->
+  <rect x="304" y="268" width="252" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="340" cy="301" r="21" fill="#facc15" stroke="#eab308" stroke-width="1.5"/>
+  <text x="372" y="289" font-size="14" font-weight="700" fill="#0f172a">滿月／望（十五、六）</text>
+  <text x="372" y="308" font-size="13" font-weight="700" fill="#b45309">全圓明亮（整夜可見）</text>
+  <text x="372" y="326" font-size="12" fill="#475569">18時東升 → 00時正南 → 06時西落</text>
+
+  <!-- 下弦月 -->
+  <rect x="572" y="268" width="252" height="66" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <circle cx="608" cy="301" r="21" fill="#1e293b"/>
+  <path d="M608,280 A21,21 0 0,0 608,322 Z" fill="#facc15"/>
+  <text x="640" y="289" font-size="14" font-weight="700" fill="#0f172a">下弦月（廿二、三）</text>
+  <text x="640" y="308" font-size="13" font-weight="700" fill="#b45309">東邊亮（左亮右暗）</text>
+  <text x="640" y="326" font-size="12" fill="#475569">00時東升 → 06時正南</text>
+</svg>

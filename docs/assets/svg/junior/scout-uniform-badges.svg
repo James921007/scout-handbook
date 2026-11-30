@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="400" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#166534">童軍制服正面標準佩戴位置示意圖（觀者視角）</text>
+
+  <!-- 中央制服畫布 -->
+  <rect x="272" y="50" width="296" height="292" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- 制服輪廓 (中心 x=420, 頂部 y=70) -->
+  <g transform="translate(420, 68)">
+    <!-- 上衣主體 -->
+    <path d="M -46,12 L -108,42 L -132,120 L -88,136 L -74,92 L -74,250 L 74,250 L 74,92 L 88,136 L 132,120 L 108,42 L 46,12 L 28,38 L 0,54 L -28,38 Z" fill="#e8d6b3" stroke="#92400e" stroke-width="2"/>
+    <!-- 雙肩帶 -->
+    <polygon points="-48,14 -94,36 -90,46 -44,24" fill="#dcc294" stroke="#92400e" stroke-width="1.3"/>
+    <polygon points="48,14 94,36 90,46 44,24" fill="#dcc294" stroke="#92400e" stroke-width="1.3"/>
+    <!-- 門襟與鈕扣 -->
+    <line x1="0" y1="54" x2="0" y2="250" stroke="#92400e" stroke-width="1.5"/>
+    <circle cx="0" cy="112" r="3" fill="#78350f"/>
+    <circle cx="0" cy="156" r="3" fill="#78350f"/>
+    <circle cx="0" cy="200" r="3" fill="#78350f"/>
+
+    <!-- 團領巾與領巾圈 -->
+    <path d="M -44,12 L 0,94 L 44,12 L 26,24 L 0,68 L -26,24 Z" fill="#166534" stroke="#14532d" stroke-width="1.6"/>
+    <rect x="-9" y="64" width="18" height="13" rx="3" fill="#d97706" stroke="#78350f" stroke-width="1.4"/>
+
+    <!-- 右胸口袋（觀者左側） -->
+    <rect x="-60" y="132" width="46" height="52" rx="3" fill="#dfc79e" stroke="#92400e" stroke-width="1.5"/>
+    <path d="M -60,132 L -14,132 L -14,146 L -37,152 L -60,146 Z" fill="#d4b785" stroke="#92400e" stroke-width="1.2"/>
+    <!-- 右胸口袋活動紀念章 -->
+    <circle cx="-37" cy="166" r="10" fill="#fef3c7" stroke="#b45309" stroke-width="1.5" stroke-dasharray="3,2"/>
+
+    <!-- 左胸口袋（觀者右側） -->
+    <rect x="14" y="132" width="46" height="52" rx="3" fill="#dfc79e" stroke="#92400e" stroke-width="1.5"/>
+    <path d="M 14,132 L 60,132 L 60,146 L 37,152 L 14,146 Z" fill="#d4b785" stroke="#92400e" stroke-width="1.2"/>
+
+    <!-- 右胸上方：國旗章（觀者左側） -->
+    <rect x="-54" y="106" width="34" height="20" fill="#fe0000" stroke="#7f1d1d" stroke-width="1"/>
+    <rect x="-54" y="106" width="17" height="10" fill="#000095"/>
+    <circle cx="-45.5" cy="111" r="3" fill="#ffffff"/>
+
+    <!-- 左胸上方：世界章（觀者右側） -->
+    <circle cx="37" cy="114" r="12" fill="#6b21a8" stroke="#ffffff" stroke-width="1.5"/>
+    <path d="M 37,106 L 40,114 L 37,121 L 34,114 Z" fill="#ffffff"/>
+    <circle cx="37" cy="114" r="9.5" fill="none" stroke="#e9d5ff" stroke-width="1" stroke-dasharray="2,1.5"/>
+
+    <!-- 左胸口袋中央：進程章（觀者右側） -->
+    <circle cx="37" cy="166" r="12" fill="#15803d" stroke="#fbbf24" stroke-width="2"/>
+    <text x="37" y="170" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">初</text>
+
+    <!-- 穿著者右袖（觀者左側）：小隊徽＋專科章 -->
+    <rect x="-116" y="66" width="22" height="16" rx="3" fill="#f59e0b" stroke="#92400e" stroke-width="1.2" transform="rotate(18 -105 74)"/>
+    <circle cx="-116" cy="98" r="8.5" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+
+    <!-- 穿著者左肩（觀者右側）：小隊帶（雙色帶垂掛） -->
+    <path d="M 76,34 L 84,38 L 78,66 L 70,62 Z" fill="#ef4444" stroke="#991b1b" stroke-width="1"/>
+    <path d="M 84,38 L 92,42 L 86,70 L 78,66 Z" fill="#facc15" stroke="#a16207" stroke-width="1"/>
+
+    <!-- 穿著者左袖（觀者右側）：縣市章＋團次章 -->
+    <path d="M 92,57 Q 105,51 115,62 L 111,71 Q 102,62 89,66 Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="1.2"/>
+    <rect x="96" y="76" width="23" height="14" rx="2" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2" transform="rotate(-18 107 83)"/>
+
+    <!-- 左右方向輔助標示 -->
+    <text x="-40" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">穿著者右胸</text>
+    <text x="40" y="266" text-anchor="middle" font-size="12" font-weight="700" fill="#64748b">穿著者左胸</text>
+  </g>
+
+  <!-- 左側 3 張標示卡 (x=20..256, w=236) -->
+  <!-- 1. 領巾與領巾圈 -->
+  <rect x="20" y="54" width="236" height="82" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.6"/>
+  <text x="34" y="78" font-size="15" font-weight="700" fill="#166534">領巾與領巾圈</text>
+  <text x="34" y="102" font-size="13.5" fill="#334155">宣誓入團後佩戴，兩端平整</text>
+  <text x="34" y="123" font-size="13.5" fill="#334155">對稱，領巾圈束於領口正中</text>
+  <polyline points="256,92 372,92 411,138" fill="none" stroke="#166534" stroke-width="1.8"/>
+  <circle cx="411" cy="138" r="4" fill="#166534"/>
+
+  <!-- 2. 右袖：小隊徽／專科章 -->
+  <rect x="20" y="152" width="236" height="82" rx="8" fill="#ffffff" stroke="#fde68a" stroke-width="1.6"/>
+  <text x="34" y="176" font-size="15" font-weight="700" fill="#b45309">右袖：小隊徽／專科章</text>
+  <text x="34" y="200" font-size="13.5" fill="#334155">右袖上方佩戴所屬小隊徽，</text>
+  <text x="34" y="221" font-size="13.5" fill="#334155">中下方整齊排列專科章</text>
+  <polyline points="256,184 286,184 306,154" fill="none" stroke="#d97706" stroke-width="1.8"/>
+  <circle cx="306" cy="154" r="4" fill="#d97706"/>
+
+  <!-- 3. 右胸：國旗章與紀念章 -->
+  <rect x="20" y="250" width="236" height="86" rx="8" fill="#ffffff" stroke="#fecaca" stroke-width="1.6"/>
+  <text x="34" y="274" font-size="15" font-weight="700" fill="#dc2626">右胸：國旗章／紀念章</text>
+  <text x="34" y="298" font-size="13.5" fill="#334155">袋上方正中佩中華民國國旗章</text>
+  <text x="34" y="319" font-size="13.5" fill="#334155">口袋中央佩活動紀念章（1 枚）</text>
+  <polyline points="256,282 326,282 374,234" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <polyline points="326,282 326,184 364,184" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+  <circle cx="364" cy="184" r="4" fill="#dc2626"/>
+  <circle cx="374" cy="234" r="4" fill="#dc2626"/>
+
+  <!-- 右側 4 張標示卡 (x=584..820, w=236) -->
+  <!-- 4. 左肩：小隊帶 -->
+  <rect x="584" y="54" width="236" height="64" rx="8" fill="#ffffff" stroke="#fed7aa" stroke-width="1.6"/>
+  <text x="598" y="78" font-size="14.5" font-weight="700" fill="#c2410c">左肩：小隊帶</text>
+  <text x="598" y="102" font-size="13.5" fill="#334155">小隊色帶別於左肩肩帶下方</text>
+  <polyline points="584,84 532,84 504,114" fill="none" stroke="#ea580c" stroke-width="1.8"/>
+  <circle cx="504" cy="114" r="4" fill="#ea580c"/>
+
+  <!-- 5. 左袖：縣市章＋團次章 -->
+  <rect x="584" y="128" width="236" height="64" rx="8" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.6"/>
+  <text x="598" y="152" font-size="14.5" font-weight="700" fill="#1d4ed8">左袖：縣市章＋團次章</text>
+  <text x="598" y="176" font-size="13.5" fill="#334155">肩線下依序佩縣市章、團次章</text>
+  <polyline points="584,154 550,154 530,144" fill="none" stroke="#1d4ed8" stroke-width="1.8"/>
+  <circle cx="530" cy="144" r="4" fill="#1d4ed8"/>
+
+  <!-- 6. 左胸上方：世界章 -->
+  <rect x="584" y="202" width="236" height="64" rx="8" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.6"/>
+  <text x="598" y="226" font-size="14.5" font-weight="700" fill="#6b21a8">左胸上方：世界童軍徽</text>
+  <text x="598" y="250" font-size="13.5" fill="#334155">紫底白百合圓徽（世界章）</text>
+  <polyline points="584,228 524,228 468,184" fill="none" stroke="#6b21a8" stroke-width="1.8"/>
+  <circle cx="468" cy="184" r="4" fill="#6b21a8"/>
+
+  <!-- 7. 左胸口袋：進程章 -->
+  <rect x="584" y="276" width="236" height="64" rx="8" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.6"/>
+  <text x="598" y="300" font-size="14.5" font-weight="700" fill="#15803d">左胸口袋中央：進程章</text>
+  <text x="598" y="324" font-size="13.5" fill="#334155">佩戴目前所獲最高進程級別章</text>
+  <polyline points="584,302 512,302 468,236" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <circle cx="468" cy="236" r="4" fill="#15803d"/>
+
+  <!-- 底部榮譽提醒 -->
+  <rect x="20" y="354" width="800" height="34" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.3"/>
+  <text x="420" y="376" text-anchor="middle" font-size="13.5" font-weight="700" fill="#166534">榮譽原則：制服象徵平等與紀律，須整潔筆挺、鈕扣扣齊；徽章須經正式考驗頒授後方可佩戴。</text>
+</svg>

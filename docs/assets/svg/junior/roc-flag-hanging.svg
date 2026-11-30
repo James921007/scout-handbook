@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e3a8a">中華民國國旗四種標準懸掛方法</text>
+
+  <!-- 卡片 1：牆面橫掛 -->
+  <rect x="20" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="115" y="78" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">1. 牆面橫掛</text>
+  <g transform="translate(49, 108)">
+    <rect x="0" y="0" width="132" height="88" fill="#fe0000" stroke="#334155" stroke-width="1.4"/>
+    <rect x="0" y="0" width="66" height="44" fill="#000095"/>
+    <!-- 十二道光芒簡潔白日 -->
+    <g transform="translate(33, 22)" fill="#ffffff">
+      <polygon points="0,-16 2.2,-8 -2.2,-8"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(30)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(60)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(90)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(120)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(150)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(180)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(210)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(240)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(270)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(300)"/>
+      <polygon points="0,-16 2.2,-8 -2.2,-8" transform="rotate(330)"/>
+      <circle cx="0" cy="0" r="9.5" fill="#000095"/>
+      <circle cx="0" cy="0" r="8" fill="#ffffff"/>
+    </g>
+    <!-- 左上角強調框 -->
+    <rect x="-2" y="-2" width="70" height="48" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,2"/>
+  </g>
+  <rect x="30" y="218" width="170" height="92" rx="7" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="115" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">青天白日在左上角</text>
+  <text x="115" y="268" text-anchor="middle" font-size="13" fill="#334155">觀者面對國旗時，</text>
+  <text x="115" y="290" text-anchor="middle" font-size="13" fill="#334155">青天位於左上方位置</text>
+
+  <!-- 卡片 2：牆面直掛 -->
+  <rect x="223" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="318" y="78" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">2. 牆面直掛</text>
+  <g transform="translate(279, 92)">
+    <rect x="0" y="0" width="78" height="114" fill="#fe0000" stroke="#334155" stroke-width="1.4"/>
+    <rect x="0" y="0" width="39" height="57" fill="#000095"/>
+    <g transform="translate(19.5, 28.5)" fill="#ffffff">
+      <polygon points="0,-14 2,-7 -2,-7"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(30)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(60)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(90)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(120)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(150)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(180)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(210)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(240)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(270)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(300)"/>
+      <polygon points="0,-14 2,-7 -2,-7" transform="rotate(330)"/>
+      <circle cx="0" cy="0" r="8" fill="#000095"/>
+      <circle cx="0" cy="0" r="6.8" fill="#ffffff"/>
+    </g>
+    <rect x="-2" y="-2" width="43" height="61" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,2"/>
+  </g>
+  <rect x="233" y="218" width="170" height="92" rx="7" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="318" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">青天仍在左上方</text>
+  <text x="318" y="268" text-anchor="middle" font-size="13" fill="#334155">不可倒懸或置於右角</text>
+  <text x="318" y="290" text-anchor="middle" font-size="13" fill="#334155">保持平整絕不可觸地</text>
+
+  <!-- 卡片 3：與外國旗並列 -->
+  <rect x="426" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+  <text x="521" y="78" text-anchor="middle" font-size="15.5" font-weight="700" fill="#15803d">3. 與外國旗並列</text>
+  <!-- 等高參考線 -->
+  <line x1="444" y1="98" x2="598" y2="98" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <!-- 本國旗（觀者左側＝旗之右方尊位） -->
+  <g transform="translate(446, 98)">
+    <line x1="0" y1="0" x2="0" y2="104" stroke="#64748b" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.5" fill="#f59e0b"/>
+    <rect x="2" y="6" width="60" height="40" fill="#fe0000" stroke="#334155" stroke-width="1"/>
+    <rect x="2" y="6" width="30" height="20" fill="#000095"/>
+    <circle cx="17" cy="16" r="6" fill="#ffffff"/>
+    <text x="32" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">本國旗</text>
+    <text x="32" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">（尊位）</text>
+  </g>
+  <!-- 外國旗（觀者右側） -->
+  <g transform="translate(534, 98)">
+    <line x1="0" y1="0" x2="0" y2="104" stroke="#64748b" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.5" fill="#f59e0b"/>
+    <rect x="2" y="6" width="60" height="40" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+    <line x1="2" y1="20" x2="62" y2="20" stroke="#94a3b8" stroke-width="1.5"/>
+    <line x1="2" y1="32" x2="62" y2="32" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="32" y="66" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">外國旗</text>
+    <text x="32" y="84" text-anchor="middle" font-size="12" fill="#64748b">同大等高</text>
+  </g>
+  <rect x="436" y="218" width="170" height="92" rx="7" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="521" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">本國旗居觀者左側</text>
+  <text x="521" y="268" text-anchor="middle" font-size="13" fill="#334155">即旗幟本身之右方</text>
+  <text x="521" y="290" text-anchor="middle" font-size="13" fill="#334155">旗幅同大、旗桿等高</text>
+
+  <!-- 卡片 4：降半旗程序 -->
+  <rect x="629" y="52" width="191" height="270" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.6"/>
+  <text x="724" y="78" text-anchor="middle" font-size="15.5" font-weight="700" fill="#b91c1c">4. 降半旗程序</text>
+  <g transform="translate(674, 96)">
+    <!-- 旗桿 -->
+    <line x1="0" y1="0" x2="0" y2="110" stroke="#64748b" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="0" cy="0" r="3.8" fill="#f59e0b"/>
+    <!-- 桿頂虛線框（先升至頂） -->
+    <rect x="3" y="5" width="60" height="40" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4,2"/>
+    <text x="33" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748b">① 先升頂</text>
+    <!-- 半旗實線位置（降至旗長 1/2 處） -->
+    <rect x="3" y="48" width="60" height="40" fill="#fe0000" stroke="#334155" stroke-width="1"/>
+    <rect x="3" y="48" width="30" height="20" fill="#000095"/>
+    <circle cx="18" cy="58" r="6" fill="#ffffff"/>
+    <!-- 步驟箭頭 ① 向上、② 向下 -->
+    <line x1="78" y1="86" x2="78" y2="12" stroke="#16a34a" stroke-width="2.4"/>
+    <polygon points="78,6 73,16 83,16" fill="#16a34a"/>
+    <text x="78" y="102" text-anchor="middle" font-size="12" font-weight="700" fill="#16a34a">①</text>
+
+    <line x1="96" y1="12" x2="96" y2="62" stroke="#dc2626" stroke-width="2.4"/>
+    <polygon points="96,68 91,58 101,58" fill="#dc2626"/>
+    <text x="96" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">②</text>
+  </g>
+  <rect x="639" y="218" width="171" height="92" rx="7" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+  <text x="724" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b91c1c">先升頂再降至 1/2</text>
+  <text x="724" y="268" text-anchor="middle" font-size="13" fill="#334155">先升至桿頂再降半旗</text>
+  <text x="724" y="290" text-anchor="middle" font-size="13" fill="#334155">降旗亦先升頂再降下</text>
+</svg>

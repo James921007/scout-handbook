@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#166534">童軍三指符號與三種基本敬禮方式</text>
+
+  <!-- 卡片 1：童軍三指符號 -->
+  <rect x="20" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.6"/>
+  <text x="115" y="76" text-anchor="middle" font-size="15.5" font-weight="700" fill="#166534">1. 童軍三指符號</text>
+  <g transform="translate(115, 170)">
+    <!-- 手掌 -->
+    <rect x="-26" y="-8" width="52" height="48" rx="15" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <!-- 食指、中指、無名指併攏伸直 -->
+    <rect x="-22" y="-66" width="13.5" height="62" rx="6.5" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <rect x="-6.5" y="-73" width="13.5" height="69" rx="6.5" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <rect x="9" y="-63" width="13.5" height="59" rx="6.5" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 小指彎曲 -->
+    <rect x="14" y="-6" width="15" height="26" rx="7" fill="#fcd34d" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 拇指壓於小指指甲上 -->
+    <path d="M -26,16 C -14,-5 12,-2 22,10 C 26,15 19,24 10,20 C -2,15 -12,22 -20,32 Z" fill="#fbbf24" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 三指編號 -->
+    <text x="-15" y="-71" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">1</text>
+    <text x="0" y="-78" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">2</text>
+    <text x="16" y="-68" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">3</text>
+  </g>
+  <rect x="30" y="218" width="170" height="92" rx="7" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+  <text x="115" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#166534">三指：諾言三事</text>
+  <text x="115" y="264" text-anchor="middle" font-size="13" fill="#334155">拇指壓小指代表</text>
+  <text x="115" y="284" text-anchor="middle" font-size="13" fill="#334155">「以大助小、以強扶弱」</text>
+  <text x="115" y="302" text-anchor="middle" font-size="12.5" fill="#475569">圓環象徵手足相連</text>
+
+  <!-- 卡片 2：三指全禮 -->
+  <rect x="223" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="318" y="76" text-anchor="middle" font-size="15.5" font-weight="700" fill="#15803d">2. 三指全禮</text>
+  <g transform="translate(318, 152)">
+    <!-- 頭部與眉梢標示 -->
+    <circle cx="0" cy="-42" r="16" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <line x1="-10" y1="-46" x2="-4" y2="-46" stroke="#78350f" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="4" y1="-46" x2="10" y2="-46" stroke="#78350f" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- 眉梢參考虛線 -->
+    <line x1="-42" y1="-46" x2="-16" y2="-46" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <!-- 制服上身與領巾 -->
+    <rect x="-18" y="-22" width="36" height="54" rx="7" fill="#166534" stroke="#14532d" stroke-width="1.8"/>
+    <polygon points="-10,-22 10,-22 0,-4" fill="#fbbf24"/>
+    <!-- 雙腿 -->
+    <line x1="-8" y1="32" x2="-8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="8" y1="32" x2="8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <!-- 右手（觀者左）舉至右眉梢 -->
+    <path d="M -18,-14 L -38,-22 L -16,-44" fill="none" stroke="#92400e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-15" cy="-46" r="4" fill="#dc2626"/>
+    <!-- 左手貼褲縫 -->
+    <line x1="18" y1="-14" x2="22" y2="30" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <rect x="233" y="218" width="170" height="92" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="318" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#15803d">右手舉至右眉梢</text>
+  <text x="318" y="264" text-anchor="middle" font-size="13" fill="#334155">著童軍制服時使用</text>
+  <text x="318" y="284" text-anchor="middle" font-size="13" fill="#334155">對國旗、團旗、師長</text>
+  <text x="318" y="302" text-anchor="middle" font-size="13" fill="#334155">及童軍夥伴行禮</text>
+
+  <!-- 卡片 3：半禮（諾言禮） -->
+  <rect x="426" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="521" y="76" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1d4ed8">3. 半禮（諾言禮）</text>
+  <g transform="translate(521, 152)">
+    <circle cx="0" cy="-42" r="16" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <rect x="-18" y="-22" width="36" height="54" rx="7" fill="#2e7d32" stroke="#14532d" stroke-width="1.8"/>
+    <polygon points="-10,-22 10,-22 0,-4" fill="#fbbf24"/>
+    <line x1="-8" y1="32" x2="-8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="8" y1="32" x2="8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <!-- 肩齊參考虛線 -->
+    <line x1="-46" y1="-22" x2="-18" y2="-22" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3,2"/>
+    <!-- 右手（觀者左）舉至與右肩同高 -->
+    <path d="M -18,-14 L -34,4 L -34,-22" fill="none" stroke="#92400e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 豎起三指小示意 -->
+    <line x1="-38" y1="-24" x2="-38" y2="-33" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="-34" y1="-24" x2="-34" y2="-35" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="-30" y1="-24" x2="-30" y2="-33" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- 左手貼褲縫 -->
+    <line x1="18" y1="-14" x2="22" y2="30" stroke="#92400e" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <rect x="436" y="218" width="170" height="92" rx="7" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="521" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1d4ed8">右手舉至與肩同高</text>
+  <text x="521" y="264" text-anchor="middle" font-size="13" fill="#334155">掌心朝前、三指豎直</text>
+  <text x="521" y="284" text-anchor="middle" font-size="13" fill="#334155">用於宣誓、重溫諾言、</text>
+  <text x="521" y="302" text-anchor="middle" font-size="13" fill="#334155">唱童軍歌或便服致敬</text>
+
+  <!-- 卡片 4：持棍禮 -->
+  <rect x="629" y="52" width="191" height="270" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="724" y="76" text-anchor="middle" font-size="15.5" font-weight="700" fill="#b45309">4. 持棍禮</text>
+  <g transform="translate(724, 152)">
+    <circle cx="0" cy="-42" r="16" fill="#fde68a" stroke="#92400e" stroke-width="2"/>
+    <rect x="-18" y="-22" width="36" height="54" rx="7" fill="#166534" stroke="#14532d" stroke-width="1.8"/>
+    <polygon points="-10,-22 10,-22 0,-4" fill="#fbbf24"/>
+    <line x1="-8" y1="32" x2="-8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="8" y1="32" x2="8" y2="56" stroke="#1e293b" stroke-width="5" stroke-linecap="round"/>
+    <!-- 童軍棍（在右腳外側＝觀者左側） -->
+    <line x1="-28" y1="-60" x2="-28" y2="56" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+    <!-- 右手自然握棍 -->
+    <line x1="-18" y1="-12" x2="-28" y2="10" stroke="#92400e" stroke-width="4.5" stroke-linecap="round"/>
+    <!-- 左手平舉過胸，三指橫觸棍身 -->
+    <path d="M 18,-14 L 22,0 L -23,0" fill="none" stroke="#92400e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-25" cy="0" r="4" fill="#d97706"/>
+  </g>
+  <rect x="639" y="218" width="171" height="92" rx="7" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+  <text x="724" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b45309">左手平舉三指觸棍</text>
+  <text x="724" y="264" text-anchor="middle" font-size="13" fill="#334155">掌心向下、手指伸直</text>
+  <text x="724" y="284" text-anchor="middle" font-size="13" fill="#334155">用於手持童軍棍立正</text>
+  <text x="724" y="302" text-anchor="middle" font-size="13" fill="#334155">或行進間需要敬禮時</text>
+</svg>

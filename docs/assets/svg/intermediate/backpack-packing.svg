@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="840" height="360" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="839" height="359" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="840" height="46" fill="#15803d" rx="12"/>
+  <rect x="0" y="32" width="840" height="14" fill="#15803d"/>
+  <text x="420" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">徒步旅行背包「上重下輕、貼背」重心分層打包圖</text>
+
+  <!-- Left Panel: Backpack Cutaway Profile -->
+  <g transform="translate(16, 58)">
+    <rect width="404" height="288" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+
+    <!-- Back / Front orientation hints -->
+    <text x="58" y="26" text-anchor="middle" fill="#15803d" font-size="14" font-weight="700">← 靠背貼身</text>
+    <text x="336" y="26" text-anchor="middle" fill="#475569" font-size="14" font-weight="700">背包外側 →</text>
+
+    <!-- Subtle Hiker Back Silhouette on Left -->
+    <g transform="translate(26, 36)">
+      <circle cx="48" cy="24" r="18" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/>
+      <path d="M56,42 C72,48 80,68 80,104 L80,210 L42,210 L42,68 C42,50 48,44 56,42 Z" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.6"/>
+      <!-- Shoulder strap & Hip belt -->
+      <path d="M74,56 C54,70 52,110 74,130" fill="none" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+      <rect x="44" y="182" width="46" height="16" rx="5" fill="#334155"/>
+      <text x="20" y="128" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">背部</text>
+      <text x="20" y="195" text-anchor="middle" fill="#475569" font-size="13" font-weight="700">腰帶</text>
+    </g>
+
+    <!-- Backpack Cutaway Body (x=114..326) -->
+    <g transform="translate(114, 42)">
+      <!-- Outer shell outline -->
+      <rect x="0" y="0" width="180" height="218" rx="22" fill="#f1f5f9" stroke="#334155" stroke-width="2.4"/>
+
+      <!-- 1. Top Lid Pocket (頂袋) -->
+      <path d="M4,22 C4,6 18,2 34,2 L146,2 C164,2 176,8 176,22 L176,42 L4,42 Z" fill="#fef3c7" stroke="#d97706" stroke-width="1.6"/>
+      <text x="90" y="27" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">頂袋：常用小物</text>
+
+      <!-- 2. Core Heavy Zone against back (靠背中上重物) -->
+      <rect x="6" y="48" width="98" height="106" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+      <text x="55" y="84" text-anchor="middle" fill="#b91c1c" font-size="14.5" font-weight="700">靠背中上</text>
+      <text x="55" y="106" text-anchor="middle" fill="#991b1b" font-size="14" font-weight="700">最重物品</text>
+      <!-- Center of gravity crosshair -->
+      <circle cx="55" cy="130" r="10" fill="none" stroke="#dc2626" stroke-width="2"/>
+      <line x1="41" y1="130" x2="69" y2="130" stroke="#dc2626" stroke-width="1.8"/>
+      <line x1="55" y1="116" x2="55" y2="144" stroke="#dc2626" stroke-width="1.8"/>
+
+      <!-- 3. Outer Mid Zone (外側中量物) -->
+      <rect x="110" y="48" width="64" height="106" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <text x="142" y="94" text-anchor="middle" fill="#0369a1" font-size="13.5" font-weight="700">外側</text>
+      <text x="142" y="116" text-anchor="middle" fill="#0369a1" font-size="13.5" font-weight="700">中量物</text>
+
+      <!-- 4. Bottom Light Zone (底部輕軟物) -->
+      <path d="M6,160 L174,160 L174,196 C174,208 164,214 150,214 L30,214 C16,214 6,208 6,196 Z" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+      <text x="90" y="185" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">底部：睡袋・輕軟物</text>
+      <text x="90" y="205" text-anchor="middle" fill="#15803d" font-size="13">蓬鬆防震、撐起主體</text>
+
+      <!-- 5. Side Water Bottle Pocket (側袋水壺) -->
+      <g transform="translate(182, 132)">
+        <!-- Water bottle -->
+        <rect x="8" y="-22" width="24" height="54" rx="5" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.6"/>
+        <rect x="14" y="-30" width="12" height="8" rx="2" fill="#1e3a8a"/>
+        <!-- Mesh pocket -->
+        <path d="M0,12 L40,12 L36,64 C35,70 30,74 22,74 L0,74 Z" fill="#e0e7ff" fill-opacity="0.88" stroke="#4f46e5" stroke-width="1.8"/>
+        <text x="20" y="42" text-anchor="middle" fill="#3730a3" font-size="13" font-weight="700">側袋</text>
+        <text x="20" y="60" text-anchor="middle" fill="#3730a3" font-size="13" font-weight="700">水壺</text>
+      </g>
+    </g>
+
+    <text x="202" y="278" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">※ 重心緊貼脊椎中上部，重心不後仰最省力！</text>
+  </g>
+
+  <!-- Right Panel: Four Layer Explanations -->
+  <g transform="translate(432, 58)">
+    <!-- Layer 1: Top Lid -->
+    <g transform="translate(0, 0)">
+      <rect width="392" height="65" fill="#ffffff" stroke="#fcd34d" stroke-width="1.5" rx="9"/>
+      <rect x="0" y="0" width="10" height="65" fill="#f59e0b" rx="4"/>
+      <text x="22" y="26" fill="#92400e" font-size="15" font-weight="700">① 頂袋（隨手取用區）</text>
+      <text x="22" y="50" fill="#334155" font-size="13.5">雨衣、個人急救包、頭燈、指北針、行動糧</text>
+    </g>
+
+    <!-- Layer 2: Core Heavy -->
+    <g transform="translate(0, 74)">
+      <rect width="392" height="65" fill="#ffffff" stroke="#fca5a5" stroke-width="1.5" rx="9"/>
+      <rect x="0" y="0" width="10" height="65" fill="#dc2626" rx="4"/>
+      <text x="22" y="26" fill="#b91c1c" font-size="15" font-weight="700">② 靠背中上（最重物品・核心重心）</text>
+      <text x="22" y="50" fill="#334155" font-size="13.5">備用水、爐具炊具、罐頭與主食（緊貼背部）</text>
+    </g>
+
+    <!-- Layer 3: Outer & Side -->
+    <g transform="translate(0, 148)">
+      <rect width="392" height="65" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5" rx="9"/>
+      <rect x="0" y="0" width="10" height="65" fill="#2563eb" rx="4"/>
+      <text x="22" y="26" fill="#1d4ed8" font-size="15" font-weight="700">③ 外側中層與側袋（中量＋飲水）</text>
+      <text x="22" y="50" fill="#334155" font-size="13.5">中層放保暖衣與餐具；側袋放水壺，左右平衡</text>
+    </g>
+
+    <!-- Layer 4: Bottom -->
+    <g transform="translate(0, 222)">
+      <rect width="392" height="66" fill="#ffffff" stroke="#86efac" stroke-width="1.5" rx="9"/>
+      <rect x="0" y="0" width="10" height="66" fill="#16a34a" rx="4"/>
+      <text x="22" y="26" fill="#166534" font-size="15" font-weight="700">④ 底部隔層（輕量蓬鬆物）</text>
+      <text x="22" y="50" fill="#334155" font-size="13.5">睡袋、備用換洗衣物（務必加套防水袋防潮）</text>
+    </g>
+  </g>
+</svg>

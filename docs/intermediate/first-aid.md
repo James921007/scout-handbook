@@ -44,8 +44,8 @@
     能正確操作基本的止血法：直接加壓止血法、抬高止血法、冰敷止血法、止血點指壓法等，並了解使用時機與原則。
 
 <figure markdown="span">
-  ![人體主要動脈止血點位置與民眾版單純壓胸 CPR 叫叫壓電圖解](../assets/svg/intermediate/first-aid-bleeding-cpr.svg)
-  <figcaption>圖 1：人體主要動脈止血點位置（左）與衛福部／AHA 民眾版單純壓胸 CPR 流程與口訣（右）</figcaption>
+  ![四種基本止血法與人體主要動脈止血點圖解](../assets/svg/intermediate/bleeding-pressure-points.svg)
+  <figcaption>圖 1：人體主要動脈止血點位置與四種基本止血法操作重點</figcaption>
 </figure>
 
 | 止血法 | 操作方式 | 使用時機與注意事項 |
@@ -63,6 +63,11 @@
     能正確的施行 CPR（不施作暢通呼吸道及吹氣）。
 
 依據衛生福利部與美國心臟協會（AHA）最新指引，針對一般民眾與青少年推廣**「叫、叫、壓、電」**單純壓胸 CPR（Hands-Only CPR），省去口對口人工呼吸的猶豫，能大幅提高黃金 4 分鐘內的存活率！
+
+<figure markdown="span">
+  ![民眾版單純壓胸 CPR 叫叫壓電與壓胸四大口訣圖解](../assets/svg/intermediate/cpr-hands-only.svg)
+  <figcaption>圖 2：民眾版單純壓胸 CPR「叫、叫、壓、電」流程、按壓位置與四大高品質壓胸口訣</figcaption>
+</figure>
 
 ### 操作流程：「叫、叫、壓、電」
 1. **叫（確認反應）**：輕拍傷患雙肩，大聲呼喚「你還好嗎？」，同時花 5～10 秒觀察胸部有無正常起伏呼吸（注意：**瀕死喘息 Gasping 不是正常呼吸**）。
@@ -86,8 +91,8 @@
     能操作仰臥（頭部朝上與朝下）、仰臥屈膝、半坐臥及復甦姿勢等休息姿勢，並能了解其使用時機。
 
 <figure markdown="span">
-  ![四種傷患休息姿勢與三角巾繃帶包紮示意圖](../assets/svg/intermediate/first-aid-positions-bandage.svg)
-  <figcaption>圖 2：四種常見休息姿勢（上）與頭部、手掌、膝部、足踝包紮方式（下）</figcaption>
+  ![四種常見急救休息姿勢與適用時機圖解](../assets/svg/intermediate/rest-recovery-positions.svg)
+  <figcaption>圖 3：四種常見傷患休息姿勢（仰臥休克墊腳、仰臥屈膝、半坐臥、復甦姿勢）與適用時機</figcaption>
 </figure>
 
 | 休息姿勢 | 操作要點 | 適用時機 |
@@ -117,6 +122,11 @@
 
 !!! quote "進程合格標準"
     能應用繃帶或三角巾進行身體部位（如頭部、手掌、膝部及足踝等）的包紮。
+
+<figure markdown="span">
+  ![三角巾與彈性繃帶四大部位包紮圖解](../assets/svg/intermediate/triangular-bandage.svg)
+  <figcaption>圖 4：三角巾與彈性繃帶四大常見部位（頭部、手掌、膝／足踝、手臂懸掛）包紮圖解</figcaption>
+</figure>
 
 ### 包紮五大共通原則
 1. 先清潔止血並覆蓋無菌敷料，再進行包紮。

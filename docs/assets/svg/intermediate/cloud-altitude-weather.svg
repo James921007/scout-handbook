@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="840" height="380" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="839" height="379" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="840" height="46" fill="#0369a1" rx="12"/>
+  <rect x="0" y="32" width="840" height="14" fill="#0369a1"/>
+  <text x="420" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">高中低三層雲海高度剖面與天氣預報圖</text>
+
+  <!-- Sky Box with 3 clean solid altitude bands (100% renderer-safe, no black gradient fallback) -->
+  <rect x="100" y="56" width="724" height="86" fill="#bae6fd" rx="8"/>
+  <rect x="100" y="130" width="724" height="12" fill="#bae6fd"/>
+  <rect x="100" y="142" width="724" height="92" fill="#dbeafe"/>
+  <rect x="100" y="234" width="724" height="100" fill="#f0f9ff" rx="8"/>
+  <rect x="100" y="234" width="724" height="14" fill="#f0f9ff"/>
+  <rect x="100" y="56" width="724" height="278" fill="none" stroke="#94a3b8" stroke-width="1.2" rx="8"/>
+
+  <!-- Altitude Reference Lines -->
+  <line x1="100" y1="72" x2="824" y2="72" stroke="#64748b" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="100" y1="142" x2="824" y2="142" stroke="#64748b" stroke-width="1.2" stroke-dasharray="6,4"/>
+  <line x1="100" y1="234" x2="824" y2="234" stroke="#64748b" stroke-width="1.2" stroke-dasharray="6,4"/>
+
+  <!-- Left Altitude Labels -->
+  <text x="92" y="76" text-anchor="end" fill="#475569" font-size="13" font-weight="700">12 km</text>
+  <text x="92" y="146" text-anchor="end" fill="#0f172a" font-size="13" font-weight="700">6 km</text>
+  <text x="92" y="238" text-anchor="end" fill="#0f172a" font-size="13" font-weight="700">2 km</text>
+  <text x="92" y="328" text-anchor="end" fill="#475569" font-size="13" font-weight="700">0 km</text>
+
+  <!-- Zone Titles on Left -->
+  <rect x="12" y="88" width="74" height="42" fill="#e0e7ff" stroke="#a5b4fc" rx="6"/>
+  <text x="49" y="106" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">高雲族</text>
+  <text x="49" y="123" text-anchor="middle" fill="#3730a3" font-size="12">冰晶組成</text>
+
+  <rect x="12" y="168" width="74" height="42" fill="#e0f2fe" stroke="#7dd3fc" rx="6"/>
+  <text x="49" y="186" text-anchor="middle" fill="#0369a1" font-size="14" font-weight="700">中雲族</text>
+  <text x="49" y="203" text-anchor="middle" fill="#075985" font-size="12">冰水混合</text>
+
+  <rect x="12" y="256" width="74" height="42" fill="#f1f5f9" stroke="#cbd5e1" rx="6"/>
+  <text x="49" y="274" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">低雲族</text>
+  <text x="49" y="291" text-anchor="middle" fill="#475569" font-size="12">小水滴</text>
+
+  <!-- Ground & Mountain Silhouette -->
+  <path d="M100,334 L100,320 Q165,304 230,318 T390,316 T560,320 T720,312 L824,322 L824,334 Z" fill="#86efac" stroke="#22c55e" stroke-width="1.2"/>
+
+  <!-- 1. High Cloud: Cirrus (卷雲) -->
+  <g transform="translate(116, 86)">
+    <path d="M4,20 Q34,2 72,14 Q92,18 112,8" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+    <path d="M12,32 Q46,16 84,26 Q104,30 120,20" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+    <path d="M26,40 Q56,30 92,36" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linecap="round"/>
+    <rect x="130" y="-2" width="144" height="48" fill="#ffffff" stroke="#93c5fd" stroke-width="1.3" rx="7"/>
+    <text x="202" y="18" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="700">卷雲 (Ci)</text>
+    <text x="202" y="37" text-anchor="middle" fill="#334155" font-size="13">晴朗／變天前兆</text>
+  </g>
+
+  <!-- 2. Mid Cloud: Altocumulus (高積雲) -->
+  <g transform="translate(116, 162)">
+    <g fill="#ffffff" stroke="#94a3b8" stroke-width="1.3">
+      <ellipse cx="26" cy="20" rx="18" ry="10"/>
+      <ellipse cx="58" cy="18" rx="19" ry="11"/>
+      <ellipse cx="92" cy="21" rx="18" ry="10"/>
+      <ellipse cx="40" cy="36" rx="20" ry="11"/>
+      <ellipse cx="76" cy="36" rx="20" ry="11"/>
+      <ellipse cx="106" cy="35" rx="15" ry="9"/>
+    </g>
+    <rect x="130" y="6" width="144" height="48" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.3" rx="7"/>
+    <text x="202" y="26" text-anchor="middle" fill="#0369a1" font-size="14" font-weight="700">高積雲 (Ac)</text>
+    <text x="202" y="45" text-anchor="middle" fill="#334155" font-size="13">增厚則可能降雨</text>
+  </g>
+
+  <!-- 3. Low Cloud: Stratus (層雲) -->
+  <g transform="translate(116, 248)">
+    <path d="M8,28 C6,16 24,10 42,14 C56,8 84,8 96,15 C112,13 122,20 118,30 L10,30 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+    <g stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,4">
+      <line x1="28" y1="34" x2="24" y2="56"/>
+      <line x1="52" y1="34" x2="48" y2="56"/>
+      <line x1="76" y1="34" x2="72" y2="56"/>
+      <line x1="100" y1="34" x2="96" y2="56"/>
+    </g>
+    <rect x="130" y="2" width="144" height="48" fill="#ffffff" stroke="#94a3b8" stroke-width="1.3" rx="7"/>
+    <text x="202" y="22" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">層雲 (St)</text>
+    <text x="202" y="41" text-anchor="middle" fill="#475569" font-size="13">陰霾、毛毛雨</text>
+  </g>
+
+  <!-- Vertical separator between layered clouds and vertical clouds -->
+  <line x1="404" y1="64" x2="404" y2="314" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,4"/>
+
+  <!-- 4. Vertical Cloud: Cumulus (積雲) -->
+  <g transform="translate(416, 78)">
+    <!-- Sun -->
+    <circle cx="72" cy="24" r="14" fill="#facc15" stroke="#eab308" stroke-width="2"/>
+    <g stroke="#eab308" stroke-width="2" stroke-linecap="round">
+      <line x1="72" y1="3" x2="72" y2="7"/>
+      <line x1="72" y1="41" x2="72" y2="45"/>
+      <line x1="51" y1="24" x2="55" y2="24"/>
+      <line x1="89" y1="24" x2="93" y2="24"/>
+      <line x1="57" y1="9" x2="60" y2="12"/>
+      <line x1="84" y1="36" x2="87" y2="39"/>
+      <line x1="87" y1="9" x2="84" y2="12"/>
+      <line x1="60" y1="36" x2="57" y2="39"/>
+    </g>
+    <!-- Label -->
+    <rect x="4" y="72" width="136" height="48" fill="#ffffff" stroke="#38bdf8" stroke-width="1.3" rx="7"/>
+    <text x="72" y="92" text-anchor="middle" fill="#0284c7" font-size="14" font-weight="700">積雲 (Cu)</text>
+    <text x="72" y="111" text-anchor="middle" fill="#334155" font-size="13">晴朗好天氣雲</text>
+    <!-- Fluffy flat-bottom cloud -->
+    <path d="M16,196 C10,180 24,166 40,168 C46,148 76,144 90,158 C108,154 128,168 124,186 C132,192 128,200 118,200 L22,200 C16,200 14,198 16,196 Z" fill="#ffffff" stroke="#64748b" stroke-width="1.6"/>
+    <!-- Updraft arrows -->
+    <path d="M54,226 L54,208 M49,213 L54,207 L59,213" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M88,226 L88,208 M83,213 L88,207 L93,213" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 5. Vertical Cloud: Cumulonimbus (積雨雲) with solid multi-layer shading -->
+  <g transform="translate(574, 62)">
+    <!-- Towering anvil cloud light-gray upper body -->
+    <path d="M20,38 C8,22 30,8 84,8 L184,8 C222,8 238,24 222,38 C206,48 188,46 180,62 C196,76 196,104 182,124 C198,144 196,178 184,200 C196,214 186,226 168,226 L56,226 C36,226 28,212 40,196 C26,176 30,144 46,124 C32,102 36,74 54,58 C44,48 28,46 20,38 Z" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/>
+    <!-- Dark storm base band -->
+    <path d="M40,196 C34,208 38,224 56,224 L168,224 C184,224 192,212 184,198 L178,190 L46,190 Z" fill="#64748b"/>
+    <!-- Anvil Top Label -->
+    <text x="122" y="29" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">砧狀雲頂（可達 12 km+）</text>
+    <!-- Warning Card inside tower -->
+    <rect x="18" y="96" width="208" height="58" fill="#fef2f2" stroke="#ef4444" stroke-width="1.8" rx="8"/>
+    <text x="122" y="119" text-anchor="middle" fill="#b91c1c" font-size="15" font-weight="700">積雨雲 (Cb) 危險警示</text>
+    <text x="122" y="141" text-anchor="middle" fill="#7f1d1d" font-size="13">雷陣雨、強風、雷擊、溪暴漲</text>
+    <!-- Rain & Lightning -->
+    <g stroke="#2563eb" stroke-width="2" stroke-linecap="round">
+      <line x1="64" y1="230" x2="56" y2="256"/>
+      <line x1="84" y1="230" x2="76" y2="258"/>
+      <line x1="146" y1="230" x2="138" y2="258"/>
+      <line x1="166" y1="230" x2="158" y2="256"/>
+    </g>
+    <polygon points="116,224 104,244 114,244 106,264 128,240 117,240 126,224" fill="#facc15" stroke="#ca8a04" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Safety Strip -->
+  <rect x="16" y="342" width="808" height="28" fill="#e0f2fe" stroke="#bae6fd" rx="6"/>
+  <text x="420" y="361" text-anchor="middle" fill="#0c4a6e" font-size="13.5" font-weight="700">野外觀雲原則：直展雲（積雲→積雨雲）垂直對流極旺盛；見雲頂成砧狀、底層轉黑，須立刻撤離溪谷與稜線！</text>
+</svg>

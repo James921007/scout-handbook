@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="840" height="380" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">利用星座尋找正北方：北斗七星與仙后座指極法</text>
+
+  <!-- 深藍夜空畫布 -->
+  <rect x="20" y="48" width="800" height="252" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+
+  <!-- 背景微星點綴 -->
+  <g fill="#94a3b8" opacity="0.55">
+    <circle cx="58" cy="82" r="1.4"/><circle cx="122" cy="70" r="1.2"/><circle cx="196" cy="96" r="1.5"/>
+    <circle cx="290" cy="76" r="1.2"/><circle cx="352" cy="148" r="1.3"/><circle cx="510" cy="80" r="1.4"/>
+    <circle cx="566" cy="128" r="1.2"/><circle cx="624" cy="78" r="1.5"/><circle cx="778" cy="86" r="1.3"/>
+    <circle cx="792" cy="154" r="1.2"/><circle cx="48" cy="268" r="1.3"/><circle cx="348" cy="272" r="1.4"/>
+    <circle cx="468" cy="262" r="1.3"/><circle cx="534" cy="224" r="1.2"/><circle cx="786" cy="272" r="1.4"/>
+  </g>
+
+  <!-- 正北方指南線與地平線示意 -->
+  <line x1="420" y1="126" x2="420" y2="286" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,5" opacity="0.65"/>
+  <rect x="358" y="264" width="124" height="26" rx="13" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="420" y="282" text-anchor="middle" font-size="13" font-weight="700" fill="#7dd3fc">正北方（N）</text>
+
+  <!-- 北極星 Polaris (420, 108) -->
+  <circle cx="420" cy="108" r="22" fill="#facc15" opacity="0.16"/>
+  <circle cx="420" cy="108" r="13" fill="#fde047" opacity="0.28"/>
+  <polygon points="420,93 423.5,104.5 435,108 423.5,111.5 420,123 416.5,111.5 405,108 416.5,104.5" fill="#fef08a"/>
+  <circle cx="420" cy="108" r="5" fill="#ffffff"/>
+  <text x="420" y="74" text-anchor="middle" font-size="17" font-weight="700" fill="#fef08a">★ 北極星（Polaris）</text>
+  <rect x="352" y="156" width="136" height="22" rx="11" fill="#0f172a" stroke="#334155" stroke-width="1"/>
+  <text x="420" y="171" text-anchor="middle" font-size="12" fill="#cbd5e1">台灣仰角約 22°～25°</text>
+
+  <!-- ==================== 左側：北斗七星（大熊座） ==================== -->
+  <rect x="42" y="64" width="206" height="48" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="145" y="85" text-anchor="middle" font-size="15" font-weight="700" fill="#38bdf8">北斗七星（大熊座）</text>
+  <text x="145" y="103" text-anchor="middle" font-size="12" fill="#cbd5e1">春、夏夜空最明顯</text>
+
+  <!-- 延伸 5 倍距虛線：天璇(225,240) -> 天樞(258,217) -> 北極星(420,108) -->
+  <line x1="258" y1="217" x2="408" y2="116" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="7,5"/>
+  <!-- 5 倍距刻度點 -->
+  <g fill="#facc15">
+    <circle cx="290" cy="195" r="2.8"/>
+    <circle cx="323" cy="173" r="2.8"/>
+    <circle cx="355" cy="151" r="2.8"/>
+    <circle cx="388" cy="129" r="2.8"/>
+  </g>
+  <text x="315" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#fef08a" transform="rotate(-34 315 148)">延伸約 5 倍距</text>
+
+  <!-- 北斗七星連線 -->
+  <polyline points="74,200 112,182 150,184 198,195 180,225 225,240 258,217 198,195" fill="none" stroke="#93c5fd" stroke-width="2.2"/>
+  <!-- 指極星強調線：天璇 -> 天樞 -->
+  <line x1="225" y1="240" x2="258" y2="217" stroke="#facc15" stroke-width="3.2"/>
+
+  <!-- 北斗七星星星 -->
+  <g fill="#fef08a" stroke="#f59e0b" stroke-width="1.2">
+    <circle cx="74" cy="200" r="4.8"/>
+    <circle cx="112" cy="182" r="4.8"/>
+    <circle cx="150" cy="184" r="4.8"/>
+    <circle cx="198" cy="195" r="4.5"/>
+    <circle cx="180" cy="225" r="4.8"/>
+    <circle cx="225" cy="240" r="6"/>
+    <circle cx="258" cy="217" r="6"/>
+  </g>
+  <text x="115" y="168" text-anchor="middle" font-size="12" fill="#93c5fd">勺柄</text>
+  <text x="225" y="264" text-anchor="middle" font-size="13" font-weight="700" fill="#fde047">天璇（β）</text>
+  <text x="294" y="232" text-anchor="start" font-size="13" font-weight="700" fill="#fde047">天樞（α）</text>
+  <text x="294" y="250" text-anchor="start" font-size="12" fill="#cbd5e1">（勺口指極星）</text>
+
+  <!-- ==================== 右側：仙后座（W 形） ==================== -->
+  <rect x="592" y="64" width="206" height="48" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+  <text x="695" y="85" text-anchor="middle" font-size="15" font-weight="700" fill="#c084fc">仙后座（W / M 形）</text>
+  <text x="695" y="103" text-anchor="middle" font-size="12" fill="#cbd5e1">秋、冬夜空最明顯</text>
+
+  <!-- 兩翼延伸交點輔助線到 P(750, 246) -->
+  <line x1="722" y1="207" x2="750" y2="246" stroke="#c084fc" stroke-width="1.8" stroke-dasharray="4,4"/>
+  <line x1="703" y1="254" x2="750" y2="246" stroke="#c084fc" stroke-width="1.8" stroke-dasharray="4,4"/>
+  <!-- 交點 P 到中央星 S3 強調段 -->
+  <line x1="750" y1="246" x2="695" y2="223" stroke="#facc15" stroke-width="3"/>
+  <circle cx="750" cy="246" r="4.5" fill="#f43f5e" stroke="#ffffff" stroke-width="1.2"/>
+  <text x="760" y="250" text-anchor="start" font-size="12" font-weight="700" fill="#fda4af">交點</text>
+
+  <!-- 延伸 5 倍距虛線：中央星(695,223) -> 北極星(420,108) -->
+  <line x1="695" y1="223" x2="434" y2="114" stroke="#ffffff" stroke-width="2.2" stroke-dasharray="7,5"/>
+  <!-- 5 倍距刻度點 -->
+  <g fill="#facc15">
+    <circle cx="640" cy="200" r="2.8"/>
+    <circle cx="585" cy="177" r="2.8"/>
+    <circle cx="530" cy="154" r="2.8"/>
+    <circle cx="475" cy="131" r="2.8"/>
+  </g>
+  <text x="564" y="148" text-anchor="middle" font-size="14" font-weight="700" fill="#fef08a" transform="rotate(22.7 564 148)">延伸約 5 倍距</text>
+
+  <!-- 仙后座 W 連線 -->
+  <polyline points="694,167 722,207 695,223 703,254 655,261" fill="none" stroke="#d8b4fe" stroke-width="2.4"/>
+
+  <!-- 仙后座五顆亮星 -->
+  <g fill="#fef08a" stroke="#f59e0b" stroke-width="1.2">
+    <circle cx="694" cy="167" r="5"/>
+    <circle cx="722" cy="207" r="5"/>
+    <circle cx="695" cy="223" r="6"/>
+    <circle cx="703" cy="254" r="5"/>
+    <circle cx="655" cy="261" r="5"/>
+  </g>
+  <text x="642" y="232" text-anchor="end" font-size="13" font-weight="700" fill="#fde047">中央第 3 顆星</text>
+  <text x="720" y="156" text-anchor="start" font-size="12" fill="#d8b4fe">W 兩翼</text>
+
+  <!-- 底部操作速記雙卡片 -->
+  <rect x="20" y="312" width="392" height="54" rx="8" fill="#ffffff" stroke="#bae6fd" stroke-width="1.5"/>
+  <text x="34" y="335" font-size="14" font-weight="700" fill="#0369a1">① 北斗七星法（春夏為主）</text>
+  <text x="34" y="355" font-size="13" fill="#334155">由勺口「天璇 → 天樞」向外延伸 5 倍距，即達北極星。</text>
+
+  <rect x="428" y="312" width="392" height="54" rx="8" fill="#ffffff" stroke="#e9d5ff" stroke-width="1.5"/>
+  <text x="442" y="335" font-size="14" font-weight="700" fill="#7e22ce">② 仙后座法（秋冬為主）</text>
+  <text x="442" y="355" font-size="13" fill="#334155">W 兩翼延長交點，經中央第 3 顆星延伸 5 倍距即見北極星。</text>
+</svg>

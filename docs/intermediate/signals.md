@@ -40,8 +40,8 @@
 雙旗旗語（Semaphore）是利用兩面紅黃雙色對角旗（通常為 45×45 公分），以身體為中心、手臂指向周圍 8 個方向（每 45° 一格）來傳遞訊號。**中文數碼旗語**是將每一個中文字透過《中文標準電碼本》轉換成 **4 位阿拉伯數字（0～9）**，再以雙旗打出數字傳遞。
 
 <figure markdown="span">
-  ![雙旗中文數碼旗語 0～9 與控制訊號標準角度圖解](../assets/svg/intermediate/semaphore-digits.svg)
-  <figcaption>圖 1：雙旗中文數碼旗語 0～9（對應國際旗語 A～I 及 K）與常用控制訊號角度圖解（收信者視角）</figcaption>
+  ![雙旗中文數碼旗語 1～9 與 0 標準角度圖解](../assets/svg/intermediate/semaphore-numbers.svg)
+  <figcaption>圖 1：雙旗中文數碼旗語 1～9 與 0（對應國際旗語 A～I 及 K）標準角度圖解（收信者視角）</figcaption>
 </figure>
 
 ### 雙旗中文數碼 0～9 精確動作對照表
@@ -64,6 +64,11 @@
 
 ### 標準通訊程序（發信、收信、錯誤、結束）
 通常每站由 **2 人分工**：發信站（1 人報碼、1 人打旗）；收信站（1 人讀旗、1 人記錄與查電碼）。
+
+<figure markdown="span">
+  ![雙旗旗語 5 種常用控制訊號圖解](../assets/svg/intermediate/semaphore-controls.svg)
+  <figcaption>圖 2：雙旗旗語 5 種常用控制訊號（預備、呼叫、數碼記號 #、錯誤、結束）</figcaption>
+</figure>
 
 1. **呼叫／開始（Attention）**：發信方雙旗在上方斜角與下方斜角之間反覆上下揮動，引起對方注意。
 2. **收信就緒／答號（Acknowledge）**：收信方準備妥當後，打出 **3（C）** 回覆，表示「已就緒，請發信」。

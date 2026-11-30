@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="840" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">斥堠工程三大滑輪（滑車）省力原理</text>
+
+  <!-- ==================== 1. 定滑輪 (x=20, w=254) ==================== -->
+  <rect x="20" y="48" width="254" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="34" y="58" width="226" height="26" rx="13" fill="#b45309"/>
+  <text x="147" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">一、定滑輪（固定高架）</text>
+
+  <!-- 頂部木樑 -->
+  <rect x="52" y="96" width="190" height="10" rx="3" fill="#92400e"/>
+  <!-- 固定支架與滑輪 -->
+  <line x1="147" y1="106" x2="147" y2="128" stroke="#475569" stroke-width="4"/>
+  <circle cx="147" cy="128" r="20" fill="#e2e8f0" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="147" cy="128" r="5" fill="#334155"/>
+  <!-- 繩索（左側吊重物，右側向下拉） -->
+  <line x1="127" y1="128" x2="127" y2="192" stroke="#d97706" stroke-width="3.2"/>
+  <line x1="167" y1="128" x2="167" y2="194" stroke="#dc2626" stroke-width="3.2"/>
+  <polygon points="161,190 167,204 173,190" fill="#dc2626"/>
+  <!-- 重物 W -->
+  <rect x="104" y="192" width="46" height="32" rx="5" fill="#1e293b"/>
+  <text x="127" y="213" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">W</text>
+  <!-- 受力標註 -->
+  <text x="82" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">10 kg</text>
+  <text x="214" y="182" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">拉力 F</text>
+  <text x="214" y="199" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">＝ 10 kg</text>
+
+  <!-- 公式膠囊與說明 -->
+  <rect x="36" y="238" width="222" height="28" rx="14" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="147" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">拉力 F ＝ 物重 W（不省力）</text>
+  <text x="147" y="288" text-anchor="middle" font-size="13" fill="#334155">優點：改變施力方向，站地面</text>
+  <text x="147" y="308" text-anchor="middle" font-size="13" fill="#334155">向下拉繩即可升旗或吊掛裝備</text>
+
+  <!-- ==================== 2. 動滑輪 (x=293, w=254) ==================== -->
+  <rect x="293" y="48" width="254" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="307" y="58" width="226" height="26" rx="13" fill="#15803d"/>
+  <text x="420" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">二、動滑輪（隨重物移動）</text>
+
+  <!-- 頂部木樑 -->
+  <rect x="325" y="96" width="190" height="10" rx="3" fill="#92400e"/>
+  <!-- 繩索左端綁在木樑，繞過動滑輪，右端向上拉 -->
+  <circle cx="400" cy="106" r="4" fill="#d97706"/>
+  <line x1="400" y1="106" x2="400" y2="162" stroke="#d97706" stroke-width="3.2"/>
+  <line x1="440" y1="162" x2="440" y2="124" stroke="#16a34a" stroke-width="3.2"/>
+  <polygon points="434,128 440,114 446,128" fill="#16a34a"/>
+  <!-- 兩股繩承重標示 -->
+  <text x="374" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">½ W</text>
+  <text x="466" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">½ W</text>
+  <text x="492" y="122" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">F=5kg</text>
+  <!-- 動滑輪 -->
+  <circle cx="420" cy="162" r="20" fill="#dcfce7" stroke="#15803d" stroke-width="2.5"/>
+  <circle cx="420" cy="162" r="5" fill="#166534"/>
+  <!-- 掛重物 W -->
+  <line x1="420" y1="182" x2="420" y2="194" stroke="#475569" stroke-width="3.5"/>
+  <rect x="397" y="194" width="46" height="30" rx="5" fill="#1e293b"/>
+  <text x="420" y="214" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">W</text>
+  <text x="366" y="213" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">10 kg</text>
+
+  <!-- 公式膠囊與說明 -->
+  <rect x="309" y="238" width="222" height="28" rx="14" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="420" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">拉力 F ＝ ½ W（省力一半）</text>
+  <text x="420" y="288" text-anchor="middle" font-size="13" fill="#334155">兩股繩共同分擔物重；拉繩長</text>
+  <text x="420" y="308" text-anchor="middle" font-size="13" fill="#334155">度為物體上升高度的 2 倍</text>
+
+  <!-- ==================== 3. 複滑輪組 (x=566, w=254) ==================== -->
+  <rect x="566" y="48" width="254" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="580" y="58" width="226" height="26" rx="13" fill="#1d4ed8"/>
+  <text x="693" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">三、複滑輪組（定＋動組合）</text>
+
+  <!-- 頂部木樑 -->
+  <rect x="598" y="96" width="190" height="10" rx="3" fill="#92400e"/>
+  <!-- 雙定滑輪固定於木樑 (x=654, 710; y=120; r=13) -->
+  <line x1="654" y1="106" x2="654" y2="120" stroke="#475569" stroke-width="3"/>
+  <line x1="710" y1="106" x2="710" y2="120" stroke="#475569" stroke-width="3"/>
+  <circle cx="654" cy="120" r="13" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <circle cx="710" cy="120" r="13" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+
+  <!-- 4 股承重繩段 (n = 4) + 右側下拉施力段 -->
+  <!-- 1: 樑(622,106) -> 動1左(622,172) -->
+  <circle cx="622" cy="106" r="3.5" fill="#2563eb"/>
+  <line x1="622" y1="106" x2="622" y2="172" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- 2: 動1右(648,172) -> 定1左(641,120) -->
+  <line x1="648" y1="172" x2="641" y2="120" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- 3: 定1右(667,120) -> 動2左(678,172) -->
+  <line x1="667" y1="120" x2="678" y2="172" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- 4: 動2右(704,172) -> 定2左(697,120) -->
+  <line x1="704" y1="172" x2="697" y2="120" stroke="#2563eb" stroke-width="2.6"/>
+  <!-- 下拉施力繩：定2右(723,120) -> 下拉(723,190) -->
+  <line x1="723" y1="120" x2="723" y2="190" stroke="#dc2626" stroke-width="3"/>
+  <polygon points="717,186 723,199 729,186" fill="#dc2626"/>
+
+  <!-- 雙動滑輪 (x=635, 691; y=172; r=13) 與承重橫桿 -->
+  <circle cx="635" cy="172" r="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="691" cy="172" r="13" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="635" y1="172" x2="691" y2="172" stroke="#1e40af" stroke-width="3.5"/>
+  <line x1="663" y1="172" x2="663" y2="194" stroke="#475569" stroke-width="3.5"/>
+
+  <!-- 重物 W = 12 kg -->
+  <rect x="640" y="194" width="46" height="30" rx="5" fill="#1e293b"/>
+  <text x="663" y="214" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">W</text>
+  <text x="610" y="213" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">12 kg</text>
+
+  <!-- 標示 4 股繩承重與拉力 -->
+  <text x="600" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">4股繩</text>
+  <text x="600" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">(n=4)</text>
+  <text x="772" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">拉力 F</text>
+  <text x="772" y="193" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">＝ 3 kg</text>
+
+  <!-- 公式膠囊與說明 -->
+  <rect x="582" y="238" width="222" height="28" rx="14" fill="#dbeafe" stroke="#60a5fa"/>
+  <text x="693" y="257" text-anchor="middle" font-size="13" font-weight="700" fill="#1e40af">拉力 F ＝ W ÷ n（省力 n 倍）</text>
+  <text x="693" y="288" text-anchor="middle" font-size="13" fill="#334155">n ＝ 承重繩段數（兼顧省力與</text>
+  <text x="693" y="308" text-anchor="middle" font-size="13" fill="#334155">向下拉繩，用於吊橋與吊重物）</text>
+</svg>

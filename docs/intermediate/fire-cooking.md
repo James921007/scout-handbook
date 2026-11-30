@@ -10,8 +10,8 @@
     知道刀、斧及鋸子的保護法及使用法。
 
 <figure markdown="span">
-  ![火媒棒削法、刀斧安全圈與三大經典架柴法圖解](../assets/svg/intermediate/fire-lays-tools.svg)
-  <figcaption>圖 1：火媒棒削法（左上）、刀斧安全圈與遞交原則（右上）及塔形／井字／星形架柴法（下）</figcaption>
+  ![刀斧鋸安全圈與正確握背遞交法圖解](../assets/svg/intermediate/tool-safety-circle.svg)
+  <figcaption>圖 1：刀、斧、鋸 360° 安全圈（無人區）與正確握背遞交法</figcaption>
 </figure>
 
 ### 一、構造與安全圈（Blood Circle）
@@ -47,6 +47,11 @@
 - 選擇一根長約 20～30 公分、直徑 2～3 公分、**乾燥直紋無樹節的軟木**（如杉木、松木）。
 - 握穩頂端，將底端抵在堅硬砧木上，小刀以極小角度（約 15°）**由上往下薄削**，讓木屑像刨花一樣捲曲，但**底部留在木棒上不削斷**。
 - 繞木棒四周層層削出細密捲曲的羽毛狀木屑（越薄越易點燃），底部保留一段手握把即成火媒棒！
+
+<figure markdown="span">
+  ![火媒棒削法與四種經典野外架柴法圖解](../assets/svg/intermediate/fire-lays-featherstick.svg)
+  <figcaption>圖 2：火媒棒（Feather Stick）削法與塔形柴、井字柴、星形柴、獵人柴四種經典架柴法</figcaption>
+</figure>
 
 ### 三、常見架柴法（Fire Lays）
 

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 360" width="840" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="360" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e3a8a">中華民國國旗 3:2 幾何比例與十二道白日光芒尺寸圖</text>
+
+  <!-- 左側面板：全旗 3:2 幾何比例圖 -->
+  <rect x="20" y="50" width="458" height="290" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>
+
+  <!-- 國旗本體 330 x 220 (完全符合 3:2)，起始於 (116, 94) -->
+  <g transform="translate(116, 94)">
+    <!-- 滿地紅 -->
+    <rect x="0" y="0" width="330" height="220" fill="#fe0000" stroke="#1e293b" stroke-width="1.6"/>
+    <!-- 青天 165 x 110 (佔全旗 1/4) -->
+    <rect x="0" y="0" width="165" height="110" fill="#000095"/>
+    <!-- 青天中心十字虛線 -->
+    <line x1="82.5" y1="0" x2="82.5" y2="110" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4,3"/>
+    <line x1="0" y1="55" x2="165" y2="55" stroke="#93c5fd" stroke-width="1" stroke-dasharray="4,3"/>
+    <!-- 十二道光芒白日 (青天橫長165 -> 白日半徑R=20.625, 青圈外半徑24.06, 光芒尖端2R=41.25) -->
+    <g transform="translate(82.5, 55)">
+      <g fill="#ffffff">
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(30)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(60)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(90)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(120)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(150)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(180)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(210)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(240)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(270)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(300)"/>
+        <polygon points="0,-41.25 5.5,-20 -5.5,-20" transform="rotate(330)"/>
+      </g>
+      <circle cx="0" cy="0" r="24.06" fill="#000095"/>
+      <circle cx="0" cy="0" r="20.625" fill="#ffffff"/>
+    </g>
+
+    <!-- 頂部尺寸標註：橫度 = 3 -->
+    <line x1="0" y1="-18" x2="330" y2="-18" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="0" y1="-24" x2="0" y2="-12" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="330" y1="-24" x2="330" y2="-12" stroke="#1e293b" stroke-width="1.5"/>
+    <rect x="114" y="-29" width="102" height="20" rx="4" fill="#ffffff"/>
+    <text x="165" y="-14" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">橫度（長）= 3</text>
+
+    <!-- 左側尺寸標註：縱度 = 2 -->
+    <line x1="-18" y1="0" x2="-18" y2="220" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="-24" y1="0" x2="-12" y2="0" stroke="#1e293b" stroke-width="1.5"/>
+    <line x1="-24" y1="220" x2="-12" y2="220" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="-56" y="106" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">縱度</text>
+    <text x="-56" y="125" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">= 2</text>
+
+    <!-- 青天橫長 1/2 標註（位於紅地內） -->
+    <line x1="2" y1="126" x2="165" y2="126" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="2" y1="120" x2="2" y2="132" stroke="#ffffff" stroke-width="1.5"/>
+    <line x1="165" y1="120" x2="165" y2="132" stroke="#ffffff" stroke-width="1.5"/>
+    <text x="84" y="150" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ffffff">青天長寬各佔 1/2</text>
+    <text x="84" y="172" text-anchor="middle" font-size="13" fill="#fee2e2">（面積佔全旗 1/4）</text>
+
+    <!-- 滿地紅區域標註 -->
+    <text x="248" y="104" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">滿地紅</text>
+    <text x="248" y="126" text-anchor="middle" font-size="13" fill="#fee2e2">（面積佔 3/4）</text>
+  </g>
+
+  <!-- 右側面板：十二道白日光芒放大比例與口訣 -->
+  <rect x="494" y="50" width="326" height="290" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.6"/>
+  <text x="657" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">白日與十二道光芒尺寸放大圖</text>
+
+  <!-- 放大白日光芒圖（青底框） -->
+  <rect x="514" y="84" width="286" height="122" rx="8" fill="#000095"/>
+  <g transform="translate(612, 145)">
+    <!-- 光芒外圈虛線 (r=48) -->
+    <circle cx="0" cy="0" r="48" fill="none" stroke="#93c5fd" stroke-width="1.2" stroke-dasharray="4,3"/>
+    <!-- 十二道光芒 -->
+    <g fill="#ffffff">
+      <polygon points="0,-48 6.4,-23 -6.4,-23"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(30)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(60)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(90)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(120)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(150)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(180)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(210)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(240)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(270)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(300)"/>
+      <polygon points="0,-48 6.4,-23 -6.4,-23" transform="rotate(330)"/>
+    </g>
+    <!-- 青圈 (寬度 R/6 -> 半徑 28) 與白日 (半徑 R=24) -->
+    <circle cx="0" cy="0" r="28" fill="#000095"/>
+    <circle cx="0" cy="0" r="24" fill="#ffffff"/>
+    <!-- 半徑 R 標示 -->
+    <line x1="0" y1="0" x2="24" y2="0" stroke="#dc2626" stroke-width="2"/>
+    <circle cx="0" cy="0" r="2.5" fill="#dc2626"/>
+    <!-- 30度夾角標示線 -->
+    <line x1="0" y1="-48" x2="0" y2="-56" stroke="#fde047" stroke-width="1.5"/>
+    <line x1="24" y1="-41.5" x2="28" y2="-48.5" stroke="#fde047" stroke-width="1.5"/>
+    <path d="M 3,-52 A 52,52 0 0,1 24,-46" fill="none" stroke="#fde047" stroke-width="1.5"/>
+    <text x="20" y="-49" font-size="12" font-weight="700" fill="#fde047">30°</text>
+  </g>
+  <!-- 放大圖右側標示說明 -->
+  <text x="676" y="118" font-size="13" font-weight="700" fill="#fde047">白日半徑 ＝ R</text>
+  <text x="676" y="142" font-size="13" font-weight="700" fill="#ffffff">中心至芒尖 ＝ 2R</text>
+  <text x="676" y="166" font-size="13" fill="#bfdbfe">青圈寬度 ＝ R/6</text>
+  <text x="676" y="190" font-size="13" fill="#bfdbfe">12 道光芒各 30°</text>
+
+  <!-- 底部四大比例口訣 -->
+  <rect x="510" y="216" width="294" height="114" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <text x="524" y="238" font-size="14" font-weight="700" fill="#1e3a8a">《國徽國旗法》四大核心比例</text>
+  <text x="524" y="261" font-size="13.5" fill="#1e293b">1. 全旗橫縱比 ＝ 3：2，青天佔 1/4</text>
+  <text x="524" y="282" font-size="13.5" fill="#1e293b">2. 白日半徑：青天橫長 ＝ 1：8</text>
+  <text x="524" y="303" font-size="13.5" fill="#1e293b">3. 白日半徑：中心至芒尖 ＝ 1：2</text>
+  <text x="524" y="323" font-size="13.5" fill="#1e293b">4. 上下左右光芒正對正北南西東</text>
+</svg>

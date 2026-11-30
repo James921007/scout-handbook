@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="860" height="340" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="859" height="339" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="860" height="46" fill="#3f6212" rx="12"/>
+  <rect x="0" y="32" width="860" height="14" fill="#3f6212"/>
+  <text x="430" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">童軍露營四種簡易營地設施結構示意圖</text>
+
+  <!-- Card 1: 簡易鞋架 -->
+  <g transform="translate(16, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#ecfccb" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#ecfccb"/>
+    <text x="99" y="22" text-anchor="middle" fill="#365314" font-size="15" font-weight="700">1. 簡易鞋架</text>
+
+    <!-- Shoe Rack Illustration -->
+    <g transform="translate(18, 44)">
+      <!-- Ground -->
+      <line x1="6" y1="106" x2="156" y2="106" stroke="#84cc16" stroke-width="2.5"/>
+      <!-- Side A-legs -->
+      <line x1="22" y1="106" x2="36" y2="42" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="140" y1="106" x2="126" y2="42" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Two Horizontal Bars -->
+      <line x1="18" y1="84" x2="144" y2="84" stroke="#d97706" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="26" y1="54" x2="136" y2="54" stroke="#d97706" stroke-width="5.5" stroke-linecap="round"/>
+      <!-- Square Lashings (red dots/crosses) -->
+      <circle cx="27" cy="84" r="4.5" fill="#dc2626"/>
+      <circle cx="135" cy="84" r="4.5" fill="#dc2626"/>
+      <circle cx="33" cy="54" r="4.5" fill="#dc2626"/>
+      <circle cx="129" cy="54" r="4.5" fill="#dc2626"/>
+      <!-- Upside-down Shoes resting on upper bar -->
+      <path d="M44,54 L44,32 C44,24 58,24 62,36 L66,54 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4"/>
+      <path d="M74,54 L74,32 C74,24 88,24 92,36 L96,54 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.4"/>
+      <path d="M104,54 L104,34 C104,26 116,26 120,38 L122,54 Z" fill="#0f766e" stroke="#115e59" stroke-width="1.4"/>
+      <text x="81" y="16" text-anchor="middle" fill="#1e40af" font-size="12.5" font-weight="700">鞋口朝下倒放</text>
+    </g>
+
+    <line x1="14" y1="164" x2="184" y2="164" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="186" text-anchor="middle" fill="#365314" font-size="13.5" font-weight="700">主要繩結：方回結</text>
+    <text x="99" y="208" text-anchor="middle" fill="#475569" font-size="13">置帳篷外，鞋口朝下放</text>
+    <text x="99" y="227" text-anchor="middle" fill="#475569" font-size="13">防夜露沾濕與昆蟲爬入</text>
+  </g>
+
+  <!-- Card 2: 毛巾／晾衣架 -->
+  <g transform="translate(226, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#ecfccb" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#ecfccb"/>
+    <text x="99" y="22" text-anchor="middle" fill="#365314" font-size="15" font-weight="700">2. 毛巾／晾衣架</text>
+
+    <!-- Drying Rack Illustration -->
+    <g transform="translate(18, 44)">
+      <line x1="6" y1="106" x2="156" y2="106" stroke="#84cc16" stroke-width="2.5"/>
+      <!-- Left Shear-Lashing Legs -->
+      <line x1="18" y1="106" x2="40" y2="24" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <line x1="46" y1="106" x2="24" y2="24" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <!-- Right Shear-Lashing Legs -->
+      <line x1="116" y1="106" x2="138" y2="24" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <line x1="144" y1="106" x2="122" y2="24" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <!-- Top Horizontal Pole -->
+      <line x1="16" y1="36" x2="146" y2="36" stroke="#d97706" stroke-width="6" stroke-linecap="round"/>
+      <!-- Shear Lashings -->
+      <circle cx="32" cy="36" r="5" fill="#dc2626"/>
+      <circle cx="130" cy="36" r="5" fill="#dc2626"/>
+      <!-- Hanging Towel & Shirt -->
+      <rect x="48" y="34" width="28" height="44" rx="3" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+      <line x1="52" y1="68" x2="72" y2="68" stroke="#e0f2fe" stroke-width="2"/>
+      <rect x="88" y="34" width="24" height="36" rx="3" fill="#fb923c" stroke="#c2410c" stroke-width="1.5"/>
+      <text x="81" y="16" text-anchor="middle" fill="#b91c1c" font-size="12.5" font-weight="700">兩側剪立結撐高</text>
+    </g>
+
+    <line x1="14" y1="164" x2="184" y2="164" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="186" text-anchor="middle" fill="#365314" font-size="13.5" font-weight="700">主要繩結：剪立結</text>
+    <text x="99" y="208" text-anchor="middle" fill="#475569" font-size="13">兩側交叉架起上方橫桿</text>
+    <text x="99" y="227" text-anchor="middle" fill="#475569" font-size="13">晾掛毛巾衣物通風衛生</text>
+  </g>
+
+  <!-- Card 3: 三腳餐具架 -->
+  <g transform="translate(436, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#ecfccb" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#ecfccb"/>
+    <text x="99" y="22" text-anchor="middle" fill="#365314" font-size="15" font-weight="700">3. 三腳餐具架</text>
+
+    <!-- Tripod Utensil Rack Illustration -->
+    <g transform="translate(18, 44)">
+      <line x1="6" y1="106" x2="156" y2="106" stroke="#84cc16" stroke-width="2.5"/>
+      <!-- Tripod 3 Poles -->
+      <line x1="81" y1="16" x2="26" y2="106" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="81" y1="16" x2="136" y2="106" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+      <line x1="81" y1="16" x2="86" y2="102" stroke="#92400e" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- Apex Lashing -->
+      <circle cx="81" cy="22" r="6" fill="#dc2626"/>
+      <!-- Mid Shelf Crossbar -->
+      <line x1="36" y1="68" x2="126" y2="68" stroke="#d97706" stroke-width="5" stroke-linecap="round"/>
+      <!-- Hanging Pot & Mug -->
+      <line x1="64" y1="68" x2="64" y2="78" stroke="#475569" stroke-width="2"/>
+      <rect x="52" y="78" width="24" height="18" rx="3" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+      <line x1="102" y1="68" x2="102" y2="80" stroke="#475569" stroke-width="2"/>
+      <rect x="94" y="80" width="16" height="14" rx="2" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+      <!-- Top Hanging Basin/Pan -->
+      <line x1="81" y1="28" x2="81" y2="44" stroke="#475569" stroke-width="2"/>
+      <ellipse cx="81" cy="50" rx="18" ry="8" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+    </g>
+
+    <line x1="14" y1="164" x2="184" y2="164" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="186" text-anchor="middle" fill="#365314" font-size="13.5" font-weight="700">主要繩結：三腳架結</text>
+    <text x="99" y="208" text-anchor="middle" fill="#475569" font-size="13">三根竹竿頂端綑綁撐開</text>
+    <text x="99" y="227" text-anchor="middle" fill="#475569" font-size="13">懸掛鍋具碗杯離地防沙</text>
+  </g>
+
+  <!-- Card 4: 分類垃圾架 -->
+  <g transform="translate(646, 58)">
+    <rect width="198" height="238" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="198" height="32" fill="#ecfccb" rx="10"/>
+    <rect y="20" width="198" height="12" fill="#ecfccb"/>
+    <text x="99" y="22" text-anchor="middle" fill="#365314" font-size="15" font-weight="700">4. 分類垃圾架</text>
+
+    <!-- Trash Sorting Frame Illustration -->
+    <g transform="translate(14, 44)">
+      <line x1="4" y1="106" x2="166" y2="106" stroke="#84cc16" stroke-width="2.5"/>
+      <!-- Frame Posts & Top Rail -->
+      <line x1="18" y1="106" x2="18" y2="28" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <line x1="152" y1="106" x2="152" y2="28" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+      <line x1="10" y1="36" x2="160" y2="36" stroke="#d97706" stroke-width="5.5" stroke-linecap="round"/>
+      <circle cx="18" cy="36" r="4.5" fill="#dc2626"/>
+      <circle cx="152" cy="36" r="4.5" fill="#dc2626"/>
+      <!-- 3 Hanging Trash Bags -->
+      <!-- Bag 1: 一般 -->
+      <path d="M28,38 L62,38 L65,92 C65,96 60,98 45,98 C30,98 25,96 25,92 Z" fill="#94a3b8" stroke="#475569" stroke-width="1.4"/>
+      <text x="45" y="72" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">一般</text>
+      <!-- Bag 2: 回收 -->
+      <path d="M68,38 L102,38 L105,92 C105,96 100,98 85,98 C70,98 65,96 65,92 Z" fill="#38bdf8" stroke="#0284c7" stroke-width="1.4"/>
+      <text x="85" y="72" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">回收</text>
+      <!-- Bag 3: 廚餘 -->
+      <path d="M108,38 L142,38 L145,92 C145,96 140,98 125,98 C110,98 105,96 105,92 Z" fill="#4ade80" stroke="#15803d" stroke-width="1.4"/>
+      <text x="125" y="72" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">廚餘</text>
+    </g>
+
+    <line x1="14" y1="164" x2="184" y2="164" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="99" y="186" text-anchor="middle" fill="#365314" font-size="13.5" font-weight="700">主要繩結：方回／剪立結</text>
+    <text x="99" y="208" text-anchor="middle" fill="#475569" font-size="13">落實一般、回收、廚餘分類</text>
+    <text x="99" y="227" text-anchor="middle" fill="#475569" font-size="13">夜間束口懸高防動物翻找</text>
+  </g>
+
+  <!-- Bottom Principle Strip -->
+  <rect x="16" y="304" width="828" height="28" fill="#ecfccb" stroke="#bef264" rx="6"/>
+  <text x="430" y="323" text-anchor="middle" fill="#365314" font-size="13.5" font-weight="700">搭設鐵則：善用竹竿、枯木與繩結（方回結、十字結、剪立結），不挖地、不釘樹幹，拔營徹底拆解復原！</text>
+</svg>

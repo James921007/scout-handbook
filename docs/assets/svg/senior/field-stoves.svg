@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="860" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">三種野外炊事爐灶結構圖（溝灶・石灶／獵人灶・架高灶）</text>
+
+  <!-- ==================== 1. 溝灶 (x=20, w=264) ==================== -->
+  <rect x="20" y="48" width="264" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="34" y="58" width="236" height="28" rx="14" fill="#15803d"/>
+  <text x="152" y="77" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">一、溝灶（Trench Fire）</text>
+
+  <!-- 溝灶剖面圖 -->
+  <rect x="34" y="96" width="236" height="148" rx="8" fill="#f0f9ff" stroke="#e2e8f0"/>
+  <!-- 土壤與草皮剖面 -->
+  <rect x="34" y="164" width="236" height="80" rx="4" fill="#d6b48c"/>
+  <rect x="34" y="160" width="236" height="9" fill="#4ade80"/>
+  <!-- 挖開的斜底溝槽（迎風口寬深 -> 尾端窄淺） -->
+  <polygon points="74,160 226,160 218,186 112,218 82,218" fill="#57534e" stroke="#44403c" stroke-width="1.5"/>
+  <!-- 炭火與火焰 -->
+  <path d="M126,204 Q134,174 146,188 Q154,166 164,186 Q172,174 176,202 Z" fill="#f97316"/>
+  <path d="M138,204 Q148,182 156,192 Q162,182 166,204 Z" fill="#fde047"/>
+  <!-- 架在溝緣的鍋具 -->
+  <rect x="118" y="138" width="66" height="26" rx="4" fill="#475569" stroke="#1e293b" stroke-width="1.6"/>
+  <line x1="110" y1="146" x2="118" y2="146" stroke="#1e293b" stroke-width="3"/>
+  <line x1="184" y1="146" x2="192" y2="146" stroke="#1e293b" stroke-width="3"/>
+  <rect x="114" y="160" width="76" height="4" fill="#1e293b"/>
+
+  <!-- 進風口藍色氣流箭頭 -->
+  <path d="M44,148 Q70,150 92,186" fill="none" stroke="#0284c7" stroke-width="2.5"/>
+  <polygon points="87,186 96,192 95,181" fill="#0284c7"/>
+  <text x="42" y="114" font-size="12" font-weight="700" fill="#0369a1">進風口</text>
+  <text x="42" y="130" font-size="11" fill="#0369a1">(寬深25cm)</text>
+
+  <!-- 尾端排煙道 -->
+  <path d="M186,184 Q210,172 220,144" fill="none" stroke="#64748b" stroke-width="2.2" stroke-dasharray="4,3"/>
+  <polygon points="216,147 221,137 225,148" fill="#64748b"/>
+  <text x="240" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">排煙道</text>
+  <text x="240" y="129" text-anchor="middle" font-size="11" fill="#64748b">(窄淺)</text>
+
+  <!-- 底部文字說明 -->
+  <text x="38" y="268" font-size="13" font-weight="700" fill="#1e293b">• 順風挖掘，防風省柴、火勢集中</text>
+  <text x="38" y="290" font-size="13" fill="#334155">• 先完整鏟起草皮保濕，拔營回填</text>
+  <text x="38" y="311" font-size="12" fill="#15803d">適用：強風開闊地、短期野炊</text>
+
+  <!-- ==================== 2. 石灶／獵人灶 (x=298, w=264) ==================== -->
+  <rect x="298" y="48" width="264" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="312" y="58" width="236" height="28" rx="14" fill="#b45309"/>
+  <text x="430" y="77" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">二、石灶／獵人灶（V 字形）</text>
+
+  <!-- V 字石灶俯視示意圖 -->
+  <rect x="312" y="96" width="236" height="148" rx="8" fill="#fefce8" stroke="#e2e8f0"/>
+  <!-- 進風箭頭 -->
+  <line x1="322" y1="170" x2="360" y2="170" stroke="#0284c7" stroke-width="2.8"/>
+  <polygon points="356,164 368,170 356,176" fill="#0284c7"/>
+  <text x="342" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">迎風口</text>
+
+  <!-- V 字形上排石塊 -->
+  <g fill="#94a3b8" stroke="#475569" stroke-width="1.6">
+    <ellipse cx="386" cy="126" rx="18" ry="12"/>
+    <ellipse cx="422" cy="134" rx="18" ry="11"/>
+    <ellipse cx="458" cy="143" rx="17" ry="11"/>
+    <ellipse cx="494" cy="152" rx="16" ry="10"/>
+    <!-- 尾端檔石 -->
+    <ellipse cx="520" cy="170" rx="12" ry="16"/>
+    <!-- V 字形下排石塊 -->
+    <ellipse cx="386" cy="214" rx="18" ry="12"/>
+    <ellipse cx="422" cy="206" rx="18" ry="11"/>
+    <ellipse cx="458" cy="197" rx="17" ry="11"/>
+    <ellipse cx="494" cy="188" rx="16" ry="10"/>
+  </g>
+  <!-- 中間柴火與大小雙鍋位置 -->
+  <ellipse cx="406" cy="170" rx="22" ry="16" fill="#fb923c" opacity="0.85"/>
+  <ellipse cx="406" cy="170" rx="13" ry="9" fill="#fde047"/>
+  <circle cx="406" cy="170" r="26" fill="none" stroke="#1e293b" stroke-width="2" stroke-dasharray="4,3"/>
+  <text x="406" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#7c2d12">大鍋強火</text>
+
+  <circle cx="476" cy="170" r="19" fill="#fef3c7" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <text x="476" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">小鍋</text>
+  <text x="476" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">保溫</text>
+
+  <text x="430" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#78350f">俯視圖：前寬生火 → 後窄保溫</text>
+
+  <!-- 底部文字說明 -->
+  <text x="316" y="268" font-size="13" font-weight="700" fill="#1e293b">• 乾燥硬石排成 V 字，免挖土快搭</text>
+  <text x="316" y="290" font-size="13" font-weight="700" fill="#dc2626">• 嚴禁撿溪邊濕石（加熱易爆裂！）</text>
+  <text x="316" y="311" font-size="12" fill="#b45309">適用：可同時放置大小兩口鍋具</text>
+
+  <!-- ==================== 3. 架高灶 (x=576, w=264) ==================== -->
+  <rect x="576" y="48" width="264" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="590" y="58" width="236" height="28" rx="14" fill="#0369a1"/>
+  <text x="708" y="77" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">三、架高灶（Altar Fire）</text>
+
+  <!-- 架高灶結構示意圖 -->
+  <rect x="590" y="96" width="236" height="148" rx="8" fill="#f0fdf4" stroke="#e2e8f0"/>
+  <!-- 地面草地 -->
+  <rect x="590" y="226" width="236" height="18" rx="4" fill="#86efac"/>
+  <text x="708" y="239" text-anchor="middle" font-size="11" font-weight="700" fill="#14532d">完整保護下方草皮不燒毀</text>
+
+  <!-- 四腳木支架與斜撐 -->
+  <line x1="636" y1="168" x2="626" y2="226" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+  <line x1="780" y1="168" x2="790" y2="226" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+  <line x1="654" y1="168" x2="648" y2="224" stroke="#78350f" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="762" y1="168" x2="768" y2="224" stroke="#78350f" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 橫桿與方回結 -->
+  <line x1="628" y1="198" x2="788" y2="198" stroke="#b45309" stroke-width="5"/>
+  <circle cx="632" cy="198" r="4.5" fill="#fef08a" stroke="#78350f" stroke-width="1.5"/>
+  <circle cx="784" cy="198" r="4.5" fill="#fef08a" stroke="#78350f" stroke-width="1.5"/>
+
+  <!-- 上方密排木排層 -->
+  <rect x="624" y="160" width="168" height="12" rx="4" fill="#b45309" stroke="#78350f" stroke-width="1.4"/>
+  <!-- 防火隔熱濕泥沙層 (≥ 10cm) -->
+  <rect x="630" y="142" width="156" height="18" rx="3" fill="#a8a29e" stroke="#57534e" stroke-width="1.5"/>
+  <text x="708" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">防火濕泥沙層 ≥ 10cm</text>
+  <!-- 火焰與鍋具 -->
+  <path d="M686,142 Q696,118 708,130 Q718,114 728,142 Z" fill="#f97316"/>
+  <path d="M696,142 Q706,126 716,142 Z" fill="#fde047"/>
+  <rect x="678" y="106" width="60" height="22" rx="4" fill="#475569" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="708" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">炊事鍋</text>
+
+  <!-- 側邊標示高度 -->
+  <text x="610" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">腰高</text>
+  <text x="806" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">木排</text>
+
+  <!-- 底部文字說明 -->
+  <text x="594" y="268" font-size="13" font-weight="700" fill="#1e293b">• 站立炊事不傷腰，零草皮破壞</text>
+  <text x="594" y="290" font-size="13" fill="#334155">• 隔熱泥沙須定時灑水防燒穿木排</text>
+  <text x="594" y="311" font-size="12" fill="#0369a1">適用：長期營地、環保無痕露營</text>
+</svg>

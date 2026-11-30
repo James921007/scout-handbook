@@ -95,11 +95,6 @@
 !!! quote "進程合格標準"
     3. 能辨識、預防並處理野外惱人與有毒生物（台灣鋏蠓、螞蝗、隱翅蟲、硬蜱、恙蟲、蜂、蛇、蕈菇、咬人貓、菇婆芋等）所造成的傷害。
 
-<figure markdown="span">
-  ![CPR+AED貼片位置、哈姆立克法與台灣野外毒物急救速查圖](../assets/svg/senior/first-aid-venomous-aed.svg)
-  <figcaption>圖 1：民眾版 CPR+AED（叫叫壓電）、哈姆立克法操作與台灣野外有毒生物急救黃金守則。</figcaption>
-</figure>
-
 | 生物名稱 | 辨識與習性 | 預防方式 | 正確處理步驟 |
 | :--- | :--- | :--- | :--- |
 | **1. 台灣鋏蠓**<br>（小黑蚊） | 體長僅約 1.4 mm 黑色微小吸血昆蟲，非蚊子；喜棲潮濕青苔處，白天叮咬裸露小腿手臂，奇癢無比。 | 著長袖長褲（最有效）、噴塗含 **DEET（敵避）或 Picaridin（派卡瑞丁）** 之合格防蚊液。 | 冰敷止癢、塗抹止癢藥膏；**切勿抓破**以免引起蜂窩性組織炎。 |
@@ -121,8 +116,8 @@
     4. 能應用各種包紮技巧實施骨折固定。
 
 <figure markdown="span">
-  ![骨折夾板固定原則與簡易衣棍擔架製作圖解](../assets/svg/senior/first-aid-fracture-stretcher.svg)
-  <figcaption>圖 2：前臂骨折夾板固定五大要點，以及運用雙童軍棍與上衣製作簡易擔架步驟。</figcaption>
+  ![骨折夾板固定原則圖解](../assets/svg/senior/fracture-splinting.svg)
+  <figcaption>圖 1：前臂骨折夾板固定原則（超過上下兩關節、加軟墊、避開傷口綁紮、檢視末梢循環）。</figcaption>
 </figure>
 
 #### 骨折固定五大原則
@@ -172,6 +167,11 @@
 
 #### 簡易擔架製作（衣棍擔架）
 
+<figure markdown="span">
+  ![簡易衣棍擔架製作步驟圖解](../assets/svg/senior/improvised-stretcher.svg)
+  <figcaption>圖 2：利用 2 根粗木棍與 2～3 件童軍襯衫製作簡易衣棍擔架步驟與承重檢核。</figcaption>
+</figure>
+
 1. 準備 **2 根堅固木棍（童軍棍，約 2 公尺長）** 與 **2 件厚實長袖童軍襯衫或外套**。
 2. 將衣服所有鈕扣扣牢（或拉鍊拉緊），把**兩隻衣袖往衣服內側反翻**。
 3. 將兩根木棍分別貫穿兩件衣服左右兩側的內袖筒（兩件衣服下擺與衣領相接，鈕扣面朝下），拉平床面即成。
@@ -185,6 +185,11 @@
 <figure markdown="span">
   ![AED 自動體外心臟電擊去顫器](../assets/images/photos/skill_aed.jpg)
   <figcaption>公共場所常見之 AED 自動體外心臟電擊去顫器（Wikimedia Commons / CC BY-SA 4.0）</figcaption>
+</figure>
+
+<figure markdown="span">
+  ![CPR 與 AED 操作流程及成人電擊貼片黏貼位置圖解](../assets/svg/senior/aed-pads-flow.svg)
+  <figcaption>圖 3：民眾版 CPR「叫叫壓電」、AED「開貼插電」口訣與成人電擊貼片標準位置。</figcaption>
 </figure>
 
 !!! quote "進程合格標準"
@@ -213,6 +218,11 @@
 
 !!! quote "進程合格標準"
     8. 能實施異物梗塞時的急救法。
+
+<figure markdown="span">
+  ![異物梗塞哈姆立克法操作步驟圖解](../assets/svg/senior/heimlich-maneuver.svg)
+  <figcaption>圖 4：哈姆立克法（腹部推壓法）站位、握拳定位與「向內向上」擠壓步驟。</figcaption>
+</figure>
 
 - **輕度梗塞**（尚能用力咳嗽、發聲）：鼓勵傷患持續大力咳嗽，切勿拍背干擾，並在旁密切觀察。
 - **重度梗塞（意識清醒之成人與 1 歲以上兒童）**：傷患雙手掐脖（通用求救手勢）、無法發聲或臉色發紫，立刻實施**哈姆立克法（腹部推壓法）**：

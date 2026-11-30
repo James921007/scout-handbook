@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框與底色 -->
+  <rect width="840" height="320" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#1e3a8a">小隊四種常用集合隊形（小隊操法）</text>
+
+  <!-- 向量圖例列（無特殊字元，純 SVG 向量圖示） -->
+  <rect x="76" y="44" width="688" height="30" rx="15" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3"/>
+  <!-- 紅星：隊長／指揮者 -->
+  <polygon points="108,50 110.5,56.5 117.5,56.5 112,60.5 114,67 108,63 102,67 104,60.5 98.5,56.5 105.5,56.5" fill="#dc2626"/>
+  <text x="124" y="64" font-size="13.5" font-weight="700" fill="#b91c1c">隊長／指揮者</text>
+  <!-- 綠方：小隊長 -->
+  <rect x="242" y="52" width="14" height="14" rx="2" fill="#166534"/>
+  <text x="264" y="64" font-size="13.5" font-weight="700" fill="#166534">小隊長（基準）</text>
+  <!-- 藍圓：隊員 -->
+  <circle cx="404" cy="59" r="7" fill="#2563eb"/>
+  <text x="418" y="64" font-size="13.5" font-weight="700" fill="#1d4ed8">隊員</text>
+  <!-- 橘三角：副小隊長 -->
+  <polygon points="484,51 476,66 492,66" fill="#d97706"/>
+  <text x="500" y="64" font-size="13.5" font-weight="700" fill="#b45309">副小隊長（押隊）</text>
+  <!-- 面向箭頭 -->
+  <line x1="636" y1="64" x2="636" y2="52" stroke="#64748b" stroke-width="2"/>
+  <polygon points="636,49 632,55 640,55" fill="#64748b"/>
+  <text x="648" y="64" font-size="13" fill="#475569">面向指揮者</text>
+
+  <!-- 卡片 1：橫隊 -->
+  <rect x="20" y="84" width="190" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="115" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">1. 橫隊</text>
+  <!-- 指揮者（上方） -->
+  <polygon points="115,122 117.5,128.5 124.5,128.5 119,132.5 121,139 115,135 109,139 111,132.5 105.5,128.5 112.5,128.5" fill="#dc2626"/>
+  <!-- 面向指引箭頭 -->
+  <line x1="115" y1="166" x2="115" y2="148" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="3,2"/>
+  <polygon points="115,144 111,150 119,150" fill="#94a3b8"/>
+  <!-- 一列隊員面向指揮者（隊伍右端＝觀者右側為小隊長，左端為副小隊長） -->
+  <polygon points="45,172 38,186 52,186" fill="#d97706"/>
+  <circle cx="68" cy="179" r="6.5" fill="#2563eb"/>
+  <circle cx="91" cy="179" r="6.5" fill="#2563eb"/>
+  <circle cx="115" cy="179" r="6.5" fill="#2563eb"/>
+  <circle cx="139" cy="179" r="6.5" fill="#2563eb"/>
+  <circle cx="162" cy="179" r="6.5" fill="#2563eb"/>
+  <rect x="178" y="172" width="13" height="13" rx="2" fill="#166534"/>
+  <!-- 左右端輔助標籤 -->
+  <text x="45" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">副隊</text>
+  <text x="184" y="206" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">小隊長</text>
+  <rect x="30" y="220" width="170" height="74" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="115" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">小隊長居最右端基準</text>
+  <text x="115" y="264" text-anchor="middle" font-size="13" fill="#475569">副小隊長居最左端</text>
+  <text x="115" y="284" text-anchor="middle" font-size="13" fill="#1d4ed8">用途：點名、檢閱、頒獎</text>
+
+  <!-- 卡片 2：單縱隊 -->
+  <rect x="223" y="84" width="190" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="318" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">2. 單縱隊</text>
+  <!-- 指揮者 -->
+  <polygon points="318,116 320.5,122.5 327.5,122.5 322,126.5 324,133 318,129 312,133 314,126.5 308.5,122.5 315.5,122.5" fill="#dc2626"/>
+  <!-- 縱隊由前到後 -->
+  <rect x="311.5" y="137" width="13" height="13" rx="2" fill="#166534"/>
+  <text x="334" y="148" font-size="12" font-weight="700" fill="#166534">領頭</text>
+  <circle cx="318" cy="161" r="5.8" fill="#2563eb"/>
+  <circle cx="318" cy="176" r="5.8" fill="#2563eb"/>
+  <circle cx="318" cy="191" r="5.8" fill="#2563eb"/>
+  <polygon points="318,200 311,211 325,211" fill="#d97706"/>
+  <text x="334" y="209" font-size="12" font-weight="700" fill="#b45309">殿後</text>
+  <rect x="233" y="220" width="170" height="74" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="318" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">縱向排成一路縱隊</text>
+  <text x="318" y="264" text-anchor="middle" font-size="13" fill="#475569">小隊長領隊、副隊押尾</text>
+  <text x="318" y="284" text-anchor="middle" font-size="13" fill="#1d4ed8">用途：行軍、健行、窄路</text>
+
+  <!-- 卡片 3：馬蹄形（U字形） -->
+  <rect x="426" y="84" width="190" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="521" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">3. 馬蹄形（U 字形）</text>
+  <!-- 指揮者位於開口正中 -->
+  <polygon points="521,126 523.5,132.5 530.5,132.5 525,136.5 527,143 521,139 515,143 517,136.5 511.5,132.5 518.5,132.5" fill="#dc2626"/>
+  <!-- U字形參考弧 -->
+  <path d="M 468,144 L 468,176 A 53,36 0 0,0 574,176 L 574,144" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- U字形隊員（開口朝指揮者） -->
+  <polygon points="468,136 461,148 475,148" fill="#d97706"/>
+  <circle cx="468" cy="166" r="6" fill="#2563eb"/>
+  <circle cx="478" cy="190" r="6" fill="#2563eb"/>
+  <circle cx="504" cy="204" r="6" fill="#2563eb"/>
+  <circle cx="538" cy="204" r="6" fill="#2563eb"/>
+  <circle cx="564" cy="190" r="6" fill="#2563eb"/>
+  <circle cx="574" cy="166" r="6" fill="#2563eb"/>
+  <rect x="568" y="136" width="12" height="12" rx="2" fill="#166534"/>
+  <rect x="436" y="220" width="170" height="74" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="521" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">圍成 U 字面向指揮者</text>
+  <text x="521" y="264" text-anchor="middle" font-size="13" fill="#475569">全團儀典最標準隊形</text>
+  <text x="521" y="284" text-anchor="middle" font-size="13" fill="#1d4ed8">用途：升降旗、宣誓頒獎</text>
+
+  <!-- 卡片 4：圓形 -->
+  <rect x="629" y="84" width="191" height="220" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.6"/>
+  <text x="724" y="108" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">4. 圓形／半圓形</text>
+  <!-- 圓形虛線軌道 -->
+  <circle cx="724" cy="166" r="42" fill="none" stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- 指揮者居中 -->
+  <polygon points="724,156 726.5,162.5 733.5,162.5 728,166.5 730,173 724,169 718,173 720,166.5 714.5,162.5 721.5,162.5" fill="#dc2626"/>
+  <!-- 圓周排列（8 點均勻分布） -->
+  <rect x="718" y="118" width="12" height="12" rx="2" fill="#166534"/>
+  <circle cx="754" cy="136" r="6" fill="#2563eb"/>
+  <circle cx="766" cy="166" r="6" fill="#2563eb"/>
+  <circle cx="754" cy="196" r="6" fill="#2563eb"/>
+  <circle cx="724" cy="208" r="6" fill="#2563eb"/>
+  <circle cx="694" cy="196" r="6" fill="#2563eb"/>
+  <circle cx="682" cy="166" r="6" fill="#2563eb"/>
+  <polygon points="694,129 687,141 701,141" fill="#d97706"/>
+  <rect x="639" y="220" width="171" height="74" rx="7" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="724" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">以指揮者為中心圍圈</text>
+  <text x="724" y="264" text-anchor="middle" font-size="13" fill="#475569">全體向內便於觀察互動</text>
+  <text x="724" y="284" text-anchor="middle" font-size="13" fill="#1d4ed8">用途：營火、遊戲、教學</text>
+</svg>

@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="840" height="340" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="839" height="339" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="840" height="48" fill="#166534" rx="12"/>
+  <rect x="0" y="34" width="840" height="14" fill="#166534"/>
+  <text x="420" y="31" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">樹葉四大辨識特徵圖解</text>
+
+  <!-- Card 1: 葉型（單葉／複葉／裂葉） -->
+  <g transform="translate(16, 60)">
+    <rect width="193" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="193" height="34" fill="#dcfce7" rx="10"/>
+    <rect y="22" width="193" height="12" fill="#dcfce7"/>
+    <text x="96.5" y="23" text-anchor="middle" fill="#14532d" font-size="15" font-weight="700">1. 葉型（單／複葉）</text>
+
+    <!-- Single Leaf -->
+    <g transform="translate(48, 92)">
+      <path d="M0,-38 C22,-24 24,14 0,30 C-24,14 -22,-24 0,-38 Z" fill="#4ade80" stroke="#15803d" stroke-width="2"/>
+      <line x1="0" y1="-34" x2="0" y2="42" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+      <path d="M0,-14 L-11,-20 M0,-2 L12,-9 M0,10 L-10,3 M0,16 L10,10" stroke="#166534" stroke-width="1.2"/>
+      <text x="0" y="59" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">單葉</text>
+    </g>
+
+    <!-- Pinnate Compound Leaf -->
+    <g transform="translate(142, 92)">
+      <line x1="0" y1="-36" x2="0" y2="42" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
+      <ellipse cx="0" cy="-34" rx="7" ry="12" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="-16" cy="-16" rx="13" ry="7" transform="rotate(-20 -16 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="16" cy="-16" rx="13" ry="7" transform="rotate(20 16 -16)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="-17" cy="2" rx="13" ry="7" transform="rotate(-15 -17 2)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="17" cy="2" rx="13" ry="7" transform="rotate(15 17 2)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="-15" cy="20" rx="12" ry="6.5" transform="rotate(-10 -15 20)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="15" cy="20" rx="12" ry="6.5" transform="rotate(10 15 20)" fill="#22c55e" stroke="#15803d" stroke-width="1.4"/>
+      <text x="0" y="59" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">羽狀複葉</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="16" y1="164" x2="177" y2="164" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="4,3"/>
+
+    <!-- Palmate Lobed Leaf -->
+    <g transform="translate(96.5, 212)">
+      <path d="M0,22 L-10,16 L-34,10 L-22,-2 L-38,-22 L-12,-14 L0,-40 L12,-14 L38,-22 L22,-2 L34,10 L10,16 Z" fill="#fb923c" stroke="#c2410c" stroke-width="1.8" stroke-linejoin="round"/>
+      <line x1="0" y1="22" x2="0" y2="34" stroke="#9a3412" stroke-width="2.2" stroke-linecap="round"/>
+      <path d="M0,18 L0,-34 M0,18 L-30,-17 M0,18 L30,-17" stroke="#9a3412" stroke-width="1.2"/>
+      <text x="0" y="47" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">掌狀裂葉（楓香）</text>
+    </g>
+  </g>
+
+  <!-- Card 2: 葉緣（全緣／鋸齒緣） -->
+  <g transform="translate(221, 60)">
+    <rect width="193" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="193" height="34" fill="#dcfce7" rx="10"/>
+    <rect y="22" width="193" height="12" fill="#dcfce7"/>
+    <text x="96.5" y="23" text-anchor="middle" fill="#14532d" font-size="15" font-weight="700">2. 葉緣（邊緣形狀）</text>
+
+    <!-- Entire Margin -->
+    <g transform="translate(14, 52)">
+      <rect width="165" height="92" fill="#f0fdf4" stroke="#bbf7d0" rx="8"/>
+      <g transform="translate(38, 46)">
+        <path d="M0,-32 C22,-20 22,18 0,30 C-22,18 -22,-20 0,-32 Z" fill="#4ade80" stroke="#15803d" stroke-width="2.5"/>
+        <line x1="0" y1="-28" x2="0" y2="38" stroke="#15803d" stroke-width="1.8"/>
+      </g>
+      <text x="76" y="34" fill="#14532d" font-size="15" font-weight="700">全緣</text>
+      <text x="76" y="56" fill="#334155" font-size="13">平滑無缺刻</text>
+      <text x="76" y="76" fill="#64748b" font-size="13">榕樹、樟樹</text>
+    </g>
+
+    <!-- Serrate Margin -->
+    <g transform="translate(14, 158)">
+      <rect width="165" height="92" fill="#f0fdf4" stroke="#bbf7d0" rx="8"/>
+      <g transform="translate(38, 46)">
+        <path d="M0,-34 L7,-26 L13,-24 L11,-16 L18,-12 L15,-3 L20,3 L14,11 L17,18 L9,24 L0,30 L-9,24 L-17,18 L-14,11 L-20,3 L-15,-3 L-18,-12 L-11,-16 L-13,-24 L-7,-26 Z" fill="#4ade80" stroke="#15803d" stroke-width="2" stroke-linejoin="round"/>
+        <line x1="0" y1="-30" x2="0" y2="38" stroke="#15803d" stroke-width="1.8"/>
+      </g>
+      <text x="76" y="34" fill="#14532d" font-size="15" font-weight="700">鋸齒緣</text>
+      <text x="76" y="56" fill="#334155" font-size="13">邊緣呈鋸齒</text>
+      <text x="76" y="76" fill="#64748b" font-size="13">欒樹、楓香</text>
+    </g>
+  </g>
+
+  <!-- Card 3: 葉序（互生／對生／輪生） -->
+  <g transform="translate(426, 60)">
+    <rect width="193" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="193" height="34" fill="#dcfce7" rx="10"/>
+    <rect y="22" width="193" height="12" fill="#dcfce7"/>
+    <text x="96.5" y="23" text-anchor="middle" fill="#14532d" font-size="15" font-weight="700">3. 葉序（排列方式）</text>
+
+    <!-- Alternate -->
+    <g transform="translate(34, 134)">
+      <line x1="0" y1="-72" x2="0" y2="66" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="-14" cy="-48" rx="14" ry="7" transform="rotate(-25 -14 -48)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="14" cy="-22" rx="14" ry="7" transform="rotate(25 14 -22)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="-14" cy="4" rx="14" ry="7" transform="rotate(-25 -14 4)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="14" cy="30" rx="14" ry="7" transform="rotate(25 14 30)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <text x="0" y="92" text-anchor="middle" fill="#14532d" font-size="14" font-weight="700">互生</text>
+      <text x="0" y="113" text-anchor="middle" fill="#475569" font-size="13">交錯生長</text>
+    </g>
+
+    <!-- Opposite -->
+    <g transform="translate(96.5, 134)">
+      <line x1="0" y1="-72" x2="0" y2="66" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+      <ellipse cx="-14" cy="-38" rx="14" ry="7" transform="rotate(-20 -14 -38)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="14" cy="-38" rx="14" ry="7" transform="rotate(20 14 -38)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="-14" cy="-4" rx="14" ry="7" transform="rotate(-20 -14 -4)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="14" cy="-4" rx="14" ry="7" transform="rotate(20 14 -4)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="-14" cy="30" rx="14" ry="7" transform="rotate(-20 -14 30)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <ellipse cx="14" cy="30" rx="14" ry="7" transform="rotate(20 14 30)" fill="#4ade80" stroke="#15803d" stroke-width="1.5"/>
+      <text x="0" y="92" text-anchor="middle" fill="#14532d" font-size="14" font-weight="700">對生</text>
+      <text x="0" y="113" text-anchor="middle" fill="#475569" font-size="13">兩兩相對</text>
+    </g>
+
+    <!-- Whorled -->
+    <g transform="translate(159, 134)">
+      <line x1="0" y1="-72" x2="0" y2="66" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+      <!-- Upper whorl -->
+      <ellipse cx="-14" cy="-30" rx="13" ry="6" transform="rotate(-22 -14 -30)" fill="#4ade80" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="14" cy="-30" rx="13" ry="6" transform="rotate(22 14 -30)" fill="#4ade80" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="0" cy="-16" rx="6" ry="12" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+      <circle cx="0" cy="-26" r="3" fill="#78350f"/>
+      <!-- Lower whorl -->
+      <ellipse cx="-14" cy="20" rx="13" ry="6" transform="rotate(-22 -14 20)" fill="#4ade80" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="14" cy="20" rx="13" ry="6" transform="rotate(22 14 20)" fill="#4ade80" stroke="#15803d" stroke-width="1.4"/>
+      <ellipse cx="0" cy="34" rx="6" ry="12" fill="#86efac" stroke="#15803d" stroke-width="1.4"/>
+      <circle cx="0" cy="24" r="3" fill="#78350f"/>
+      <text x="0" y="92" text-anchor="middle" fill="#14532d" font-size="14" font-weight="700">輪生</text>
+      <text x="0" y="113" text-anchor="middle" fill="#475569" font-size="13">同節環生</text>
+    </g>
+  </g>
+
+  <!-- Card 4: 葉脈（平行脈／網狀脈） -->
+  <g transform="translate(631, 60)">
+    <rect width="193" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="193" height="34" fill="#dcfce7" rx="10"/>
+    <rect y="22" width="193" height="12" fill="#dcfce7"/>
+    <text x="96.5" y="23" text-anchor="middle" fill="#14532d" font-size="15" font-weight="700">4. 葉脈（維管束）</text>
+
+    <!-- Parallel Venation -->
+    <g transform="translate(14, 52)">
+      <rect width="165" height="92" fill="#f0fdf4" stroke="#bbf7d0" rx="8"/>
+      <g transform="translate(36, 46)">
+        <path d="M0,-36 C15,-18 15,18 0,34 C-15,18 -15,-18 0,-36 Z" fill="#86efac" stroke="#15803d" stroke-width="1.8"/>
+        <line x1="0" y1="-34" x2="0" y2="38" stroke="#166534" stroke-width="1.6"/>
+        <path d="M-5,-26 C-9,-10 -9,12 -5,26" fill="none" stroke="#166534" stroke-width="1.1"/>
+        <path d="M5,-26 C9,-10 9,12 5,26" fill="none" stroke="#166534" stroke-width="1.1"/>
+        <path d="M-9,-14 C-12,0 -12,10 -8,20" fill="none" stroke="#166534" stroke-width="1"/>
+        <path d="M9,-14 C12,0 12,10 8,20" fill="none" stroke="#166534" stroke-width="1"/>
+      </g>
+      <text x="72" y="34" fill="#14532d" font-size="15" font-weight="700">平行脈</text>
+      <text x="72" y="56" fill="#334155" font-size="13">葉脈平行延伸</text>
+      <text x="72" y="76" fill="#64748b" font-size="13">竹、禾本科</text>
+    </g>
+
+    <!-- Reticulate Venation -->
+    <g transform="translate(14, 158)">
+      <rect width="165" height="92" fill="#f0fdf4" stroke="#bbf7d0" rx="8"/>
+      <g transform="translate(36, 46)">
+        <path d="M0,-33 C22,-20 22,18 0,30 C-22,18 -22,-20 0,-33 Z" fill="#86efac" stroke="#15803d" stroke-width="1.8"/>
+        <line x1="0" y1="-30" x2="0" y2="38" stroke="#166534" stroke-width="1.8"/>
+        <path d="M0,-16 L-12,-22 M0,-16 L12,-22 M0,-4 L-16,-10 M0,-4 L16,-10 M0,8 L-15,2 M0,8 L15,2 M0,20 L-10,15 M0,20 L10,15" stroke="#166534" stroke-width="1.2"/>
+        <path d="M-8,-12 L-12,-17 M8,-12 L12,-17 M-9,4 L-13,-2 M9,4 L13,-2" stroke="#166534" stroke-width="0.9"/>
+      </g>
+      <text x="72" y="34" fill="#14532d" font-size="15" font-weight="700">網狀脈</text>
+      <text x="72" y="56" fill="#334155" font-size="13">分支交織成網</text>
+      <text x="72" y="76" fill="#64748b" font-size="13">榕樹、樟樹</text>
+    </g>
+  </g>
+</svg>

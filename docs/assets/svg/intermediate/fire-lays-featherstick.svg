@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="860" height="360" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="859" height="359" fill="none" stroke="#e2e8f0" rx="12"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="860" height="46" fill="#c2410c" rx="12"/>
+  <rect x="0" y="32" width="860" height="14" fill="#c2410c"/>
+  <text x="430" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">火媒棒削法與四種經典野外架柴法</text>
+
+  <!-- Left Panel: Feather Stick -->
+  <g transform="translate(16, 58)">
+    <rect width="252" height="288" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+    <rect width="252" height="32" fill="#ffedd5" rx="10"/>
+    <rect y="20" width="252" height="12" fill="#ffedd5"/>
+    <text x="126" y="22" text-anchor="middle" fill="#9a3412" font-size="15" font-weight="700">火媒棒（Feather Stick）削法</text>
+
+    <!-- Feather Stick Illustration -->
+    <g transform="translate(80, 50)">
+      <!-- Chopping Block (砧木) -->
+      <rect x="-46" y="148" width="92" height="22" rx="4" fill="#92400e" stroke="#451a03" stroke-width="1.5"/>
+      <text x="0" y="164" text-anchor="middle" fill="#fef3c7" font-size="12" font-weight="700">穩固砧木</text>
+
+      <!-- Main Wood Stick -->
+      <rect x="-10" y="6" width="20" height="142" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+
+      <!-- Curled Feather Shavings (attached at lower base!) -->
+      <g fill="#fef3c7" stroke="#b45309" stroke-width="1.4">
+        <path d="M-10,54 C-28,44 -34,58 -24,66 C-18,70 -12,68 -10,66"/>
+        <path d="M-10,74 C-34,64 -42,80 -28,90 C-20,94 -12,92 -10,88"/>
+        <path d="M-10,96 C-36,88 -44,104 -30,114 C-20,118 -12,114 -10,110"/>
+        <path d="M10,58 C28,48 34,62 24,70 C18,74 12,72 10,68"/>
+        <path d="M10,80 C34,70 42,86 28,96 C20,100 12,96 10,92"/>
+        <path d="M10,102 C36,94 44,110 30,120 C20,124 12,118 10,114"/>
+      </g>
+
+      <!-- Knife Blade shaving down at 15 deg -->
+      <path d="M14,16 L36,4 L42,14 L14,44 Z" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+      <!-- Downward Shaving Arrow -->
+      <path d="M28,28 L18,52 M15,44 L18,53 L26,48" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <!-- Callout Labels on Right -->
+      <text x="54" y="18" fill="#b91c1c" font-size="13" font-weight="700">15° 由上往下</text>
+      <text x="54" y="36" fill="#475569" font-size="13">薄削成捲花</text>
+
+      <text x="54" y="88" fill="#9a3412" font-size="13" font-weight="700">捲花不斷落</text>
+      <text x="54" y="106" fill="#475569" font-size="13">繞木四周削</text>
+
+      <text x="54" y="142" fill="#334155" font-size="13" font-weight="700">底部留握把</text>
+    </g>
+
+    <!-- Bottom Tips -->
+    <line x1="14" y1="234" x2="238" y2="234" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="126" y="255" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">選乾燥直紋無節軟木（杉／松）</text>
+    <text x="126" y="276" text-anchor="middle" fill="#475569" font-size="13">永遠向外削，切勿朝身體拉削</text>
+  </g>
+
+  <!-- Right Panel: 2x2 Grid of Four Fire Lays -->
+  <g transform="translate(280, 58)">
+    <!-- 1. Teepee (塔形柴) -->
+    <g transform="translate(0, 0)">
+      <rect width="276" height="138" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+      <!-- Graphic -->
+      <g transform="translate(60, 74)">
+        <ellipse cx="0" cy="36" rx="46" ry="9" fill="#e2e8f0"/>
+        <!-- Flame & Tinder -->
+        <path d="M0,-6 C12,10 14,26 0,32 C-14,26 -12,10 0,-6 Z" fill="#f97316"/>
+        <path d="M0,8 C7,16 7,26 0,30 C-7,26 -7,16 0,8 Z" fill="#facc15"/>
+        <!-- Cone Sticks -->
+        <line x1="0" y1="-34" x2="-38" y2="36" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="0" y1="-34" x2="38" y2="36" stroke="#78350f" stroke-width="5" stroke-linecap="round"/>
+        <line x1="-3" y1="-34" x2="-22" y2="38" stroke="#92400e" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="3" y1="-34" x2="22" y2="38" stroke="#92400e" stroke-width="4.5" stroke-linecap="round"/>
+        <line x1="0" y1="-34" x2="0" y2="12" stroke="#b45309" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <!-- Text -->
+      <text x="122" y="34" fill="#c2410c" font-size="15" font-weight="700">1. 塔形柴（Teepee）</text>
+      <text x="122" y="60" fill="#334155" font-size="13">火絨置中心，細柴斜</text>
+      <text x="122" y="80" fill="#334155" font-size="13">靠成圓錐並留點火口</text>
+      <rect x="122" y="96" width="142" height="26" fill="#fff7ed" stroke="#fed7aa" rx="5"/>
+      <text x="193" y="114" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="700">起火最快・火力集中</text>
+    </g>
+
+    <!-- 2. Log Cabin (井字柴) -->
+    <g transform="translate(288, 0)">
+      <rect width="276" height="138" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+      <!-- Graphic -->
+      <g transform="translate(60, 74)">
+        <ellipse cx="0" cy="36" rx="46" ry="9" fill="#e2e8f0"/>
+        <!-- Flame in center -->
+        <path d="M0,-28 C16,-8 18,16 0,24 C-18,16 -16,-8 0,-28 Z" fill="#f97316"/>
+        <path d="M0,-12 C8,2 8,16 0,22 C-8,16 -8,2 0,-12 Z" fill="#facc15"/>
+        <!-- Stacked Cabin Logs -->
+        <rect x="-38" y="24" width="76" height="9" rx="4" fill="#78350f"/>
+        <rect x="-32" y="13" width="12" height="12" rx="3" fill="#b45309"/>
+        <rect x="20" y="13" width="12" height="12" rx="3" fill="#b45309"/>
+        <rect x="-36" y="4" width="72" height="9" rx="4" fill="#92400e"/>
+        <rect x="-28" y="-7" width="11" height="12" rx="3" fill="#b45309"/>
+        <rect x="17" y="-7" width="11" height="12" rx="3" fill="#b45309"/>
+        <rect x="-32" y="-14" width="64" height="8" rx="4" fill="#78350f"/>
+      </g>
+      <!-- Text -->
+      <text x="118" y="34" fill="#c2410c" font-size="14.5" font-weight="700">2. 井字柴 (Log Cabin)</text>
+      <text x="122" y="60" fill="#334155" font-size="13">粗柴垂直交錯堆成井</text>
+      <text x="122" y="80" fill="#334155" font-size="13">字，中央放小塔點火</text>
+      <rect x="122" y="96" width="142" height="26" fill="#fff7ed" stroke="#fed7aa" rx="5"/>
+      <text x="193" y="114" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="700">通風佳・炭火耐燒</text>
+    </g>
+
+    <!-- 3. Star Fire (星形柴) -->
+    <g transform="translate(0, 150)">
+      <rect width="276" height="138" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+      <!-- Graphic (top-down star logs) -->
+      <g transform="translate(60, 72)">
+        <circle cx="0" cy="0" r="44" fill="#fef3c7" fill-opacity="0.45"/>
+        <!-- 5 Radiating Logs -->
+        <line x1="0" y1="0" x2="0" y2="-42" stroke="#78350f" stroke-width="7.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="40" y2="-13" stroke="#92400e" stroke-width="7.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="25" y2="34" stroke="#78350f" stroke-width="7.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="-25" y2="34" stroke="#92400e" stroke-width="7.5" stroke-linecap="round"/>
+        <line x1="0" y1="0" x2="-40" y2="-13" stroke="#78350f" stroke-width="7.5" stroke-linecap="round"/>
+        <!-- Center Fire -->
+        <circle cx="0" cy="0" r="14" fill="#f97316"/>
+        <circle cx="0" cy="0" r="7" fill="#facc15"/>
+      </g>
+      <!-- Text -->
+      <text x="122" y="34" fill="#c2410c" font-size="15" font-weight="700">3. 星形柴（Star Fire）</text>
+      <text x="122" y="60" fill="#334155" font-size="13">5～6 根長柴呈星芒聚</text>
+      <text x="122" y="80" fill="#334155" font-size="13">集中央，燒盡再推入</text>
+      <rect x="122" y="96" width="142" height="26" fill="#fff7ed" stroke="#fed7aa" rx="5"/>
+      <text x="193" y="114" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="700">極省柴・免劈長木</text>
+    </g>
+
+    <!-- 4. Hunter's Fire (獵人柴) -->
+    <g transform="translate(288, 150)">
+      <rect width="276" height="138" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" rx="10"/>
+      <!-- Graphic -->
+      <g transform="translate(60, 78)">
+        <ellipse cx="0" cy="30" rx="46" ry="8" fill="#e2e8f0"/>
+        <!-- Two thick side logs -->
+        <ellipse cx="-26" cy="20" rx="14" ry="12" fill="#78350f" stroke="#451a03" stroke-width="1.5"/>
+        <ellipse cx="26" cy="20" rx="14" ry="12" fill="#78350f" stroke="#451a03" stroke-width="1.5"/>
+        <!-- Fire between logs -->
+        <path d="M0,-4 C10,8 10,22 0,28 C-10,22 -10,8 0,-4 Z" fill="#f97316"/>
+        <path d="M0,8 C5,14 5,22 0,26 C-5,22 -5,14 0,8 Z" fill="#facc15"/>
+        <!-- Cooking Pot balanced on the two logs -->
+        <rect x="-26" y="-26" width="52" height="32" rx="4" fill="#64748b" stroke="#334155" stroke-width="1.8"/>
+        <rect x="-32" y="-22" width="6" height="6" rx="2" fill="#334155"/>
+        <rect x="26" y="-22" width="6" height="6" rx="2" fill="#334155"/>
+        <line x1="-22" y1="-26" x2="22" y2="-26" stroke="#cbd5e1" stroke-width="3"/>
+      </g>
+      <!-- Text -->
+      <text x="122" y="34" fill="#c2410c" font-size="15" font-weight="700">4. 獵人柴（Hunter）</text>
+      <text x="122" y="60" fill="#334155" font-size="13">兩根粗木呈微 V 字平</text>
+      <text x="122" y="80" fill="#334155" font-size="13">行擺放，中央升起火</text>
+      <rect x="122" y="96" width="142" height="26" fill="#fff7ed" stroke="#fed7aa" rx="5"/>
+      <text x="193" y="114" text-anchor="middle" fill="#9a3412" font-size="13" font-weight="700">直接架鍋具野炊用</text>
+    </g>
+  </g>
+</svg>

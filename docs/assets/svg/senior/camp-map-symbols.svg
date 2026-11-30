@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="840" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">營地簡圖標準圖例符號與配置範例（地圖五要素）</text>
+
+  <!-- ==================== 左側：營地簡圖配置範例 ==================== -->
+  <rect x="20" y="48" width="468" height="276" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8"/>
+  <!-- 圖名條 -->
+  <rect x="32" y="58" width="234" height="26" rx="6" fill="#1e293b"/>
+  <text x="149" y="76" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">圖名：小隊露營營地配置簡圖</text>
+
+  <!-- 方位標（指北箭頭）右上角 -->
+  <g transform="translate(454, 78)">
+    <line x1="0" y1="10" x2="0" y2="-8" stroke="#1e293b" stroke-width="2.2"/>
+    <polygon points="-5,-4 0,-13 5,-4 0,-6" fill="#dc2626"/>
+    <text x="0" y="-15" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">N</text>
+  </g>
+
+  <!-- 營地內部草地底 -->
+  <rect x="32" y="92" width="444" height="190" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+
+  <!-- 主風向標（西北風 ↘，左上吹向右下） -->
+  <path d="M46,104 L88,122" stroke="#0284c7" stroke-width="2.6"/>
+  <polygon points="82,126 95,125 87,115" fill="#0284c7"/>
+  <text x="44" y="136" font-size="12" font-weight="700" fill="#0369a1">主風向（上風）</text>
+
+  <!-- 溪流／水源（左下往中右下方流） -->
+  <path d="M32,246 Q170,224 274,252 Q364,274 476,246" fill="none" stroke="#38bdf8" stroke-width="18" opacity="0.55"/>
+  <path d="M32,246 Q170,224 274,252 Q364,274 476,246" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="150" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#0c4a6e">溪流／水源（取水點）</text>
+
+  <!-- 進出步道（虛線從左中進入） -->
+  <path d="M32,192 Q130,192 214,174" fill="none" stroke="#78350f" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <text x="84" y="186" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">進出步道</text>
+
+  <!-- 營帳區（上風高處，2 座帳篷） -->
+  <g transform="translate(154,116)">
+    <polygon points="0,24 18,-4 36,24" fill="#16a34a" stroke="#14532d" stroke-width="1.6"/>
+    <polygon points="14,24 18,12 22,24" fill="#ffffff"/>
+  </g>
+  <g transform="translate(204,112)">
+    <polygon points="0,24 18,-4 36,24" fill="#16a34a" stroke="#14532d" stroke-width="1.6"/>
+    <polygon points="14,24 18,12 22,24" fill="#ffffff"/>
+  </g>
+  <text x="198" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">營帳區（上風高處）</text>
+
+  <!-- 餐桌／集會區（中央） -->
+  <rect x="216" y="176" width="54" height="26" rx="5" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+  <text x="243" y="193" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">餐桌集會</text>
+
+  <!-- 炊事帳與爐灶（中下風處） -->
+  <g transform="translate(308,136)">
+    <circle cx="14" cy="14" r="14" fill="#ffedd5" stroke="#ea580c" stroke-width="1.6"/>
+    <path d="M14,5 Q20,13 17,20 Q14,16 11,20 Q8,13 14,5 Z" fill="#ea580c"/>
+  </g>
+  <text x="322" y="180" text-anchor="middle" font-size="12" font-weight="700" fill="#c2410c">炊事爐灶</text>
+
+  <!-- 垃圾集中處（下風） -->
+  <rect x="386" y="120" width="26" height="24" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="399" y="137" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">垃</text>
+  <text x="399" y="160" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">垃圾處</text>
+
+  <!-- 廁所（最下風、遠離水源 ≥ 60m） -->
+  <rect x="412" y="178" width="38" height="26" rx="5" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.6"/>
+  <text x="431" y="195" text-anchor="middle" font-size="12" font-weight="700" fill="#5b21b6">WC</text>
+  <text x="418" y="219" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">下風離水≥60m</text>
+
+  <!-- 底部：比例尺 + 繪製者與日期 -->
+  <line x1="36" y1="306" x2="156" y2="306" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="36" y1="300" x2="36" y2="312" stroke="#1e293b" stroke-width="2"/>
+  <line x1="96" y1="300" x2="96" y2="312" stroke="#1e293b" stroke-width="2"/>
+  <line x1="156" y1="300" x2="156" y2="312" stroke="#1e293b" stroke-width="2"/>
+  <text x="36" y="296" text-anchor="middle" font-size="10" fill="#334155">0</text>
+  <text x="96" y="296" text-anchor="middle" font-size="10" fill="#334155">10</text>
+  <text x="156" y="296" text-anchor="middle" font-size="10" fill="#334155">20m</text>
+  <text x="198" y="310" font-size="12" font-weight="700" fill="#1e293b">比例尺 1 : 500</text>
+  <text x="472" y="310" text-anchor="end" font-size="11" fill="#475569">繪製：文書股｜日期：2026/05</text>
+
+  <!-- ==================== 右側：標準圖例符號表 ==================== -->
+  <rect x="502" y="48" width="318" height="276" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="661" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0f766e">常用標準圖例符號</text>
+
+  <!-- 2 欄 × 4 列圖例 -->
+  <!-- 列 1 -->
+  <polygon points="524,114 536,92 548,114" fill="#16a34a" stroke="#14532d" stroke-width="1.5"/>
+  <text x="558" y="109" font-size="13" font-weight="700" fill="#1e293b">營帳（門背風）</text>
+
+  <circle cx="688" cy="103" r="11" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+  <path d="M688,96 Q693,103 690,109 Q688,106 686,109 Q683,103 688,96 Z" fill="#ea580c"/>
+  <text x="708" y="109" font-size="13" font-weight="700" fill="#1e293b">炊事／爐灶</text>
+
+  <!-- 列 2 -->
+  <path d="M520,148 Q528,140 536,148 Q544,156 552,148" fill="none" stroke="#0284c7" stroke-width="3.2"/>
+  <text x="558" y="152" font-size="13" font-weight="700" fill="#1e293b">水源／溪流</text>
+
+  <rect x="674" y="136" width="28" height="20" rx="4" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="688" y="150" text-anchor="middle" font-size="11" font-weight="700" fill="#5b21b6">WC</text>
+  <text x="708" y="152" font-size="13" font-weight="700" fill="#1e293b">廁所（離水）</text>
+
+  <!-- 列 3 -->
+  <rect x="525" y="178" width="22" height="20" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+  <text x="536" y="192" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">垃</text>
+  <text x="558" y="194" font-size="13" font-weight="700" fill="#1e293b">垃圾集中處</text>
+
+  <line x1="672" y1="189" x2="702" y2="189" stroke="#78350f" stroke-width="2.6" stroke-dasharray="5,3"/>
+  <text x="708" y="194" font-size="13" font-weight="700" fill="#1e293b">進出步道</text>
+
+  <!-- 列 4 -->
+  <line x1="536" y1="242" x2="536" y2="218" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="531,223 536,213 541,223" fill="#dc2626"/>
+  <text x="558" y="236" font-size="13" font-weight="700" fill="#1e293b">指北方位標</text>
+
+  <line x1="672" y1="226" x2="698" y2="236" stroke="#0284c7" stroke-width="2.4"/>
+  <polygon points="693,239 704,238 697,230" fill="#0284c7"/>
+  <text x="708" y="236" font-size="13" font-weight="700" fill="#1e293b">主風向標示</text>
+
+  <!-- 底部配置黃金口訣卡 -->
+  <rect x="516" y="256" width="290" height="54" rx="8" fill="#fefce8" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="661" y="278" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">配置原則：帳篷上風高處、炊事下風，</text>
+  <text x="661" y="299" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">廁所與垃圾最下風且遠離水源 ≥ 60m！</text>
+</svg>

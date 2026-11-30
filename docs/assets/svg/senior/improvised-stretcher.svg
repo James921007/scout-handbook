@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="840" height="320" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">簡易擔架製作步驟（衣棍擔架）</text>
+
+  <!-- ==================== 步驟 1：備妥雙棍與上衣 ==================== -->
+  <rect x="20" y="48" width="254" height="206" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="34" y="58" width="226" height="26" rx="13" fill="#0f766e"/>
+  <text x="147" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">步驟 ① 備齊粗木棍與上衣</text>
+
+  <!-- 兩根童軍棍 -->
+  <rect x="44" y="102" width="12" height="94" rx="5" fill="#b45309" stroke="#78350f" stroke-width="1.4"/>
+  <rect x="64" y="102" width="12" height="94" rx="5" fill="#b45309" stroke="#78350f" stroke-width="1.4"/>
+  <text x="60" y="210" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">2 根粗木棍</text>
+  <!-- 兩件扣好鈕扣的長袖襯衫 -->
+  <path d="M132,108 L150,104 L166,104 L184,108 L204,132 L192,142 L180,128 L180,186 L136,186 L136,128 L124,142 L112,132 Z" fill="#dcfce7" stroke="#15803d" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="158" y1="108" x2="158" y2="186" stroke="#15803d" stroke-width="1.5"/>
+  <!-- 扣好的鈕扣 -->
+  <circle cx="158" cy="122" r="2.5" fill="#15803d"/>
+  <circle cx="158" cy="138" r="2.5" fill="#15803d"/>
+  <circle cx="158" cy="154" r="2.5" fill="#15803d"/>
+  <circle cx="158" cy="170" r="2.5" fill="#15803d"/>
+  <text x="228" y="146" text-anchor="middle" font-size="12" font-weight="700" fill="#166534">× 2～3件</text>
+  <text x="228" y="164" text-anchor="middle" font-size="11" fill="#475569">扣牢拉緊</text>
+
+  <text x="147" y="236" text-anchor="middle" font-size="13" fill="#334155">厚實長袖襯衫或外套扣牢鈕扣／拉鍊</text>
+
+  <!-- 箭頭 1->2 -->
+  <polygon points="278,144 289,151 278,158" fill="#64748b"/>
+
+  <!-- ==================== 步驟 2：雙袖往內反翻 ==================== -->
+  <rect x="293" y="48" width="254" height="206" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="307" y="58" width="226" height="26" rx="13" fill="#b45309"/>
+  <text x="420" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">步驟 ② 兩袖向內反穿翻入</text>
+
+  <!-- 襯衫身體（袖子已反翻入衣內） -->
+  <rect x="372" y="106" width="96" height="90" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+  <!-- 衣領 -->
+  <path d="M402,106 Q420,118 438,106" fill="none" stroke="#15803d" stroke-width="1.8"/>
+  <!-- 內部兩條反翻的袖筒（虛線呈現） -->
+  <rect x="380" y="112" width="22" height="78" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <rect x="438" y="112" width="22" height="78" rx="4" fill="#bbf7d0" stroke="#15803d" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 向內翻的紅色箭頭 -->
+  <path d="M332,134 Q352,126 376,134" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="372,129 382,135 371,139" fill="#dc2626"/>
+  <path d="M508,134 Q488,126 464,134" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <polygon points="468,129 458,135 469,139" fill="#dc2626"/>
+
+  <text x="334" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">左袖反翻</text>
+  <text x="506" y="160" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">右袖反翻</text>
+  <text x="420" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">袖筒藏於衣服內側兩旁</text>
+  <text x="420" y="236" text-anchor="middle" font-size="13" fill="#334155">鈕扣／拉鍊面朝下防壓傷背部</text>
+
+  <!-- 箭頭 2->3 -->
+  <polygon points="551,144 562,151 551,158" fill="#64748b"/>
+
+  <!-- ==================== 步驟 3：雙棍穿袖撐平 ==================== -->
+  <rect x="566" y="48" width="254" height="206" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="580" y="58" width="226" height="26" rx="13" fill="#15803d"/>
+  <text x="693" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">步驟 ③ 穿入雙棍撐平完成</text>
+
+  <!-- 兩根水平橫穿的粗木棍（擔架成品鳥瞰圖） -->
+  <!-- 上木棍 -->
+  <rect x="584" y="114" width="218" height="10" rx="5" fill="#b45309" stroke="#78350f" stroke-width="1.4"/>
+  <!-- 下木棍 -->
+  <rect x="584" y="176" width="218" height="10" rx="5" fill="#b45309" stroke="#78350f" stroke-width="1.4"/>
+  <!-- 3 件襯衫並排包覆雙棍 -->
+  <rect x="614" y="110" width="52" height="80" rx="5" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+  <rect x="667" y="110" width="52" height="80" rx="5" fill="#bbf7d0" stroke="#15803d" stroke-width="1.6"/>
+  <rect x="720" y="110" width="52" height="80" rx="5" fill="#dcfce7" stroke="#15803d" stroke-width="1.6"/>
+  <!-- 虛線顯示木棍貫穿內袖 -->
+  <line x1="614" y1="119" x2="772" y2="119" stroke="#92400e" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <line x1="614" y1="181" x2="772" y2="181" stroke="#92400e" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <!-- 撐平箭頭 -->
+  <text x="693" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">衣領接下擺撐平</text>
+  <text x="600" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">握把</text>
+  <text x="786" y="154" text-anchor="middle" font-size="11" font-weight="700" fill="#78350f">握把</text>
+
+  <text x="693" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">雙棍穿過 2～3 件襯衫內袖筒</text>
+  <text x="693" y="236" text-anchor="middle" font-size="13" fill="#334155">平地搬運「腳在前、頭在後」</text>
+
+  <!-- ==================== 底部安全檢核條 ==================== -->
+  <rect x="20" y="266" width="800" height="40" rx="8" fill="#fefce8" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="420" y="291" text-anchor="middle" font-size="14" font-weight="700" fill="#92400e">⚠ 安全檢核：載人前務必由「健康夥伴試躺測試承重」！疑似頸椎／脊椎傷患嚴禁使用軟式衣棍擔架。</text>
+</svg>

@@ -87,12 +87,12 @@
 !!! quote "進程合格標準"
     3. 能觀察四季重要星座及月亮的變化，並能據以推測正確的方位。
 
-<figure markdown="span">
-  ![北斗七星與仙后座找北極星暨四季主要星座示意圖](../assets/svg/senior/constellations-polaris.svg)
-  <figcaption>圖 1：利用北斗七星與仙后座尋找北極星，以及春、夏、秋、冬四季代表星座示意圖。</figcaption>
-</figure>
-
 #### (1) 利用星座尋找正北方（北極星 Polaris）
+
+<figure markdown="span">
+  ![利用北斗七星與仙后座尋找北極星圖解](../assets/svg/senior/find-polaris.svg)
+  <figcaption>圖 1：利用北斗七星（天璇 → 天樞延伸 5 倍距）與仙后座（W 兩翼延伸交點經中央星延伸 5 倍距）尋找北極星。</figcaption>
+</figure>
 
 地球自轉軸幾乎正對**北極星（小熊座 α 星）**，因此在北半球只要找到北極星，面向它即是**正北方**（台灣地區北極星仰角約為 22°～25°，相當於當地緯度）。
 
@@ -105,6 +105,11 @@
   2. 將 W 形兩側較斜的線段向外延伸交於一點，再從該交點經由**中央第三顆星**向前**延長約 5 倍距離**，即可找到**北極星**。
 
 #### (2) 四季主要星座速記
+
+<figure markdown="span">
+  ![四季主要代表星座與月相方位示意圖](../assets/svg/senior/seasonal-constellations.svg)
+  <figcaption>圖 2：春、夏、秋、冬四季代表星座速記與上弦月、滿月、下弦月方位判讀。</figcaption>
+</figure>
 
 | 季節（晚間 8～10 時） | 代表星座與亮星 | 辨識口訣與特徵 |
 | :--- | :--- | :--- |
@@ -158,11 +163,16 @@
 摩斯碼由**點（短訊號 `·`，讀作「滴 di」）**與**劃（長訊號 `—`，讀作「答 dah」）**組合而成，可用於**哨音、手電筒閃光、無線電或敲擊聲**，在野外無手機訊號或視線受阻時特別實用。
 
 <figure markdown="span">
-  ![國際摩斯碼 A-Z、0-9、SOS 對照與時序比例圖](../assets/svg/senior/morse-code-chart.svg)
-  <figcaption>圖 2：國際摩斯碼完整字母表（A～Z）、數字（0～9）、求救訊號 SOS 與點劃時間單位比例。</figcaption>
+  ![國際摩斯碼 A-Z 與 0-9 清晰對照大表](../assets/svg/senior/morse-alphabet-digits.svg)
+  <figcaption>圖 3：國際摩斯碼完整字母表（A～Z）與數字（0～9）分組對照大表。</figcaption>
 </figure>
 
 #### 1. 發報時序比例（收發清晰的關鍵）
+
+<figure markdown="span">
+  ![國際摩斯碼點劃時序比例與 SOS 標準節奏圖](../assets/svg/senior/morse-timing-sos.svg)
+  <figcaption>圖 4：國際摩斯碼點劃與間隔時間單位比例，以及國際求救訊號 SOS 標準節奏。</figcaption>
+</figure>
 
 以「1 點（`·`）」的持續時間為 **1 個時間單位**：
 - **點（`·`）**：1 單位（手電筒短亮約 0.2～0.3 秒，或哨音短吹一聲）
