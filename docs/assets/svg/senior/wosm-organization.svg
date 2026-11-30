@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="860" height="360" rx="12" fill="#f8fafc"/>
+  <rect x="0.75" y="0.75" width="858.5" height="358.5" rx="12" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="860" height="46" rx="12" fill="#4c1d95"/>
+  <rect x="0" y="32" width="860" height="14" fill="#4c1d95"/>
+  <text x="430" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">世界童軍運動組織（WOSM）治理架構與五大區域</text>
+
+  <!-- ==================== Upper Row: 4-Stage Governance Chain ==================== -->
+  <!-- Box 1: 176 個會員國 -->
+  <rect x="20" y="56" width="184" height="110" rx="10" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.6"/>
+  <rect x="20" y="56" width="184" height="24" rx="10" fill="#6d28d9"/>
+  <rect x="20" y="68" width="184" height="12" fill="#6d28d9"/>
+  <text x="112" y="73" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">全球會員基礎</text>
+  <text x="112" y="102" text-anchor="middle" fill="#4c1d95" font-size="15.5" font-weight="700">176 個會員國</text>
+  <text x="112" y="121" text-anchor="middle" fill="#334155" font-size="12">國家童軍組織（NSOs）</text>
+  <text x="112" y="139" text-anchor="middle" fill="#475569" font-size="12">逾 5,700 萬名成員</text>
+  <text x="112" y="157" text-anchor="middle" fill="#6d28d9" font-size="11.5" font-weight="700">各國派代表出席投票</text>
+
+  <!-- Arrow 1 -->
+  <text x="218" y="99" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">代表</text>
+  <path d="M207,111 L228,111 M223,106 L229,111 L223,116" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 2: 世界童軍會議 -->
+  <rect x="232" y="56" width="184" height="110" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.6"/>
+  <rect x="232" y="56" width="184" height="24" rx="10" fill="#5b21b6"/>
+  <rect x="232" y="68" width="184" height="12" fill="#5b21b6"/>
+  <text x="324" y="73" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">最高權力機構</text>
+  <text x="324" y="102" text-anchor="middle" fill="#4c1d95" font-size="15.5" font-weight="700">世界童軍會議</text>
+  <text x="324" y="120" text-anchor="middle" fill="#64748b" font-size="11">World Scout Conference</text>
+  <text x="324" y="139" text-anchor="middle" fill="#6d28d9" font-size="12.5" font-weight="700">每 3 年召開一次</text>
+  <text x="324" y="157" text-anchor="middle" fill="#475569" font-size="11.5">訂定全球策略與憲章</text>
+
+  <!-- Arrow 2 -->
+  <text x="430" y="99" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">選出</text>
+  <path d="M419,111 L440,111 M435,106 L441,111 L435,116" fill="none" stroke="#2563eb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 3: 世界童軍委員會 -->
+  <rect x="444" y="56" width="184" height="110" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.6"/>
+  <rect x="444" y="56" width="184" height="24" rx="10" fill="#1d4ed8"/>
+  <rect x="444" y="68" width="184" height="12" fill="#1d4ed8"/>
+  <text x="536" y="73" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">執行理事會</text>
+  <text x="536" y="102" text-anchor="middle" fill="#1e3a8a" font-size="15.5" font-weight="700">世界童軍委員會</text>
+  <text x="536" y="120" text-anchor="middle" fill="#64748b" font-size="11">World Scout Committee</text>
+  <text x="536" y="139" text-anchor="middle" fill="#334155" font-size="12">負責兩屆會議期間</text>
+  <text x="536" y="157" text-anchor="middle" fill="#475569" font-size="11.5">推動決議與政策監督</text>
+
+  <!-- Arrow 3 -->
+  <text x="642" y="99" text-anchor="middle" fill="#64748b" font-size="10.5" font-weight="700">督導</text>
+  <path d="M631,111 L652,111 M647,106 L653,111 L647,116" fill="none" stroke="#0d9488" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Box 4: 世界童軍局 -->
+  <rect x="656" y="56" width="184" height="110" rx="10" fill="#ffffff" stroke="#0d9488" stroke-width="1.6"/>
+  <rect x="656" y="56" width="184" height="24" rx="10" fill="#0f766e"/>
+  <rect x="656" y="68" width="184" height="12" fill="#0f766e"/>
+  <text x="748" y="73" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">常設秘書處（WSB）</text>
+  <text x="748" y="102" text-anchor="middle" fill="#115e59" font-size="15.5" font-weight="700">世界童軍局</text>
+  <text x="748" y="121" text-anchor="middle" fill="#0f766e" font-size="12.5" font-weight="700">營運總部：吉隆坡</text>
+  <text x="748" y="139" text-anchor="middle" fill="#475569" font-size="11.5">法律註冊：瑞士日內瓦</text>
+  <text x="748" y="157" text-anchor="middle" fill="#475569" font-size="11.5">秘書長領導｜支援各區</text>
+
+  <!-- ==================== Connector Tree & Region Header ==================== -->
+  <!-- Note Badge (centered x=380 so right side at x=748 stem is completely clear) -->
+  <rect x="195" y="175" width="430" height="22" rx="11" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.2"/>
+  <text x="410" y="190" text-anchor="middle" fill="#5b21b6" font-size="12" font-weight="700">現行五大區域辦事處（2023 年 10 月裁撤歐亞區後整併運作）</text>
+
+  <!-- Vertical stem from Box 4 (x=748) down to trunk (y=206) -->
+  <line x1="748" y1="166" x2="748" y2="206" stroke="#0d9488" stroke-width="2"/>
+  <!-- Horizontal trunk spanning all 5 region centers -->
+  <line x1="115" y1="206" x2="768" y2="206" stroke="#0d9488" stroke-width="2"/>
+  <!-- 5 vertical drops with arrowheads -->
+  <line x1="115" y1="206" x2="115" y2="217" stroke="#059669" stroke-width="2"/>
+  <polygon points="111,214 115,220 119,214" fill="#059669"/>
+
+  <line x1="295" y1="206" x2="295" y2="217" stroke="#0d9488" stroke-width="2"/>
+  <polygon points="291,214 295,220 299,214" fill="#0d9488"/>
+
+  <line x1="453" y1="206" x2="453" y2="217" stroke="#0d9488" stroke-width="2"/>
+  <polygon points="449,214 453,220 457,214" fill="#0d9488"/>
+
+  <line x1="611" y1="206" x2="611" y2="217" stroke="#0d9488" stroke-width="2"/>
+  <polygon points="607,214 611,220 615,214" fill="#0d9488"/>
+
+  <line x1="768" y1="206" x2="768" y2="217" stroke="#0d9488" stroke-width="2"/>
+  <polygon points="764,214 768,220 772,214" fill="#0d9488"/>
+
+  <!-- ==================== Lower Row: 5 Regions ==================== -->
+  <!-- Region 1: 亞太區 APR (Highlighted) -->
+  <rect x="20" y="220" width="190" height="126" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="20" y="220" width="190" height="28" rx="10" fill="#059669"/>
+  <rect x="20" y="236" width="190" height="12" fill="#059669"/>
+  <text x="115" y="239" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">★ 亞太區（APR）</text>
+  <text x="115" y="266" text-anchor="middle" fill="#047857" font-size="11.5" font-weight="700">Asia-Pacific Region</text>
+  <text x="115" y="286" text-anchor="middle" fill="#1e293b" font-size="12">辦事處：菲律賓馬尼拉</text>
+  <rect x="30" y="296" width="170" height="40" rx="7" fill="#047857"/>
+  <text x="115" y="313" text-anchor="middle" fill="#ffffff" font-size="12.5" font-weight="700">含中華民國童軍</text>
+  <text x="115" y="330" text-anchor="middle" fill="#d1fae5" font-size="11">Scouts of China（創始會員）</text>
+
+  <!-- Region 2: 歐洲區 -->
+  <rect x="222" y="220" width="146" height="126" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="222" y="220" width="146" height="28" rx="10" fill="#475569"/>
+  <rect x="222" y="236" width="146" height="12" fill="#475569"/>
+  <text x="295" y="239" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">歐洲區</text>
+  <text x="295" y="268" text-anchor="middle" fill="#64748b" font-size="11.5">European Region</text>
+  <line x1="238" y1="280" x2="352" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="295" y="298" text-anchor="middle" fill="#64748b" font-size="11.5">區域辦事處</text>
+  <text x="295" y="317" text-anchor="middle" fill="#1e293b" font-size="12.5" font-weight="700">比利時布魯塞爾</text>
+  <text x="295" y="335" text-anchor="middle" fill="#1e293b" font-size="12.5" font-weight="700">瑞士日內瓦</text>
+
+  <!-- Region 3: 非洲區 -->
+  <rect x="380" y="220" width="146" height="126" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="380" y="220" width="146" height="28" rx="10" fill="#475569"/>
+  <rect x="380" y="236" width="146" height="12" fill="#475569"/>
+  <text x="453" y="239" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">非洲區</text>
+  <text x="453" y="268" text-anchor="middle" fill="#64748b" font-size="11.5">Africa Region</text>
+  <line x1="396" y1="280" x2="510" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="453" y="298" text-anchor="middle" fill="#64748b" font-size="11.5">區域辦事處</text>
+  <text x="453" y="321" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">肯亞奈洛比</text>
+
+  <!-- Region 4: 阿拉伯區 -->
+  <rect x="538" y="220" width="146" height="126" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="538" y="220" width="146" height="28" rx="10" fill="#475569"/>
+  <rect x="538" y="236" width="146" height="12" fill="#475569"/>
+  <text x="611" y="239" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">阿拉伯區</text>
+  <text x="611" y="268" text-anchor="middle" fill="#64748b" font-size="11.5">Arab Region</text>
+  <line x1="554" y1="280" x2="668" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="611" y="298" text-anchor="middle" fill="#64748b" font-size="11.5">區域辦事處</text>
+  <text x="611" y="321" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">埃及開羅</text>
+
+  <!-- Region 5: 美洲區 -->
+  <rect x="696" y="220" width="144" height="126" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.4"/>
+  <rect x="696" y="220" width="144" height="28" rx="10" fill="#475569"/>
+  <rect x="696" y="236" width="144" height="12" fill="#475569"/>
+  <text x="768" y="239" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">美洲區</text>
+  <text x="768" y="268" text-anchor="middle" fill="#64748b" font-size="11">Interamerica Region</text>
+  <line x1="712" y1="280" x2="824" y2="280" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="768" y="298" text-anchor="middle" fill="#64748b" font-size="11.5">區域辦事處</text>
+  <text x="768" y="321" text-anchor="middle" fill="#1e293b" font-size="13" font-weight="700">巴拿馬市</text>
+</svg>

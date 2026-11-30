@@ -8,8 +8,8 @@ repo_name: James921007/scout-handbook
 theme:
   name: material
   language: zh-TW
-  logo: assets/svg/logo.svg
-  favicon: assets/svg/logo.svg
+  logo: assets/images/badges/senior.png
+  favicon: assets/images/badges/senior.png
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default

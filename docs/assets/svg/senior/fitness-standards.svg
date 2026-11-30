@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" width="860" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="860" height="340" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">高級童軍四項體能合格標準速查卡（四項皆須通過）</text>
+
+  <!-- ==================== 1. 伏地挺身 (x=20, w=193, cx=116.5) ==================== -->
+  <rect x="20" y="48" width="193" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="32" y="58" width="169" height="28" rx="14" fill="#15803d"/>
+  <text x="116.5" y="77" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">1. 伏地挺身</text>
+
+  <!-- 圖示區：伏地挺身人形 -->
+  <rect x="32" y="94" width="169" height="84" rx="8" fill="#f0fdf4" stroke="#dcfce7" stroke-width="1.2"/>
+  <!-- 地面線 -->
+  <line x1="44" y1="162" x2="189" y2="162" stroke="#86efac" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 身體一直線參考虛線 -->
+  <line x1="64" y1="146" x2="154" y2="118" stroke="#16a34a" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <!-- 運動人形（伏地挺身） -->
+  <circle cx="154" cy="122" r="8.5" fill="#15803d"/>
+  <!-- 軀幹與雙腿 -->
+  <line x1="143" y1="128" x2="64" y2="156" stroke="#15803d" stroke-width="6" stroke-linecap="round"/>
+  <!-- 支撐手臂 -->
+  <line x1="138" y1="130" x2="146" y2="160" stroke="#166534" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 腳尖 -->
+  <line x1="64" y1="156" x2="64" y2="161" stroke="#166534" stroke-width="4" stroke-linecap="round"/>
+  <!-- 上下動作指示箭頭 -->
+  <line x1="176" y1="114" x2="176" y2="146" stroke="#22c55e" stroke-width="2"/>
+  <polygon points="172,118 176,110 180,118" fill="#22c55e"/>
+  <polygon points="172,142 176,150 180,142" fill="#22c55e"/>
+  <text x="90" y="113" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">頭背臀腿一直線</text>
+
+  <!-- 標準卡 -->
+  <rect x="32" y="186" width="169" height="48" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="116.5" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#15803d">標準 10 次</text>
+  <text x="116.5" y="226" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">或 跪膝 20 次</text>
+
+  <!-- 要領 -->
+  <text x="116.5" y="250" text-anchor="middle" font-size="12" fill="#334155">核心收緊、不塌腰翹臀</text>
+  <text x="116.5" y="267" text-anchor="middle" font-size="11.5" fill="#64748b">手肘微收約 45° 下壓</text>
+
+  <!-- ==================== 2. 仰臥起坐 (x=229, w=193, cx=325.5) ==================== -->
+  <rect x="229" y="48" width="193" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="241" y="58" width="169" height="28" rx="14" fill="#0369a1"/>
+  <text x="325.5" y="77" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">2. 仰臥起坐</text>
+
+  <!-- 圖示區：仰臥起坐人形 -->
+  <rect x="241" y="94" width="169" height="84" rx="8" fill="#f0f9ff" stroke="#e0f2fe" stroke-width="1.2"/>
+  <!-- 瑜珈墊地面 -->
+  <line x1="253" y1="162" x2="398" y2="162" stroke="#7dd3fc" stroke-width="3" stroke-linecap="round"/>
+  <!-- 捲腹方向弧線箭頭 -->
+  <path d="M276,126 Q296,104 322,114" fill="none" stroke="#0284c7" stroke-width="2" stroke-dasharray="4,2"/>
+  <polygon points="319,109 328,116 318,118" fill="#0284c7"/>
+  <!-- 運動人形（仰臥捲起） -->
+  <circle cx="290" cy="120" r="8.5" fill="#0369a1"/>
+  <!-- 上身 -->
+  <line x1="296" y1="129" x2="318" y2="156" stroke="#0369a1" stroke-width="6" stroke-linecap="round"/>
+  <!-- 雙手交叉於胸前 -->
+  <line x1="304" y1="136" x2="322" y2="132" stroke="#0c4a6e" stroke-width="4" stroke-linecap="round"/>
+  <!-- 屈膝大腿與小腿 -->
+  <line x1="318" y1="156" x2="352" y2="128" stroke="#0369a1" stroke-width="5.5" stroke-linecap="round"/>
+  <line x1="352" y1="128" x2="374" y2="159" stroke="#0369a1" stroke-width="5.5" stroke-linecap="round"/>
+  <text x="366" y="112" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">手放胸前</text>
+
+  <!-- 標準卡 -->
+  <rect x="241" y="186" width="169" height="48" rx="8" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5"/>
+  <text x="325.5" y="208" text-anchor="middle" font-size="17" font-weight="700" fill="#0369a1">完成 10 次</text>
+  <text x="325.5" y="226" text-anchor="middle" font-size="12" font-weight="700" fill="#0c4a6e">屈膝平放、手肘觸腿</text>
+
+  <!-- 要領 -->
+  <text x="325.5" y="250" text-anchor="middle" font-size="12" fill="#334155">腹部捲起、起身吐氣</text>
+  <text x="325.5" y="267" text-anchor="middle" font-size="11.5" fill="#dc2626">切勿雙手抱頭拉頸椎</text>
+
+  <!-- ==================== 3. 引體向上／跳繩 (x=438, w=193, cx=534.5) ==================== -->
+  <rect x="438" y="48" width="193" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="450" y="58" width="169" height="28" rx="14" fill="#b45309"/>
+  <text x="534.5" y="77" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">3. 引體向上／跳繩</text>
+
+  <!-- 圖示區：左引體向上・右跳繩 -->
+  <rect x="450" y="94" width="169" height="84" rx="8" fill="#fffbeb" stroke="#fde68a" stroke-width="1.2"/>
+  <!-- 中間分隔虛線 -->
+  <line x1="534" y1="102" x2="534" y2="170" stroke="#fcd34d" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+  <!-- 左側：引體向上 -->
+  <line x1="460" y1="112" x2="524" y2="112" stroke="#78350f" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="492" cy="107" r="7" fill="#b45309"/>
+  <line x1="492" y1="116" x2="492" y2="146" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- 雙手抓槓 -->
+  <polyline points="476,112 478,125 492,122 506,125 508,112" fill="none" stroke="#92400e" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 雙腿 -->
+  <line x1="492" y1="146" x2="486" y2="168" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+  <line x1="492" y1="146" x2="498" y2="168" stroke="#b45309" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- 右側：跳繩 -->
+  <!-- 跳繩弧線 -->
+  <path d="M552,138 Q576,94 600,138" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="4,2"/>
+  <path d="M552,138 Q576,174 600,138" fill="none" stroke="#f59e0b" stroke-width="2.2"/>
+  <!-- 跳躍人形 -->
+  <circle cx="576" cy="116" r="7" fill="#b45309"/>
+  <line x1="576" y1="124" x2="576" y2="146" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+  <line x1="560" y1="136" x2="592" y2="136" stroke="#92400e" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="576" y1="146" x2="570" y2="161" stroke="#b45309" stroke-width="3.8" stroke-linecap="round"/>
+  <line x1="576" y1="146" x2="582" y2="161" stroke="#b45309" stroke-width="3.8" stroke-linecap="round"/>
+
+  <!-- 標準卡 -->
+  <rect x="450" y="186" width="169" height="48" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+  <text x="534.5" y="206" text-anchor="middle" font-size="15" font-weight="700" fill="#b45309">引體向上 3 次</text>
+  <text x="534.5" y="226" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">或 2 分鐘跳繩 120 下</text>
+
+  <!-- 要領 -->
+  <text x="534.5" y="250" text-anchor="middle" font-size="12" fill="#334155">引體須拉至下巴過槓</text>
+  <text x="534.5" y="267" text-anchor="middle" font-size="11.5" fill="#64748b">跳繩每秒 1 下輕鬆達標</text>
+
+  <!-- ==================== 4. 800 公尺耐力跑 (x=647, w=193, cx=743.5) ==================== -->
+  <rect x="647" y="48" width="193" height="228" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="659" y="58" width="169" height="28" rx="14" fill="#7c3aed"/>
+  <text x="743.5" y="77" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">4. 800 公尺耐力跑</text>
+
+  <!-- 圖示區：耐力跑人形 -->
+  <rect x="659" y="94" width="169" height="84" rx="8" fill="#f5f3ff" stroke="#ede9fe" stroke-width="1.2"/>
+  <!-- 跑道底線 -->
+  <line x1="671" y1="164" x2="816" y2="164" stroke="#c4b5fd" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 速度線 -->
+  <line x1="678" y1="122" x2="704" y2="122" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="672" y1="134" x2="696" y2="134" stroke="#a78bfa" stroke-width="2" stroke-linecap="round"/>
+  <line x1="684" y1="146" x2="702" y2="146" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round"/>
+  <!-- 跑步動態人形 -->
+  <circle cx="744" cy="112" r="8" fill="#7c3aed"/>
+  <!-- 前傾軀幹 -->
+  <line x1="741" y1="121" x2="730" y2="143" stroke="#7c3aed" stroke-width="6" stroke-linecap="round"/>
+  <!-- 擺動雙臂 -->
+  <polyline points="717,128 734,126 755,134" fill="none" stroke="#5b21b6" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 跨步雙腿 -->
+  <polyline points="730,143 749,149 758,162" fill="none" stroke="#7c3aed" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="730,143 718,155 705,154" fill="none" stroke="#6d28d9" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 圈數小標 -->
+  <rect x="766" y="102" width="54" height="22" rx="6" fill="#ede9fe" stroke="#c4b5fd"/>
+  <text x="793" y="117" text-anchor="middle" font-size="11" font-weight="700" fill="#6d28d9">操場 2 圈</text>
+
+  <!-- 標準卡 -->
+  <rect x="659" y="186" width="169" height="48" rx="8" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+  <text x="743.5" y="206" text-anchor="middle" font-size="14.5" font-weight="700" fill="#5b21b6">男：4 分 30 秒內</text>
+  <text x="743.5" y="226" text-anchor="middle" font-size="14.5" font-weight="700" fill="#7c3aed">女：5 分 30 秒內</text>
+
+  <!-- 要領 -->
+  <text x="743.5" y="250" text-anchor="middle" font-size="12" fill="#334155">前段穩定配速勿暴衝</text>
+  <text x="743.5" y="267" text-anchor="middle" font-size="11.5" fill="#64748b">兩步一吸、兩步一吐</text>
+
+  <!-- ==================== 底部暖身與安全提醒 ==================== -->
+  <rect x="20" y="288" width="820" height="38" rx="10" fill="#fefce8" stroke="#facc15" stroke-width="1.6"/>
+  <circle cx="48" cy="307" r="10" fill="#eab308"/>
+  <text x="48" y="312" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">!</text>
+  <text x="444" y="312" text-anchor="middle" font-size="14" font-weight="700" fill="#854d0e">暖身與安全提醒：測驗前動態暖身 10 分鐘、保持規律呼吸切勿憋氣；完成後務必緩和步行並充分伸展！</text>
+</svg>

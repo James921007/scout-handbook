@@ -67,6 +67,11 @@
 | 5 | **靜默省思與默禱** | 3 分鐘 | 主持人引導全體閉眼靜默 1～2 分鐘，各自依自身信仰或心願向家人、夥伴與大地表達感謝。 |
 | 6 | **重溫諾言與結語** | 2 分鐘 | 齊誦童軍諾言或銘言，互道「日行一善」後安靜散會。 |
 
+<figure markdown="span">
+  ![童軍虔敬聚會核心精神與四階段建議流程圖解](../assets/svg/senior/scouts-own-flow.svg)
+  <figcaption>圖 1：童軍虔敬聚會（Scouts' Own）三大核心精神與四階段建議流程</figcaption>
+</figure>
+
 ---
 
 ## 二、群體生活方面
@@ -140,6 +145,11 @@
     4. **阿拉伯區（Arab Region）**：辦事處設於埃及開羅。
     5. **美洲區（Interamerica Region）**：辦事處設於巴拿馬市。
 - **世界童軍大露營（World Scout Jamboree, WSJ）**：每 **4 年**舉辦一次，供全球 14～17 歲童軍交流的盛會（第 25 屆於 2023 年韓國新萬金舉行；第 26 屆預定於 **2027 年 7 月 30 日～8 月 8 日在波蘭格但斯克（Gdańsk）**舉行，主題為 *"Bravely"*）。
+
+<figure markdown="span">
+  ![世界童軍運動組織 WOSM 治理架構與五大區域圖解](../assets/svg/senior/wosm-organization.svg)
+  <figcaption>圖 2：世界童軍運動組織（WOSM）治理架構與五大區域辦事處（含中華民國童軍所屬亞太區）</figcaption>
+</figure>
 
 #### 2. 世界女童軍總會（WAGGGS）
 

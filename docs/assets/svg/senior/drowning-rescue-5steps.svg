@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="860" height="320" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">岸上救溺五步：叫、叫、伸、拋、划</text>
+
+  <!-- ==================== 1. 叫：大聲呼救 (x=20, w=152, cx=96) ==================== -->
+  <rect x="20" y="48" width="152" height="204" rx="10" fill="#ffffff" stroke="#fca5a5" stroke-width="1.6"/>
+  <rect x="32" y="57" width="128" height="28" rx="14" fill="#dc2626"/>
+  <text x="96" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">1. 叫</text>
+
+  <!-- 插圖區：大聲呼救 -->
+  <rect x="30" y="93" width="132" height="86" rx="8" fill="#fef2f2" stroke="#fecaca" stroke-width="1.2"/>
+  <!-- 人物側面剪影 -->
+  <circle cx="68" cy="126" r="14" fill="#fed7aa" stroke="#9a3412" stroke-width="1.8"/>
+  <path d="M48,175 Q48,146 68,146 Q86,146 88,175 Z" fill="#dc2626"/>
+  <!-- 大聲公 / 擴音筒 -->
+  <polygon points="84,126 112,112 112,144 84,132" fill="#f59e0b" stroke="#92400e" stroke-width="1.6" stroke-linejoin="round"/>
+  <rect x="79" y="124" width="7" height="10" rx="2" fill="#78350f"/>
+  <!-- 聲波線 -->
+  <path d="M120,118 Q128,128 120,138" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M129,111 Q140,128 129,145" fill="none" stroke="#dc2626" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M138,105 Q152,128 138,151" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <text x="128" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#b91c1c">救命啊！</text>
+
+  <!-- 文字說明 -->
+  <text x="96" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">大聲呼救</text>
+  <text x="96" y="222" text-anchor="middle" font-size="12" fill="#334155">立即高聲呼喊求援</text>
+  <text x="96" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">引起周遭人員協助</text>
+
+  <!-- 箭頭 1->2 -->
+  <polygon points="175,144 185,150 175,156" fill="#64748b"/>
+
+  <!-- ==================== 2. 叫：撥打 119/118 (x=187, w=152, cx=263) ==================== -->
+  <rect x="187" y="48" width="152" height="204" rx="10" fill="#ffffff" stroke="#fdba74" stroke-width="1.6"/>
+  <rect x="199" y="57" width="128" height="28" rx="14" fill="#ea580c"/>
+  <text x="263" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2. 叫</text>
+
+  <!-- 插圖區：手機撥打 119/118 -->
+  <rect x="197" y="93" width="132" height="86" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+  <!-- 手機機身 -->
+  <rect x="233" y="101" width="60" height="72" rx="9" fill="#1e293b" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="239" y="109" width="48" height="50" rx="4" fill="#ffffff"/>
+  <circle cx="263" cy="166" r="3" fill="#94a3b8"/>
+  <!-- 螢幕顯示 119 / 118 -->
+  <rect x="242" y="113" width="42" height="19" rx="3" fill="#dc2626"/>
+  <text x="263" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">119</text>
+  <rect x="242" y="136" width="42" height="18" rx="3" fill="#0284c7"/>
+  <text x="263" y="149" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">118</text>
+  <!-- 通訊波紋 -->
+  <path d="M224,116 Q216,128 224,140" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M302,116 Q310,128 302,140" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M216,110 Q206,128 216,146" fill="none" stroke="#f97316" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M310,110 Q320,128 310,146" fill="none" stroke="#f97316" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- 文字說明 -->
+  <text x="263" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">撥打 119／118</text>
+  <text x="263" y="222" text-anchor="middle" font-size="12" fill="#334155">消防 119、海巡 118</text>
+  <text x="263" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">冷靜通報精確地點</text>
+
+  <!-- 箭頭 2->3 -->
+  <polygon points="342,144 352,150 342,156" fill="#64748b"/>
+
+  <!-- ==================== 3. 伸：延伸物救援 (x=354, w=152, cx=430) ==================== -->
+  <rect x="354" y="48" width="152" height="204" rx="10" fill="#ffffff" stroke="#7dd3fc" stroke-width="1.6"/>
+  <rect x="366" y="57" width="128" height="28" rx="14" fill="#0284c7"/>
+  <text x="430" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">3. 伸</text>
+
+  <!-- 插圖區：岸上壓低重心伸竹竿 -->
+  <rect x="364" y="93" width="132" height="86" rx="8" fill="#f0f9ff" stroke="#bae6fd" stroke-width="1.2"/>
+  <!-- 岸邊草地與水面 -->
+  <rect x="364" y="152" width="52" height="27" rx="4" fill="#86efac"/>
+  <rect x="412" y="156" width="84" height="23" rx="4" fill="#38bdf8"/>
+  <path d="M416,164 Q426,159 436,164 T456,164 T476,164 T492,164" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  <!-- 岸上壓低重心施救者 -->
+  <circle cx="386" cy="126" r="8" fill="#fed7aa" stroke="#9a3412" stroke-width="1.5"/>
+  <path d="M372,152 L386,136 L402,142" fill="none" stroke="#0369a1" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="372" y1="152" x2="394" y2="152" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <!-- 延伸竹竿 -->
+  <line x1="395" y1="138" x2="472" y2="151" stroke="#65a30d" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 竹節標記 -->
+  <line x1="418" y1="139" x2="417" y2="145" stroke="#365314" stroke-width="1.6"/>
+  <line x1="444" y1="143" x2="443" y2="149" stroke="#365314" stroke-width="1.6"/>
+  <!-- 水中溺者頭與伸手 -->
+  <circle cx="480" cy="150" r="7" fill="#fed7aa" stroke="#9a3412" stroke-width="1.4"/>
+  <line x1="474" y1="152" x2="467" y2="149" stroke="#9a3412" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="432" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">壓低重心伸長物</text>
+
+  <!-- 文字說明 -->
+  <text x="430" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">利用延伸物</text>
+  <text x="430" y="222" text-anchor="middle" font-size="12" fill="#334155">竹竿、樹枝、長褲</text>
+  <text x="430" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">伏低重心防被拉下</text>
+
+  <!-- 箭頭 3->4 -->
+  <polygon points="509,144 519,150 509,156" fill="#64748b"/>
+
+  <!-- ==================== 4. 拋：拋送漂浮物 (x=521, w=152, cx=597) ==================== -->
+  <rect x="521" y="48" width="152" height="204" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.6"/>
+  <rect x="533" y="57" width="128" height="28" rx="14" fill="#2563eb"/>
+  <text x="597" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4. 拋</text>
+
+  <!-- 插圖區：拋救生圈與繩索 -->
+  <rect x="531" y="93" width="132" height="86" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+  <!-- 水面 -->
+  <rect x="531" y="156" width="132" height="23" rx="4" fill="#38bdf8"/>
+  <path d="M538,165 Q548,160 558,165 T578,165 T598,165 T618,165 T638,165 T656,165" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  <!-- 拋物線繩索 -->
+  <path d="M540,152 Q576,102 612,126" fill="none" stroke="#92400e" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <!-- 紅白救生圈 -->
+  <circle cx="622" cy="130" r="19" fill="#ef4444" stroke="#b91c1c" stroke-width="1.6"/>
+  <circle cx="622" cy="130" r="10" fill="#eff6ff" stroke="#b91c1c" stroke-width="1.4"/>
+  <!-- 四段白色反光帶 -->
+  <rect x="619" y="111" width="6" height="9" fill="#ffffff"/>
+  <rect x="619" y="140" width="6" height="9" fill="#ffffff"/>
+  <rect x="603" y="127" width="9" height="6" fill="#ffffff"/>
+  <rect x="632" y="127" width="9" height="6" fill="#ffffff"/>
+  <!-- 空寶特瓶示意 -->
+  <rect x="546" y="136" width="18" height="10" rx="3" fill="#bae6fd" stroke="#0284c7" stroke-width="1.4"/>
+  <rect x="564" y="138" width="4" height="6" rx="1" fill="#0284c7"/>
+  <text x="564" y="114" text-anchor="middle" font-size="11" font-weight="700" fill="#1d4ed8">拋擲漂浮物</text>
+
+  <!-- 文字說明 -->
+  <text x="597" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">拋送漂浮物</text>
+  <text x="597" y="222" text-anchor="middle" font-size="12" fill="#334155">救生圈、浮板、繩</text>
+  <text x="597" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">綁繩空寶特瓶助浮</text>
+
+  <!-- 箭頭 4->5 -->
+  <polygon points="676,144 686,150 676,156" fill="#64748b"/>
+
+  <!-- ==================== 5. 划：大型浮具划過去 (x=688, w=152, cx=764) ==================== -->
+  <rect x="688" y="48" width="152" height="204" rx="10" fill="#ffffff" stroke="#5eead4" stroke-width="1.6"/>
+  <rect x="700" y="57" width="128" height="28" rx="14" fill="#0d9488"/>
+  <text x="764" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">5. 划</text>
+
+  <!-- 插圖區：大型浮具 / 救生艇划過去 -->
+  <rect x="698" y="93" width="132" height="86" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.2"/>
+  <!-- 水面 -->
+  <rect x="698" y="152" width="132" height="27" rx="4" fill="#38bdf8"/>
+  <path d="M704,166 Q716,161 728,166 T752,166 T776,166 T800,166 T824,166" fill="none" stroke="#ffffff" stroke-width="1.8"/>
+  <!-- 小船 / 大型浮板 -->
+  <path d="M718,144 L806,144 L794,158 L730,158 Z" fill="#f97316" stroke="#9a3412" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- 穿救生衣的施救者 -->
+  <circle cx="760" cy="116" r="8.5" fill="#fed7aa" stroke="#9a3412" stroke-width="1.4"/>
+  <rect x="751" y="125" width="18" height="19" rx="4" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>
+  <!-- 船槳 -->
+  <line x1="744" y1="128" x2="778" y2="162" stroke="#78350f" stroke-width="3.2" stroke-linecap="round"/>
+  <ellipse cx="781" cy="165" rx="6" ry="3.5" transform="rotate(42 781 165)" fill="#0f766e"/>
+  <!-- 前進方向箭頭 -->
+  <line x1="786" y1="118" x2="814" y2="118" stroke="#0d9488" stroke-width="2.4"/>
+  <polygon points="810,113 820,118 810,123" fill="#0d9488"/>
+
+  <!-- 文字說明 -->
+  <text x="764" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">浮具划近救援</text>
+  <text x="764" y="222" text-anchor="middle" font-size="12" fill="#334155">獨木舟、大型浮板</text>
+  <text x="764" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">務必穿著救生衣</text>
+
+  <!-- ==================== 底部醒目安全警示 ==================== -->
+  <rect x="20" y="264" width="820" height="44" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <!-- 警示三角形圖示 -->
+  <polygon points="52,272 37,298 67,298" fill="#dc2626" stroke="#991b1b" stroke-width="1.4" stroke-linejoin="round"/>
+  <rect x="50.5" y="280" width="3" height="9" rx="1.5" fill="#ffffff"/>
+  <circle cx="52" cy="293.5" r="1.9" fill="#ffffff"/>
+  <text x="448" y="292" text-anchor="middle" font-size="15.5" font-weight="700" fill="#b91c1c">切勿貿然跳水徒手救人！非專業救生員下水極易遭溺者拉扯而釀成雙重溺斃。</text>
+</svg>

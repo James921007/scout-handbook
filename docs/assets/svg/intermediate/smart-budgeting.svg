@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- Background -->
+  <rect width="840" height="320" rx="12" fill="#f8fafc"/>
+  <rect x="0.75" y="0.75" width="838.5" height="318.5" rx="12" fill="none" stroke="#cbd5e1" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="840" height="46" rx="12" fill="#065f46"/>
+  <rect x="0" y="32" width="840" height="14" fill="#065f46"/>
+  <text x="420" y="30" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="700">童軍節約理財：需要 vs 想要 ＆ 零用錢三分法</text>
+
+  <!-- ==================== Left Panel: 需要 vs 想要 ==================== -->
+  <rect x="16" y="56" width="258" height="250" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="145" y="80" text-anchor="middle" fill="#065f46" font-size="15" font-weight="700">購物前分辨：需要 vs 想要</text>
+
+  <!-- Card: 需要 Needs -->
+  <rect x="28" y="92" width="234" height="68" rx="8" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.4"/>
+  <rect x="36" y="100" width="54" height="22" rx="5" fill="#16a34a"/>
+  <text x="63" y="116" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">需要</text>
+  <text x="98" y="116" fill="#15803d" font-size="12.5" font-weight="700">Needs（生活必需）</text>
+  <text x="38" y="138" fill="#1e293b" font-size="12.5" font-weight="700">維持生活、學習與安全所需</text>
+  <text x="38" y="154" fill="#475569" font-size="11.5">例：餐費、交通、文具、露營雨衣</text>
+
+  <!-- Card: 想要 Wants -->
+  <rect x="28" y="168" width="234" height="68" rx="8" fill="#fff7ed" stroke="#fb923c" stroke-width="1.4"/>
+  <rect x="36" y="176" width="54" height="22" rx="5" fill="#ea580c"/>
+  <text x="63" y="192" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="700">想要</text>
+  <text x="98" y="192" fill="#c2410c" font-size="12.5" font-weight="700">Wants（短暫愉悅）</text>
+  <text x="38" y="214" fill="#1e293b" font-size="12.5" font-weight="700">沒有也能生活，先緩一緩</text>
+  <text x="38" y="230" fill="#475569" font-size="11.5">例：手搖飲料、抽卡、流行吊飾</text>
+
+  <!-- Bottom Tip: 停看聽 3 問 -->
+  <rect x="28" y="244" width="234" height="50" rx="8" fill="#fefce8" stroke="#facc15" stroke-width="1.4"/>
+  <text x="145" y="264" text-anchor="middle" fill="#854d0e" font-size="13" font-weight="700">購物前「停、看、聽」三問</text>
+  <text x="145" y="284" text-anchor="middle" fill="#713f12" font-size="11.5">真需要嗎？已有類似？等三天還買嗎？</text>
+
+  <!-- ==================== Center Panel: 零用錢 5-3-2 三分法 ==================== -->
+  <rect x="286" y="56" width="310" height="250" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="441" y="80" text-anchor="middle" fill="#0369a1" font-size="15" font-weight="700">零用錢 5-3-2 三分法（先存再花）</text>
+
+  <!-- Proportion Bar -->
+  <rect x="302" y="92" width="139" height="30" rx="5" fill="#059669"/>
+  <rect x="436" y="92" width="88" height="30" fill="#0284c7"/>
+  <rect x="524" y="92" width="56" height="30" rx="5" fill="#d97706"/>
+  <rect x="524" y="92" width="8" height="30" fill="#d97706"/>
+  <!-- Dividers -->
+  <line x1="438" y1="92" x2="438" y2="122" stroke="#ffffff" stroke-width="2"/>
+  <line x1="524" y1="92" x2="524" y2="122" stroke="#ffffff" stroke-width="2"/>
+  <!-- Bar Labels -->
+  <text x="370" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">50% 儲蓄</text>
+  <text x="481" y="112" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">30% 需要</text>
+  <text x="552" y="112" text-anchor="middle" fill="#ffffff" font-size="13.5" font-weight="700">20%</text>
+
+  <!-- Row 1: 50% 必要儲蓄 -->
+  <rect x="302" y="134" width="278" height="48" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.3"/>
+  <rect x="310" y="144" width="54" height="28" rx="6" fill="#059669"/>
+  <text x="337" y="163" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">50%</text>
+  <text x="374" y="155" fill="#065f46" font-size="13.5" font-weight="700">必要儲蓄（拿到先存）</text>
+  <text x="374" y="173" fill="#334155" font-size="12">存入郵局銀行｜累積營隊基金</text>
+
+  <!-- Row 2: 30% 日常需要 -->
+  <rect x="302" y="190" width="278" height="48" rx="8" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.3"/>
+  <rect x="310" y="200" width="54" height="28" rx="6" fill="#0284c7"/>
+  <text x="337" y="219" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">30%</text>
+  <text x="374" y="211" fill="#075985" font-size="13.5" font-weight="700">日常需要（基本開銷）</text>
+  <text x="374" y="229" fill="#334155" font-size="12">餐飲、交通、文具與集會用品</text>
+
+  <!-- Row 3: 20% 學習與公益 -->
+  <rect x="302" y="246" width="278" height="48" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.3"/>
+  <rect x="310" y="256" width="54" height="28" rx="6" fill="#d97706"/>
+  <text x="337" y="275" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">20%</text>
+  <text x="374" y="267" fill="#92400e" font-size="13.5" font-weight="700">學習／日行一善公益</text>
+  <text x="374" y="285" fill="#334155" font-size="12">買書充實、公益捐款、小隊公物</text>
+
+  <!-- ==================== Right Panel: 簡單記帳三步驟 ==================== -->
+  <rect x="608" y="56" width="216" height="250" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="716" y="80" text-anchor="middle" fill="#4338ca" font-size="15" font-weight="700">簡單記帳三步驟</text>
+
+  <!-- Step 1 -->
+  <rect x="620" y="92" width="192" height="54" rx="8" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.3"/>
+  <circle cx="642" cy="119" r="13" fill="#4f46e5"/>
+  <text x="642" y="124" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">1</text>
+  <text x="664" y="114" fill="#312e81" font-size="13.5" font-weight="700">每日隨手記</text>
+  <text x="664" y="134" fill="#475569" font-size="12">筆記本或 App 記收支</text>
+
+  <!-- Down Arrow 1 -->
+  <path d="M716,149 L716,161 M711,156 L716,162 L721,156" fill="none" stroke="#6366f1" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 2 -->
+  <rect x="620" y="166" width="192" height="54" rx="8" fill="#eef2ff" stroke="#a5b4fc" stroke-width="1.3"/>
+  <circle cx="642" cy="193" r="13" fill="#4f46e5"/>
+  <text x="642" y="198" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">2</text>
+  <text x="664" y="188" fill="#312e81" font-size="13.5" font-weight="700">每週檢視一次</text>
+  <text x="664" y="208" fill="#475569" font-size="12">揪出飲料等拿鐵因子</text>
+
+  <!-- Down Arrow 2 -->
+  <path d="M716,223 L716,235 M711,230 L716,236 L721,230" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Step 3 -->
+  <rect x="620" y="240" width="192" height="54" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.3"/>
+  <circle cx="642" cy="267" r="13" fill="#16a34a"/>
+  <text x="642" y="272" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">3</text>
+  <text x="664" y="262" fill="#166534" font-size="13.5" font-weight="700">正當用錢回饋</text>
+  <text x="664" y="282" fill="#334155" font-size="12">拒賭博菸酒｜分享助人</text>
+</svg>

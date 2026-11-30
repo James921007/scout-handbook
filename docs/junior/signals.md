@@ -65,7 +65,7 @@
 
 <figure markdown="span">
   ![常用集合與管制手勢訊號](../assets/svg/junior/hand-signals.svg)
-  <figcaption>圖 3-1：常用手勢隊形訊號（點擊可放大）</figcaption>
+  <figcaption>圖 1：常用手勢隊形訊號（點擊可放大）</figcaption>
 </figure>
 
 當指揮者需要無聲指揮隊伍或環境吵雜時，透過明確的手臂動作下達隊形與管制指令：
@@ -85,7 +85,7 @@
 
 <figure markdown="span">
   ![常用警笛長短音節奏圖解](../assets/svg/junior/whistle-signals.svg)
-  <figcaption>圖 3-2：常用警笛長短音節奏（點擊可放大）</figcaption>
+  <figcaption>圖 2：常用警笛長短音節奏（點擊可放大）</figcaption>
 </figure>
 
 警笛訊號以「**長音（▬，約 1.5～2 秒）**」與「**短音（●，約 0.3 秒）**」的節奏組合傳遞命令：

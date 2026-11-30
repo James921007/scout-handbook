@@ -59,6 +59,11 @@
 
 「無具炊事」是指**不使用鍋、碗、瓢、盆、瓦斯爐等現代炊具**，直接利用炭火、竹筒、樹葉、泥土或天然食材外殼烹調食物。關鍵秘訣是：**等明火燒成熾熱無煙的「炭火（餘燼）」再烤，食物才不會外焦內生！**
 
+<figure markdown="span">
+  ![三種經典童軍無具炊事圖解](../assets/svg/senior/utensil-free-cooking.svg)
+  <figcaption>圖 1：蛇麵（烤棍麵包）、竹筒飯與柳丁烤蛋／鋁箔地瓜三種經典童軍無具炊事作法與炭火要領圖解。</figcaption>
+</figure>
+
 | 無具炊事料理 | 準備材料 | 製作與火候要領 |
 | :--- | :--- | :--- |
 | **1. 蛇麵（烤棍麵包）** | 中筋麵粉、溫水、少許鹽（或糖、酵母）、乾淨去皮細竹竿／樹枝（寬約 2～3 cm）。 | 將麵團揉成不黏手的長條狀，像蛇一樣**薄薄地螺旋纏繞**在已烤乾的木棍前端（厚薄均勻才易熟）；置於炭火上方 10～15 cm 處緩慢轉動烘烤約 10～15 分鐘，至表面金黃微脆、輕敲有空心聲即熟，可塗果醬或包熱狗享用。 |
@@ -90,7 +95,7 @@
 
 <figure markdown="span">
   ![三種野外炊事爐灶結構圖解](../assets/svg/senior/field-stoves.svg)
-  <figcaption>圖 1：溝灶、石灶（獵人灶）與架高灶三種野外炊事爐灶結構、進風口與防火層示意圖。</figcaption>
+  <figcaption>圖 2：溝灶、石灶（獵人灶）與架高灶三種野外炊事爐灶結構、進風口與防火層示意圖。</figcaption>
 </figure>
 
 | 爐灶型式 | 結構作法 | 優點與適用場合 | 安全與環保注意 |
@@ -107,6 +112,11 @@
     7. 能了解童軍野外露營活動之有關戶外活動倫理。
 
 現代童軍野外活動皆以國際通用的 **無痕山林（Leave No Trace, LNT）七大原則**作為核心行為準則：
+
+<figure markdown="span">
+  ![無痕山林（Leave No Trace）七大原則圖卡](../assets/svg/senior/lnt-7-principles.svg)
+  <figcaption>圖 3：無痕山林（Leave No Trace, LNT）七大原則編號圖卡與核心實踐要點。</figcaption>
+</figure>
 
 1. **事前充分的規劃與準備（Plan Ahead and Prepare）**：了解法規、天氣、地形，準備適當裝備並重新包裝食材減少垃圾量。
 2. **在可承受地點行走宿營（Travel and Camp on Durable Surfaces）**：走在既有步道中央不任意抄捷徑；紮營於指定營位或裸岩、礫石、乾草地，遠離水源至少 **60 公尺（約 70 大步）**。
@@ -127,7 +137,7 @@
 
 <figure markdown="span">
   ![簡易縫補四種基本針法圖解](../assets/svg/senior/basic-stitching.svg)
-  <figcaption>圖 2：平針縫、回針縫、藏針縫與留線腳縫四孔鈕扣四種野外實用針法圖解。</figcaption>
+  <figcaption>圖 4：平針縫、回針縫、藏針縫與留線腳縫四孔鈕扣四種野外實用針法圖解。</figcaption>
 </figure>
 
 野外裝備（帳篷紗網、背包背帶）或童軍制服脫線掉扣時，掌握以下四種基本手縫針法即可立即自救：
