@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="520" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">高級童軍估測幾何原理圖：相似三角形估河寬與比例棒／倒影估樹高</text>
+  <text x="460" y="54" text-anchor="middle" font-size="12.5" fill="#475569">合格標準要求：寬度、高度、面積、重量與體積估測誤差皆不得超過 10%</text>
+
+  <!-- 左側：步測相似三角形估河寬 (1:1 / 2:1) -->
+  <rect x="24" y="72" width="430" height="424" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <rect x="24" y="72" width="430" height="32" rx="12" fill="#dbeafe"/>
+  <text x="239" y="94" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">估寬法：步測相似三角形法（免過河）</text>
+
+  <!-- 河流帶 -->
+  <rect x="40" y="136" width="398" height="96" fill="#bae6fd" opacity="0.7"/>
+  <text x="372" y="190" font-size="13" font-weight="700" fill="#0369a1">河 流</text>
+  <!-- 對岸目標點 A（大樹/石頭） -->
+  <circle cx="116" cy="136" r="7" fill="#dc2626"/>
+  <text x="116" y="124" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">A（對岸目標）</text>
+
+  <!-- 岸邊 B、C、D 與內陸點 E -->
+  <circle cx="116" cy="232" r="5" fill="#1e40af"/>
+  <text x="102" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">B</text>
+  <circle cx="246" cy="232" r="5" fill="#1e40af"/>
+  <text x="246" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">C（插標竿）</text>
+  <circle cx="311" cy="232" r="5" fill="#1e40af"/>
+  <text x="322" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">D</text>
+  <circle cx="311" cy="280" r="6" fill="#16a34a"/>
+  <text x="328" y="294" text-anchor="middle" font-size="12" font-weight="700" fill="#15803d">E（三點成一直線）</text>
+
+  <!-- 幾何連線 -->
+  <line x1="116" y1="136" x2="116" y2="232" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="5 3"/>
+  <line x1="116" y1="232" x2="311" y2="232" stroke="#1e40af" stroke-width="2.5"/>
+  <line x1="311" y1="232" x2="311" y2="280" stroke="#16a34a" stroke-width="2.5"/>
+  <!-- 視線 A-C-E -->
+  <line x1="116" y1="136" x2="311" y2="280" stroke="#d97706" stroke-width="2" stroke-dasharray="6 3"/>
+  <!-- 直角符號 -->
+  <rect x="116" y="220" width="12" height="12" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+  <rect x="299" y="232" width="12" height="12" fill="none" stroke="#1e40af" stroke-width="1.5"/>
+
+  <text x="86" y="188" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">河寬 AB</text>
+  <text x="180" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af">BC = 20 步</text>
+  <text x="278" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e40af">CD = 10 步</text>
+  <text x="352" y="262" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">測 DE</text>
+
+  <!-- 公式與步驟 -->
+  <rect x="42" y="316" width="394" height="162" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <g font-size="12" fill="#1e293b">
+    <text x="58" y="340" font-weight="700" fill="#1e40af">步驟與公式（△ABC ～ △EDC）：</text>
+    <text x="58" y="362">1. 在對岸選定明顯目標 A，於本岸正對處設點 B。</text>
+    <text x="58" y="384">2. 沿河岸垂直 AB 走 20 步設標竿 C，再續走 10 步設點 D。</text>
+    <text x="58" y="406">3. 自 D 點垂直河岸往內陸走，直到 E、C、A 三點成一直線。</text>
+    <text x="58" y="432" font-weight="700" fill="#dc2626">公式：河寬 AB = DE × (BC ÷ CD)</text>
+    <text x="58" y="454" font-size="11.5" fill="#475569">（若 BC = CD 採 1:1，則 AB = DE；採 2:1 時 AB = 2 × DE）</text>
+  </g>
+
+  <!-- 右側：估高法（比例棒／鉛筆法 與 倒影法） -->
+  <rect x="466" y="72" width="430" height="424" rx="12" fill="#ffffff" stroke="#86efac" stroke-width="1.8"/>
+  <rect x="466" y="72" width="430" height="32" rx="12" fill="#dcfce7"/>
+  <text x="681" y="94" text-anchor="middle" font-size="14.5" font-weight="700" fill="#166534">估高法：比例棒（鉛筆）法與日影法</text>
+
+  <!-- 上圖：比例棒法 -->
+  <text x="486" y="126" font-size="12.5" font-weight="700" fill="#166534">方法一：比例棒／鉛筆法（陰天也適用）</text>
+  <!-- 地面線 -->
+  <line x1="486" y1="262" x2="876" y2="262" stroke="#64748b" stroke-width="2"/>
+  <!-- 目標大樹 -->
+  <rect x="814" y="204" width="14" height="58" fill="#78350f"/>
+  <polygon points="821,134 786,214 856,214" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <text x="821" y="126" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">樹高 H</text>
+  <!-- 樹旁站立助手（基準身高 h） -->
+  <line x1="772" y1="226" x2="772" y2="262" stroke="#2563eb" stroke-width="4"/>
+  <circle cx="772" cy="220" r="6" fill="#2563eb"/>
+  <text x="772" y="278" text-anchor="middle" font-size="10.5" fill="#1d4ed8">助手 h</text>
+  <!-- 觀測者眼睛與鉛筆 -->
+  <circle cx="516" cy="224" r="5" fill="#0f172a"/>
+  <text x="516" y="278" text-anchor="middle" font-size="10.5" fill="#0f172a">觀測者</text>
+  <!-- 垂直鉛筆 -->
+  <line x1="576" y1="202" x2="576" y2="236" stroke="#d97706" stroke-width="4"/>
+  <!-- 視線 -->
+  <line x1="516" y1="224" x2="821" y2="134" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="516" y1="224" x2="821" y2="262" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <line x1="516" y1="224" x2="772" y2="220" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="3 2"/>
+  <text x="646" y="160" font-size="11" fill="#1e293b">在鉛筆上量得：樹高 = 助手的 N 倍</text>
+  <text x="646" y="178" font-size="11.5" font-weight="700" fill="#dc2626">樹高 H = N × 助手身高 h</text>
+
+  <!-- 下圖：日影法 -->
+  <line x1="486" y1="300" x2="876" y2="300" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="486" y="324" font-size="12.5" font-weight="700" fill="#9a3412">方法二：日影比例法（晴天最精準）</text>
+  <!-- 太陽光線 -->
+  <circle cx="852" cy="342" r="14" fill="#facc15" stroke="#eab308" stroke-width="1.5"/>
+  <line x1="486" y1="436" x2="876" y2="436" stroke="#64748b" stroke-width="2"/>
+  <!-- 大樹與樹影 -->
+  <line x1="760" y1="346" x2="760" y2="436" stroke="#15803d" stroke-width="5"/>
+  <line x1="760" y1="346" x2="650" y2="436" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="650" y1="436" x2="760" y2="436" stroke="#1e293b" stroke-width="4"/>
+  <text x="774" y="394" font-size="11.5" font-weight="700" fill="#15803d">H</text>
+  <text x="705" y="454" text-anchor="middle" font-size="11" fill="#1e293b">樹影長 L</text>
+  <!-- 童軍棍與棍影 -->
+  <line x1="576" y1="396" x2="576" y2="436" stroke="#2563eb" stroke-width="4"/>
+  <line x1="576" y1="396" x2="527" y2="436" stroke="#f59e0b" stroke-width="1.8" stroke-dasharray="5 3"/>
+  <line x1="527" y1="436" x2="576" y2="436" stroke="#1e293b" stroke-width="4"/>
+  <text x="588" y="418" font-size="11.5" font-weight="700" fill="#2563eb">h</text>
+  <text x="552" y="454" text-anchor="middle" font-size="11" fill="#1e293b">棍影 l</text>
+
+  <text x="681" y="480" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">公式：樹高 H = (樹影長 L ÷ 棍影長 l) × 棍高 h</text>
+</svg>

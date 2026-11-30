@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="600" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="56" fill="#b91c1c" rx="12"/>
+  <rect x="0" y="40" width="960" height="16" fill="#b91c1c"/>
+  <text x="480" y="36" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">中級急救圖解：人體主要動脈止血點 ＆ 民眾版 CPR（叫叫壓電）</text>
+
+  <!-- Left Panel: Pressure Points -->
+  <rect x="20" y="72" width="440" height="508" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="20" y="72" width="440" height="36" fill="#fee2e2" rx="10"/>
+  <rect x="20" y="94" width="440" height="14" fill="#fee2e2"/>
+  <text x="240" y="96" text-anchor="middle" fill="#991b1b" font-size="15.5" font-weight="700">一、四種止血法與主要動脈止血點位置</text>
+
+  <!-- Human body silhouette -->
+  <g transform="translate(155, 130)">
+    <!-- Head -->
+    <circle cx="0" cy="24" r="22" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <!-- Neck -->
+    <rect x="-8" y="46" width="16" height="16" fill="#e2e8f0" stroke="#64748b" stroke-width="1.5"/>
+    <!-- Torso -->
+    <path d="M-42,62 L42,62 L34,190 L-34,190 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <!-- Left & Right Arms -->
+    <path d="M-42,62 L-66,180 L-50,184 L-32,82" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <path d="M42,62 L66,180 L50,184 L32,82" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+    <!-- Legs -->
+    <path d="M-32,190 L-38,340 L-12,340 L-4,210 L4,210 L12,340 L38,340 L32,190 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="2"/>
+
+    <!-- Artery lines (red) -->
+    <path d="M0,110 L0,64 M0,72 L-42,76 L-56,168 M0,72 L42,76 L56,168 M0,110 L0,192 M0,192 L-22,216 L-24,332 M0,192 L22,216 L24,332" fill="none" stroke="#ef4444" stroke-width="2.5" opacity="0.75"/>
+
+    <!-- Pressure point 1: Temporal (顳動脈) -->
+    <circle cx="18" cy="20" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+    <line x1="24" y1="20" x2="96" y2="20" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="102" y="18" fill="#991b1b" font-size="12.5" font-weight="700">顳動脈（耳前太陽穴）</text>
+    <text x="102" y="33" fill="#475569" font-size="11">控制頭部前側與頭皮出血</text>
+
+    <!-- Pressure point 2: Subclavian (鎖骨下動脈) -->
+    <circle cx="22" cy="68" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+    <line x1="28" y1="68" x2="96" y2="68" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="102" y="66" fill="#991b1b" font-size="12.5" font-weight="700">鎖骨下動脈（鎖骨凹窩）</text>
+    <text x="102" y="81" fill="#475569" font-size="11">控制肩部與上臂高處出血</text>
+
+    <!-- Pressure point 3: Brachial (肱動脈) - MOST IMPORTANT -->
+    <circle cx="48" cy="116" r="7.5" fill="#b91c1c" stroke="#fef08a" stroke-width="2.5"/>
+    <line x1="56" y1="116" x2="96" y2="116" stroke="#b91c1c" stroke-width="2"/>
+    <rect x="98" y="99" width="190" height="44" fill="#fef2f2" stroke="#fca5a5" rx="6"/>
+    <text x="106" y="117" fill="#991b1b" font-size="13" font-weight="700">★ 肱動脈（上臂內側中段）</text>
+    <text x="106" y="134" fill="#475569" font-size="11">控制整個上肢出血（最常用）</text>
+
+    <!-- Pressure point 4: Femoral (股動脈) - MOST IMPORTANT -->
+    <circle cx="20" cy="204" r="7.5" fill="#b91c1c" stroke="#fef08a" stroke-width="2.5"/>
+    <line x1="28" y1="204" x2="96" y2="204" stroke="#b91c1c" stroke-width="2"/>
+    <rect x="98" y="187" width="190" height="44" fill="#fef2f2" stroke="#fca5a5" rx="6"/>
+    <text x="106" y="205" fill="#991b1b" font-size="13" font-weight="700">★ 股動脈（鼠蹊部中點）</text>
+    <text x="106" y="222" fill="#475569" font-size="11">控制下肢大出血（掌跟加壓）</text>
+
+    <!-- Pressure point 5: Popliteal (膕動脈) -->
+    <circle cx="23" cy="272" r="6" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
+    <line x1="29" y1="272" x2="96" y2="272" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="102" y="270" fill="#991b1b" font-size="12.5" font-weight="700">膕動脈（膝蓋後方窩處）</text>
+    <text x="102" y="285" fill="#475569" font-size="11">輔助控制小腿與足部出血</text>
+  </g>
+
+  <!-- 4 Hemostasis methods box -->
+  <rect x="34" y="492" width="412" height="74" fill="#fffbeb" stroke="#fcd34d" rx="8"/>
+  <text x="46" y="512" fill="#92400e" font-size="13" font-weight="700">止血優先順序：1. 直接加壓（最有效） → 2. 抬高患肢（高於心臟）</text>
+  <text x="46" y="532" fill="#78350f" font-size="12">• 3. 冰敷止血：用於瘀血、扭傷、鼻出血（每次 15 分鐘，隔毛巾防凍傷）</text>
+  <text x="46" y="550" fill="#78350f" font-size="12">• 4. 止血點指壓：直接加壓無法止血時，壓迫傷口近心端動脈貼緊骨骼</text>
+
+  <!-- Right Panel: Hands-Only CPR -->
+  <rect x="480" y="72" width="460" height="508" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="480" y="72" width="460" height="36" fill="#dbeafe" rx="10"/>
+  <rect x="480" y="94" width="460" height="14" fill="#dbeafe"/>
+  <text x="710" y="96" text-anchor="middle" fill="#1e40af" font-size="15.5" font-weight="700">二、民眾版單純壓胸 CPR（叫、叫、壓、電）</text>
+
+  <!-- 4 Steps Row -->
+  <g transform="translate(496, 122)">
+    <rect x="0" y="0" width="98" height="86" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" rx="8"/>
+    <circle cx="49" cy="24" r="16" fill="#2563eb"/>
+    <text x="49" y="30" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">叫</text>
+    <text x="49" y="56" text-anchor="middle" fill="#1e3a8a" font-size="12.5" font-weight="700">確認意識</text>
+    <text x="49" y="73" text-anchor="middle" fill="#475569" font-size="10.5">拍雙肩大聲呼喚</text>
+  </g>
+  <text x="602" y="168" text-anchor="middle" fill="#64748b" font-size="18" font-weight="700">→</text>
+
+  <g transform="translate(610, 122)">
+    <rect x="0" y="0" width="98" height="86" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5" rx="8"/>
+    <circle cx="49" cy="24" r="16" fill="#2563eb"/>
+    <text x="49" y="30" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">叫</text>
+    <text x="49" y="56" text-anchor="middle" fill="#1e3a8a" font-size="12.5" font-weight="700">求救取 AED</text>
+    <text x="49" y="73" text-anchor="middle" fill="#475569" font-size="10.5">撥 119 並拿 AED</text>
+  </g>
+  <text x="716" y="168" text-anchor="middle" fill="#64748b" font-size="18" font-weight="700">→</text>
+
+  <g transform="translate(724, 122)">
+    <rect x="0" y="0" width="98" height="86" fill="#fef2f2" stroke="#dc2626" stroke-width="2" rx="8"/>
+    <circle cx="49" cy="24" r="16" fill="#dc2626"/>
+    <text x="49" y="30" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">壓</text>
+    <text x="49" y="56" text-anchor="middle" fill="#991b1b" font-size="12.5" font-weight="700">連續壓胸</text>
+    <text x="49" y="73" text-anchor="middle" fill="#7f1d1d" font-size="10.5">不吹氣・不停手</text>
+  </g>
+  <text x="830" y="168" text-anchor="middle" fill="#64748b" font-size="18" font-weight="700">→</text>
+
+  <g transform="translate(838, 122)">
+    <rect x="0" y="0" width="88" height="86" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.5" rx="8"/>
+    <circle cx="44" cy="24" r="16" fill="#16a34a"/>
+    <text x="44" y="30" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="700">電</text>
+    <text x="44" y="56" text-anchor="middle" fill="#166534" font-size="12.5" font-weight="700">使用 AED</text>
+    <text x="44" y="73" text-anchor="middle" fill="#15803d" font-size="10.5">開貼插電聽語音</text>
+  </g>
+
+  <!-- Chest Compression Location Illustration -->
+  <g transform="translate(496, 224)">
+    <rect x="0" y="0" width="210" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+    <text x="105" y="22" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">正確按壓位置</text>
+    <!-- Torso diagram -->
+    <path d="M55,48 L155,48 L146,162 L64,162 Z" fill="#e2e8f0" stroke="#64748b" stroke-width="1.8"/>
+    <!-- Ribcage hint -->
+    <path d="M105,52 L105,132" stroke="#94a3b8" stroke-width="4" stroke-linecap="round"/>
+    <!-- Nipple line -->
+    <line x1="65" y1="96" x2="145" y2="96" stroke="#2563eb" stroke-width="1.5" stroke-dasharray="4,3"/>
+    <circle cx="78" cy="96" r="3" fill="#64748b"/>
+    <circle cx="132" cy="96" r="3" fill="#64748b"/>
+    <!-- Compression target -->
+    <circle cx="105" cy="96" r="16" fill="#dc2626" fill-opacity="0.25" stroke="#dc2626" stroke-width="2.5"/>
+    <circle cx="105" cy="96" r="5" fill="#dc2626"/>
+    <text x="105" y="178" text-anchor="middle" fill="#b91c1c" font-size="12" font-weight="700">胸骨下半部</text>
+    <text x="105" y="194" text-anchor="middle" fill="#475569" font-size="11">（兩乳頭連線正中央）</text>
+  </g>
+
+  <!-- Posture & Mechanics Illustration -->
+  <g transform="translate(718, 224)">
+    <rect x="0" y="0" width="208" height="202" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+    <text x="104" y="22" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">施救姿勢與施力</text>
+    <!-- Ground -->
+    <line x1="16" y1="158" x2="192" y2="158" stroke="#64748b" stroke-width="2"/>
+    <!-- Patient lying flat -->
+    <circle cx="48" cy="144" r="12" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <rect x="62" y="138" width="112" height="18" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="1.5"/>
+    <!-- Rescuer arms straight down 90 deg -->
+    <circle cx="106" cy="54" r="11" fill="#1d4ed8"/>
+    <path d="M106,66 L106,136" stroke="#1d4ed8" stroke-width="7" stroke-linecap="round"/>
+    <path d="M106,68 L138,108 L132,154" fill="none" stroke="#1e40af" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Down arrow -->
+    <line x1="86" y1="78" x2="86" y2="124" stroke="#dc2626" stroke-width="3"/>
+    <polygon points="86,132 80,120 92,120" fill="#dc2626"/>
+    <text x="64" y="106" text-anchor="end" fill="#dc2626" font-size="12" font-weight="700">5~6cm</text>
+    <text x="104" y="178" text-anchor="middle" fill="#1e3a8a" font-size="12" font-weight="700">雙肘打直・垂直下壓</text>
+    <text x="104" y="194" text-anchor="middle" fill="#475569" font-size="11">以掌跟交疊、體重下壓</text>
+  </g>
+
+  <!-- 4 Golden Rules of CPR -->
+  <rect x="496" y="440" width="430" height="126" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" rx="8"/>
+  <text x="711" y="464" text-anchor="middle" fill="#991b1b" font-size="14.5" font-weight="700">高品質壓胸四大口訣（衛福部／AHA 指引）</text>
+  <g font-size="12.5" fill="#1e293b">
+    <rect x="510" y="476" width="194" height="36" fill="#ffffff" stroke="#fecaca" rx="6"/>
+    <text x="520" y="499" font-weight="700" fill="#b91c1c">1. 用力壓：</text>
+    <text x="588" y="499">深度 5～6 公分</text>
+
+    <rect x="718" y="476" width="194" height="36" fill="#ffffff" stroke="#fecaca" rx="6"/>
+    <text x="728" y="499" font-weight="700" fill="#b91c1c">2. 快快壓：</text>
+    <text x="796" y="499">100～120 次/分</text>
+
+    <rect x="510" y="520" width="194" height="36" fill="#ffffff" stroke="#fecaca" rx="6"/>
+    <text x="520" y="543" font-weight="700" fill="#b91c1c">3. 胸回彈：</text>
+    <text x="588" y="543">每次完全放開回彈</text>
+
+    <rect x="718" y="520" width="194" height="36" fill="#ffffff" stroke="#fecaca" rx="6"/>
+    <text x="728" y="543" font-weight="700" fill="#b91c1c">4. 莫中斷：</text>
+    <text x="796" y="543">中斷不超過 10 秒</text>
+  </g>
+</svg>

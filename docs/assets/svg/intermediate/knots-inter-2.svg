@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="640" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="56" fill="#14532d" rx="12"/>
+  <rect x="0" y="40" width="960" height="16" fill="#14532d"/>
+  <text x="480" y="36" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">中級結繩圖解（下）：方回結・十字結・吊桶結・剪立結</text>
+
+  <!-- 1. Square Lashing (方回結) -->
+  <g transform="translate(24, 74)">
+    <rect width="444" height="260" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+    <rect x="0" y="0" width="444" height="32" fill="#dcfce7" rx="10"/>
+    <rect x="0" y="20" width="444" height="12" fill="#dcfce7"/>
+    <text x="16" y="22" fill="#166534" font-size="14.5" font-weight="700">6. 方回結（Square Lashing）— 垂直交叉木棍綑綁</text>
+    <!-- Vertical pole -->
+    <rect x="198" y="46" width="36" height="154" rx="6" fill="#d6b98c" stroke="#92400e" stroke-width="2"/>
+    <!-- Horizontal pole -->
+    <rect x="92" y="104" width="248" height="36" rx="6" fill="#e7cfa6" stroke="#92400e" stroke-width="2"/>
+    <!-- Wrapping turns (blue) -->
+    <g stroke="#2563eb" stroke-width="5" fill="none">
+      <path d="M188,104 L188,140 M180,104 L180,140 M244,104 L244,140 M252,104 L252,140"/>
+      <path d="M198,94 L234,94 M198,86 L234,86 M198,150 L234,150 M198,158 L234,158"/>
+    </g>
+    <!-- Frapping turns (red) -->
+    <rect x="190" y="96" width="52" height="52" fill="none" stroke="#dc2626" stroke-width="4.5" stroke-dasharray="10,4"/>
+    <!-- Labels -->
+    <text x="348" y="88" fill="#1d4ed8" font-size="11.5" font-weight="700">① 雙套結起結</text>
+    <text x="348" y="108" fill="#1d4ed8" font-size="11.5">② 下上前後繞 3 圈</text>
+    <text x="348" y="128" fill="#dc2626" font-size="11.5" font-weight="700">③ 兩木間勒緊 2 圈</text>
+    <text x="348" y="148" fill="#166534" font-size="11.5">④ 雙套結收尾</text>
+    <text x="222" y="224" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">口訣：直木內繞、橫木外繞（呈井字形），勒緊線務必拉到最緊！</text>
+    <text x="222" y="244" text-anchor="middle" fill="#475569" font-size="11.5">用途：搭建營門、餐桌、鞋架、瞭望台等 90° 交叉結構</text>
+  </g>
+
+  <!-- 2. Diagonal Lashing (十字結 / 斜回結) -->
+  <g transform="translate(492, 74)">
+    <rect width="444" height="260" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+    <rect x="0" y="0" width="444" height="32" fill="#dcfce7" rx="10"/>
+    <rect x="0" y="20" width="444" height="12" fill="#dcfce7"/>
+    <text x="16" y="22" fill="#166534" font-size="14.5" font-weight="700">7. 十字結（Diagonal Lashing）— 斜角交叉固定防拉開</text>
+    <!-- Two X poles -->
+    <g transform="translate(180, 122)">
+      <rect x="-110" y="-16" width="220" height="32" rx="6" fill="#d6b98c" stroke="#92400e" stroke-width="2" transform="rotate(35)"/>
+      <rect x="-110" y="-16" width="220" height="32" rx="6" fill="#e7cfa6" stroke="#92400e" stroke-width="2" transform="rotate(-35)"/>
+      <!-- Wrapping diagonal 1 (blue) -->
+      <line x1="-26" y1="-26" x2="26" y2="26" stroke="#2563eb" stroke-width="6"/>
+      <line x1="-18" y1="-32" x2="32" y2="18" stroke="#2563eb" stroke-width="5"/>
+      <!-- Wrapping diagonal 2 (red) -->
+      <line x1="26" y1="-26" x2="-26" y2="26" stroke="#dc2626" stroke-width="6"/>
+      <line x1="18" y1="-32" x2="-32" y2="18" stroke="#dc2626" stroke-width="5"/>
+    </g>
+    <text x="316" y="88" fill="#1d4ed8" font-size="11.5" font-weight="700">① 繫木結起結（拉近）</text>
+    <text x="316" y="108" fill="#1d4ed8" font-size="11.5">② 沿第一對角繞 3 圈</text>
+    <text x="316" y="128" fill="#dc2626" font-size="11.5">③ 換另一對角繞 3 圈</text>
+    <text x="316" y="148" fill="#166534" font-size="11.5">④ 勒緊 2 圈＋雙套結收尾</text>
+    <text x="222" y="224" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">關鍵差異：十字結以「繫木結」起頭，將有間隙的兩根斜木拉緊靠攏</text>
+    <text x="222" y="244" text-anchor="middle" fill="#475569" font-size="11.5">用途：X 型支架、斜撐補強、橋樑桁架結構</text>
+  </g>
+
+  <!-- 3. Barrel Hitch (吊桶結) -->
+  <g transform="translate(24, 352)">
+    <rect width="444" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+    <rect x="0" y="0" width="444" height="32" fill="#e0f2fe" rx="10"/>
+    <rect x="0" y="20" width="444" height="12" fill="#e0f2fe"/>
+    <text x="16" y="22" fill="#0369a1" font-size="14.5" font-weight="700">8. 吊桶結（Barrel Hitch）— 垂直平穩吊起圓桶、水桶</text>
+    <!-- Bucket -->
+    <path d="M138,108 L152,202 L262,202 L276,108 Z" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <ellipse cx="207" cy="108" rx="69" ry="12" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+    <!-- Rope under bottom & up sides -->
+    <path d="M207,204 L207,208" stroke="#2563eb" stroke-width="6"/>
+    <!-- Half-hitch wrap around rim -->
+    <path d="M144,148 C170,164 244,164 270,148" fill="none" stroke="#2563eb" stroke-width="5.5"/>
+    <!-- Vertical hoisting lines meeting at bowline -->
+    <path d="M144,148 L144,96 L207,54 L270,96 L270,148" fill="none" stroke="#dc2626" stroke-width="5.5" stroke-linejoin="round"/>
+    <!-- Bottom sling -->
+    <path d="M144,148 L152,202 L262,202 L270,148" fill="none" stroke="#2563eb" stroke-width="5" stroke-dasharray="6,3"/>
+    <!-- Top knot -->
+    <circle cx="207" cy="54" r="6" fill="#16a34a"/>
+    <text x="304" y="72" fill="#166534" font-size="11.5" font-weight="700">上方打稱人結吊掛</text>
+    <text x="304" y="128" fill="#dc2626" font-size="11.5" font-weight="700">單結拉開套住桶身</text>
+    <text x="304" y="146" fill="#475569" font-size="11">（防傾倒重心穩）</text>
+    <text x="222" y="232" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">步驟：繩平放桶底 → 桶頂打半個單結 → 兩側拉開套至桶腰 → 頂端打稱人結</text>
+    <text x="222" y="252" text-anchor="middle" fill="#475569" font-size="11.5">用途：吊運無提把水桶、油漆桶、高處垂吊物資</text>
+  </g>
+
+  <!-- 4. Shear Lashing (剪立結) -->
+  <g transform="translate(492, 352)">
+    <rect width="444" height="266" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+    <rect x="0" y="0" width="444" height="32" fill="#e0f2fe" rx="10"/>
+    <rect x="0" y="20" width="444" height="12" fill="#e0f2fe"/>
+    <text x="16" y="22" fill="#0369a1" font-size="14.5" font-weight="700">9. 剪立結（Shear Lashing）— 綁成 A 字腳架或延長木棍</text>
+    <!-- Two poles opened like shears -->
+    <line x1="210" y1="62" x2="112" y2="206" stroke="#d6b98c" stroke-width="24" stroke-linecap="round"/>
+    <line x1="210" y1="62" x2="112" y2="206" stroke="#92400e" stroke-width="2" stroke-linecap="round"/>
+    <line x1="168" y1="62" x2="266" y2="206" stroke="#e7cfa6" stroke-width="24" stroke-linecap="round"/>
+    <line x1="168" y1="62" x2="266" y2="206" stroke="#92400e" stroke-width="2" stroke-linecap="round"/>
+    <!-- Wrapping turns at intersection (blue) -->
+    <g stroke="#2563eb" stroke-width="5.5">
+      <line x1="168" y1="88" x2="210" y2="88"/>
+      <line x1="166" y1="96" x2="212" y2="96"/>
+      <line x1="166" y1="104" x2="212" y2="104"/>
+      <line x1="168" y1="112" x2="210" y2="112"/>
+    </g>
+    <!-- Frapping turns in center (red) -->
+    <line x1="189" y1="78" x2="189" y2="122" stroke="#dc2626" stroke-width="6"/>
+    <!-- Steps text -->
+    <text x="278" y="88" fill="#1d4ed8" font-size="11.5" font-weight="700">① 兩木並排、雙套結起頭</text>
+    <text x="278" y="108" fill="#1d4ed8" font-size="11.5">② 並列平繞 6～8 圈（別太死緊）</text>
+    <text x="278" y="128" fill="#dc2626" font-size="11.5" font-weight="700">③ 兩木間勒緊 2 圈</text>
+    <text x="278" y="148" fill="#166534" font-size="11.5">④ 雙套結收尾、張開成剪刀狀</text>
+    <text x="222" y="232" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">注意：做腳架時平繞要留微幅張開空間；若做「接長木棍」則不可張開、綁兩處</text>
+    <text x="222" y="252" text-anchor="middle" fill="#475569" font-size="11.5">用途：A 字雙腳架、三腳架（搭配三腳結）、旗桿/帳桿延長</text>
+  </g>
+</svg>

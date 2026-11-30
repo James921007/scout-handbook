@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="520" fill="#f8fafc" rx="12"/>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#b91c1c">119 報案五要素、簡易繃帶包紮 與 戶外急救包圖解</text>
+
+  <!-- 左上：119 報案五要素 -->
+  <rect x="24" y="54" width="448" height="220" fill="#ffffff" stroke="#fecaca" stroke-width="1.8" rx="10"/>
+  <rect x="24" y="54" width="448" height="36" fill="#dc2626" rx="10"/>
+  <text x="248" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">一、正確撥打 119 報案五要素（冷靜、簡明、不先掛線）</text>
+
+  <g transform="translate(42, 112)">
+    <circle cx="14" cy="6" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="14" y="10" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">人</text>
+    <text x="36" y="10" font-size="12" fill="#1e293b"><tspan font-weight="700">傷患人數與狀況：</tspan>幾人受傷、意識是否清醒、有無呼吸出血</text>
+
+    <circle cx="14" cy="36" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="14" y="40" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">事</text>
+    <text x="36" y="40" font-size="12" fill="#1e293b"><tspan font-weight="700">發生什麼事故：</tspan>墜落、割傷、中暑、車禍、火災或蜂螫等</text>
+
+    <circle cx="14" cy="66" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="14" y="70" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">時</text>
+    <text x="36" y="70" font-size="12" fill="#1e293b"><tspan font-weight="700">發生時間：</tspan>剛發生或已發生多久（影響黃金救援判斷）</text>
+
+    <circle cx="14" cy="96" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="14" y="100" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">地</text>
+    <text x="36" y="100" font-size="12" fill="#1e293b"><tspan font-weight="700">明確地點：</tspan>地址、明顯地標、電線桿編號或 GPS 座標</text>
+
+    <circle cx="14" cy="126" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+    <text x="14" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">物</text>
+    <text x="36" y="130" font-size="12" fill="#1e293b"><tspan font-weight="700">現場環境與需求：</tspan>有無危險物、是否需擔架，並留聯絡電話</text>
+  </g>
+  <text x="248" y="264" text-anchor="middle" font-size="11" font-weight="700" fill="#b91c1c">★ 等 119 執勤員確認並先掛斷電話，同時派夥伴至路口引導救護車！</text>
+
+  <!-- 右上：戶外急救包必備物品 -->
+  <rect x="488" y="54" width="448" height="220" fill="#ffffff" stroke="#bbf7d0" stroke-width="1.8" rx="10"/>
+  <rect x="488" y="54" width="448" height="36" fill="#15803d" rx="10"/>
+  <text x="712" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">二、戶外活動急救包必備物品清單（防水收納）</text>
+
+  <g transform="translate(506, 110)">
+    <!-- 左欄 -->
+    <text x="0" y="10" font-size="12.5" font-weight="700" fill="#166534">【清潔與消毒】</text>
+    <text x="0" y="30" font-size="11.5" fill="#334155">• 單支無菌生理食鹽水（沖洗）</text>
+    <text x="0" y="48" font-size="11.5" fill="#334155">• 無菌棉棒、酒精棉片（清器具）</text>
+    <text x="0" y="66" font-size="11.5" fill="#334155">• 優碘藥水（傷口周圍消毒）</text>
+
+    <text x="0" y="96" font-size="12.5" font-weight="700" fill="#166534">【防護與器材】</text>
+    <text x="0" y="116" font-size="11.5" fill="#334155">• 拋棄式醫療手套（避免感染）</text>
+    <text x="0" y="134" font-size="11.5" fill="#334155">• 安全圓頭剪刀、鑷子、安全別針</text>
+    <text x="0" y="152" font-size="11.5" fill="#334155">• 緊急聯絡卡、哨子、保暖鋁箔毯</text>
+
+    <!-- 右欄 -->
+    <text x="218" y="10" font-size="12.5" font-weight="700" fill="#1e3a8a">【敷料與包紮】</text>
+    <text x="218" y="30" font-size="11.5" fill="#334155">• 滅菌紗布（2x2、3x3 吋）</text>
+    <text x="218" y="48" font-size="11.5" fill="#334155">• 彈性繃帶、紗布繃帶、三角巾</text>
+    <text x="218" y="66" font-size="11.5" fill="#334155">• 透氣醫療膠帶、各尺寸 OK 繃</text>
+
+    <text x="218" y="96" font-size="12.5" font-weight="700" fill="#b45309">【個人與常備】</text>
+    <text x="218" y="116" font-size="11.5" fill="#334155">• 防蚊液、舒緩蚊蟲藥膏</text>
+    <text x="218" y="134" font-size="11.5" fill="#334155">• 個人專用處方藥（如氣喘藥）</text>
+    <text x="218" y="152" font-size="11.5" fill="#dc2626">※ 定期檢查有效期限並補齊！</text>
+  </g>
+
+  <!-- 下半部：簡易繃帶包紮步驟圖解 -->
+  <rect x="24" y="290" width="912" height="210" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="480" y="316" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">三、創傷清潔包紮流程：環形包紮（固定起結）與 螺旋形包紮（四肢覆蓋）</text>
+
+  <!-- 步驟 1：止血與無菌紗布覆蓋 -->
+  <rect x="42" y="330" width="278" height="154" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="181" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">步驟 1：止血、沖洗、覆蓋紗布</text>
+  <g transform="translate(181, 404)">
+    <!-- 前臂 -->
+    <rect x="-104" y="-18" width="208" height="36" rx="18" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 無菌紗布覆蓋傷口 -->
+    <rect x="-32" y="-14" width="64" height="28" rx="3" fill="#ffffff" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2"/>
+    <text x="0" y="4" text-anchor="middle" font-size="11" font-weight="700" fill="#1e3a8a">滅菌紗布</text>
+  </g>
+  <text x="181" y="456" text-anchor="middle" font-size="11" fill="#334155">直接加壓止血 → 生理食鹽水沖淨</text>
+  <text x="181" y="472" text-anchor="middle" font-size="10.5" fill="#64748b">蓋上滅菌紗布（手勿觸碰內面）</text>
+
+  <!-- 步驟 2：環形包紮（起結固定） -->
+  <rect x="340" y="330" width="278" height="154" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="479" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">步驟 2：環形包紮（定帶起結）</text>
+  <g transform="translate(479, 404)">
+    <rect x="-104" y="-18" width="208" height="36" rx="18" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 環形纏繞 2 圈＋折角壓平 -->
+    <rect x="-26" y="-20" width="28" height="40" rx="2" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <polygon points="-26,-20 -42,-8 -26,-8" fill="#bae6fd" stroke="#0284c7" stroke-width="1.5"/>
+    <text x="44" y="-24" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">斜露一角再折回壓住</text>
+  </g>
+  <text x="479" y="456" text-anchor="middle" font-size="11" fill="#334155">由遠心端（靠手腕）向近心端纏繞</text>
+  <text x="479" y="472" text-anchor="middle" font-size="10.5" fill="#64748b">環繞 2 圈完全重疊，固定起端不滑脫</text>
+
+  <!-- 步驟 3：螺旋形包紮與檢查末梢循環 -->
+  <rect x="638" y="330" width="280" height="154" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="778" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">步驟 3：螺旋形包紮（覆蓋 1/2～2/3）</text>
+  <g transform="translate(778, 404)">
+    <rect x="-104" y="-18" width="208" height="36" rx="18" fill="#fde68a" stroke="#92400e" stroke-width="1.8"/>
+    <!-- 螺旋重疊繃帶 -->
+    <rect x="-66" y="-20" width="24" height="40" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <rect x="-46" y="-20" width="24" height="40" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <rect x="-26" y="-20" width="24" height="40" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <rect x="-6" y="-20" width="24" height="40" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <rect x="14" y="-20" width="24" height="40" rx="2" fill="#f0fdf4" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <rect x="34" y="-20" width="24" height="40" rx="2" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8" transform="skewX(-12)"/>
+    <!-- 膠帶固定 -->
+    <rect x="46" y="-8" width="22" height="16" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+  </g>
+  <text x="778" y="456" text-anchor="middle" font-size="11" fill="#334155">每圈覆蓋前一圈 1/2～2/3，結帶於外側</text>
+  <text x="778" y="472" text-anchor="middle" font-size="10.5" fill="#dc2626">★ 綁妥後檢查指尖顏色溫度，防過緊缺血</text>
+</svg>

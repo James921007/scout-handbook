@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="520" fill="#f8fafc" rx="12"/>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#1b5e20">常用手勢隊形訊號 與 警笛長短音節奏圖解</text>
+
+  <!-- 上半部：6 種手勢訊號 -->
+  <rect x="24" y="54" width="912" height="224" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="480" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">一、常用集合與管制手勢訊號（指揮者正面示範）</text>
+
+  <!-- 1. 橫隊：雙手左右平伸 -->
+  <g transform="translate(102, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <line x1="-11" y1="-20" x2="-46" y2="-20" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="11" y1="-20" x2="46" y2="-20" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">成橫隊</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">雙臂左右平伸</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">手掌朝前</text>
+  </g>
+
+  <!-- 2. 縱隊：雙臂前伸平舉 -->
+  <g transform="translate(254, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <line x1="-11" y1="-20" x2="-24" y2="-10" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="11" y1="-20" x2="24" y2="-10" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="-24" cy="-10" r="4" fill="#d97706"/>
+    <circle cx="24" cy="-10" r="4" fill="#d97706"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">成縱隊</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">雙臂向前平舉</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">掌心相對平行</text>
+  </g>
+
+  <!-- 3. 馬蹄形：雙臂下垂微張向前 -->
+  <g transform="translate(406, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <path d="M -11,-20 Q -36,-10 -32,18" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 11,-20 Q 36,-10 32,18" fill="none" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1b5e20">馬蹄形</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">雙臂向下微彎</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">呈倒 U 字弧形</text>
+  </g>
+
+  <!-- 4. 圓形：右手舉高畫圓 -->
+  <g transform="translate(558, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <line x1="-11" y1="-20" x2="-16" y2="-56" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <ellipse cx="-16" cy="-64" rx="18" ry="6" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,2"/>
+    <line x1="11" y1="-20" x2="16" y2="10" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">成圓形</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">單手舉高過頂</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">順時針繞圓圈</text>
+  </g>
+
+  <!-- 5. 安靜／注意：舉起三指符號 -->
+  <g transform="translate(710, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <line x1="-11" y1="-20" x2="-22" y2="-56" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <text x="-22" y="-62" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">三指</text>
+    <line x1="11" y1="-20" x2="16" y2="10" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">安靜／注意</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">高舉右手三指符號</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">看見者跟舉並靜聲</text>
+  </g>
+
+  <!-- 6. 解散：雙臂交叉再向兩側揮開 -->
+  <g transform="translate(862, 164)">
+    <circle cx="0" cy="-42" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+    <rect x="-11" y="-28" width="22" height="36" rx="4" fill="#1b5e20"/>
+    <line x1="-11" y1="-20" x2="-36" y2="-40" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <line x1="11" y1="-20" x2="36" y2="-40" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+    <path d="M -14,-8 L -34,-34" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <path d="M 14,-8 L 34,-34" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3,2"/>
+    <line x1="-5" y1="8" x2="-5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="5" y1="8" x2="5" y2="38" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="0" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">解散</text>
+    <text x="0" y="78" text-anchor="middle" font-size="10.5" fill="#475569">雙臂胸前交叉後</text>
+    <text x="0" y="92" text-anchor="middle" font-size="10" fill="#64748b">向左右上方揮開</text>
+  </g>
+
+  <!-- 下半部：警笛長短音節奏表 -->
+  <rect x="24" y="294" width="912" height="206" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="480" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">二、常用警笛訊號節奏圖解（長條 ▬ ＝ 長音約 1.5～2 秒　圓點 ● ＝ 短音約 0.3 秒）</text>
+
+  <!-- 表格橫列 -->
+  <!-- 左欄 3 項 -->
+  <g transform="translate(48, 344)">
+    <text x="0" y="16" font-size="13" font-weight="700" fill="#1e293b">1. 注意（靜肅）</text>
+    <rect x="132" y="4" width="70" height="14" rx="7" fill="#1b5e20"/>
+    <text x="220" y="16" font-size="11.5" fill="#475569">一長音（立即停手立正）</text>
+
+    <text x="0" y="56" font-size="13" font-weight="700" fill="#1e293b">2. 全體集合</text>
+    <circle cx="140" cy="51" r="7" fill="#2563eb"/>
+    <circle cx="160" cy="51" r="7" fill="#2563eb"/>
+    <circle cx="180" cy="51" r="7" fill="#2563eb"/>
+    <circle cx="200" cy="51" r="7" fill="#2563eb"/>
+    <text x="220" y="56" font-size="11.5" fill="#475569">連續短音（迅速跑步集合）</text>
+
+    <text x="0" y="96" font-size="13" font-weight="700" fill="#1e293b">3. 小隊長集合</text>
+    <circle cx="140" cy="91" r="7" fill="#d97706"/>
+    <circle cx="160" cy="91" r="7" fill="#d97706"/>
+    <circle cx="180" cy="91" r="7" fill="#d97706"/>
+    <rect x="196" y="84" width="52" height="14" rx="7" fill="#d97706"/>
+    <text x="262" y="96" font-size="11.5" fill="#475569">三短一長（小隊長出列）</text>
+  </g>
+
+  <!-- 右欄 3 項 -->
+  <g transform="translate(506, 344)">
+    <text x="0" y="16" font-size="13" font-weight="700" fill="#dc2626">4. 緊急／危險集合</text>
+    <circle cx="144" cy="11" r="6" fill="#dc2626"/>
+    <circle cx="160" cy="11" r="6" fill="#dc2626"/>
+    <circle cx="176" cy="11" r="6" fill="#dc2626"/>
+    <rect x="188" y="4" width="32" height="14" rx="7" fill="#dc2626"/>
+    <rect x="226" y="4" width="32" height="14" rx="7" fill="#dc2626"/>
+    <rect x="264" y="4" width="32" height="14" rx="7" fill="#dc2626"/>
+    <text x="308" y="16" font-size="11.5" fill="#475569">三短三長三短 (SOS)</text>
+
+    <text x="0" y="56" font-size="13" font-weight="700" fill="#1e293b">5. 解散／自由活動</text>
+    <rect x="140" y="44" width="52" height="14" rx="7" fill="#64748b"/>
+    <circle cx="206" cy="51" r="7" fill="#64748b"/>
+    <circle cx="226" cy="51" r="7" fill="#64748b"/>
+    <text x="246" y="56" font-size="11.5" fill="#475569">一長二短（依各團約定）</text>
+
+    <text x="0" y="96" font-size="13" font-weight="700" fill="#1e293b">6. 副小隊長／幹事</text>
+    <circle cx="140" cy="91" r="7" fill="#0d9488"/>
+    <circle cx="160" cy="91" r="7" fill="#0d9488"/>
+    <rect x="176" y="84" width="52" height="14" rx="7" fill="#0d9488"/>
+    <text x="246" y="96" font-size="11.5" fill="#475569">二短一長（副小隊長出列）</text>
+  </g>
+
+  <rect x="48" y="458" width="864" height="28" rx="6" fill="#fef3c7"/>
+  <text x="480" y="476" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">💡 提醒：吹哨時應保持音色清晰、長短分明；聽到警笛訊號應立刻回應動作，切勿在非必要時隨意吹玩警笛！</text>
+</svg>

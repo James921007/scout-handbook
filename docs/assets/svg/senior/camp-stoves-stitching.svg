@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" width="920" height="560" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="560" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">野外炊事爐灶結構與簡易縫補針法圖解</text>
+
+  <!-- 上半部：三種野外炊事爐灶 -->
+  <rect x="24" y="52" width="872" height="248" rx="12" fill="#ffffff" stroke="#86efac" stroke-width="1.8"/>
+  <rect x="24" y="52" width="872" height="32" rx="12" fill="#dcfce7"/>
+  <text x="460" y="74" text-anchor="middle" font-size="14.5" font-weight="700" fill="#166534">野外炊事爐灶三種常見型式（注意風向與無痕復原）</text>
+
+  <!-- 1. 溝灶 -->
+  <rect x="42" y="96" width="268" height="188" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="176" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">1. 溝灶（Trench Fire）</text>
+  <!-- 剖面示意 -->
+  <rect x="64" y="176" width="224" height="44" fill="#d6d3d1"/>
+  <polygon points="96,176 256,176 238,210 114,210" fill="#78350f"/>
+  <!-- 火焰與鍋具 -->
+  <path d="M 156,204 Q 176,172 196,204 Z" fill="#f97316"/>
+  <rect x="136" y="150" width="80" height="26" rx="4" fill="#475569"/>
+  <text x="176" y="142" text-anchor="middle" font-size="10.5" fill="#1e293b">鍋具跨置溝緣或鐵條上</text>
+  <text x="72" y="168" font-size="10.5" font-weight="700" fill="#0284c7">風向→</text>
+  <text x="176" y="242" text-anchor="middle" font-size="11.5" fill="#1e293b">迎風寬深、背風窄淺，聚熱防風</text>
+  <text x="176" y="262" text-anchor="middle" font-size="11" fill="#475569">※ 先完整剷起草皮備用，拔營回填</text>
+
+  <!-- 2. 石灶 / 獵人灶 -->
+  <rect x="326" y="96" width="268" height="188" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="460" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">2. 石灶（V 字石灶 / 獵人灶）</text>
+  <!-- 俯視 V 形石塊 -->
+  <ellipse cx="394" cy="156" rx="22" ry="12" fill="#94a3b8" stroke="#475569"/>
+  <ellipse cx="424" cy="182" rx="20" ry="12" fill="#94a3b8" stroke="#475569"/>
+  <ellipse cx="526" cy="156" rx="22" ry="12" fill="#94a3b8" stroke="#475569"/>
+  <ellipse cx="496" cy="182" rx="20" ry="12" fill="#94a3b8" stroke="#475569"/>
+  <ellipse cx="460" cy="204" rx="24" ry="12" fill="#94a3b8" stroke="#475569"/>
+  <!-- 火焰 -->
+  <circle cx="460" cy="166" r="16" fill="#f97316" opacity="0.85"/>
+  <text x="460" y="138" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0284c7">↓ 迎風開口（放柴處）</text>
+  <text x="460" y="242" text-anchor="middle" font-size="11.5" fill="#1e293b">前寬後窄 V 形排列，可同時架大小鍋</text>
+  <text x="460" y="262" text-anchor="middle" font-size="11" fill="#dc2626">✕ 勿用潮濕溪邊頁岩（高熱易爆裂）</text>
+
+  <!-- 3. 架高灶 -->
+  <rect x="610" y="96" width="268" height="188" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="744" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="#92400e">3. 架高灶（Altar Fire）</text>
+  <!-- 木架與泥土隔熱層 -->
+  <line x1="670" y1="224" x2="684" y2="168" stroke="#78350f" stroke-width="6"/>
+  <line x1="818" y1="224" x2="804" y2="168" stroke="#78350f" stroke-width="6"/>
+  <rect x="668" y="168" width="152" height="12" rx="3" fill="#a16207"/>
+  <!-- 厚土隔熱層 -->
+  <rect x="678" y="156" width="132" height="12" rx="2" fill="#9ca3af"/>
+  <!-- 火焰 -->
+  <path d="M 724,156 Q 744,126 764,156 Z" fill="#f97316"/>
+  <text x="744" y="198" text-anchor="middle" font-size="10.5" fill="#78350f">木架 + 10 cm 厚泥土/沙層隔熱</text>
+  <text x="744" y="242" text-anchor="middle" font-size="11.5" fill="#1e293b">站立炊事舒適、完全不燒毀地面草皮</text>
+  <text x="744" y="262" text-anchor="middle" font-size="11" fill="#15803d">✓ 最符合無痕山林之長期營地爐灶</text>
+
+  <!-- 下半部：簡易縫補三種基本技巧 -->
+  <rect x="24" y="316" width="872" height="224" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <rect x="24" y="316" width="872" height="32" rx="12" fill="#dbeafe"/>
+  <text x="460" y="338" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">野外裝備與制服簡易縫補技巧（平針縫、回針縫、縫鈕扣）</text>
+
+  <!-- 1. 平針縫 -->
+  <rect x="42" y="362" width="268" height="162" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="176" y="384" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">1. 平針縫（Running Stitch）</text>
+  <!-- 布料 -->
+  <rect x="64" y="400" width="224" height="52" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <!-- 虛線針跡 -->
+  <line x1="80" y1="426" x2="272" y2="426" stroke="#dc2626" stroke-width="3.5" stroke-dasharray="16 12"/>
+  <text x="176" y="476" text-anchor="middle" font-size="11.5" fill="#1e293b">一上一下等距前進，速度最快</text>
+  <text x="176" y="498" text-anchor="middle" font-size="11" fill="#475569">適用：暫時固定布片、疏縫或薄布修補</text>
+
+  <!-- 2. 回針縫 -->
+  <rect x="326" y="362" width="268" height="162" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="460" y="384" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">2. 回針縫（Backstitch）</text>
+  <!-- 布料 -->
+  <rect x="348" y="400" width="224" height="52" rx="4" fill="#fef3c7" stroke="#d97706"/>
+  <!-- 實線緊密連接 + 回退箭頭 -->
+  <line x1="364" y1="426" x2="544" y2="426" stroke="#2563eb" stroke-width="4"/>
+  <path d="M 484,418 Q 470,404 456,418" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="460" y="476" text-anchor="middle" font-size="11.5" fill="#1e293b">每針退回上一針孔再往前出針，極牢固</text>
+  <text x="460" y="498" text-anchor="middle" font-size="11" fill="#475569">適用：背包背帶、褲檔裂縫等高受力處</text>
+
+  <!-- 3. 縫鈕扣 -->
+  <rect x="610" y="362" width="268" height="162" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="744" y="384" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e40af">3. 縫四孔鈕扣（留線腳）</text>
+  <!-- 兩顆鈕扣示範：平行與交叉 -->
+  <circle cx="696" cy="426" r="24" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <circle cx="688" cy="418" r="3" fill="#0f172a"/><circle cx="704" cy="418" r="3" fill="#0f172a"/>
+  <circle cx="688" cy="434" r="3" fill="#0f172a"/><circle cx="704" cy="434" r="3" fill="#0f172a"/>
+  <line x1="688" y1="418" x2="704" y2="434" stroke="#dc2626" stroke-width="2.5"/>
+  <line x1="704" y1="418" x2="688" y2="434" stroke="#dc2626" stroke-width="2.5"/>
+
+  <circle cx="792" cy="426" r="24" fill="#e2e8f0" stroke="#475569" stroke-width="2"/>
+  <circle cx="784" cy="418" r="3" fill="#0f172a"/><circle cx="800" cy="418" r="3" fill="#0f172a"/>
+  <circle cx="784" cy="434" r="3" fill="#0f172a"/><circle cx="800" cy="434" r="3" fill="#0f172a"/>
+  <line x1="784" y1="418" x2="800" y2="418" stroke="#2563eb" stroke-width="2.5"/>
+  <line x1="784" y1="434" x2="800" y2="434" stroke="#2563eb" stroke-width="2.5"/>
+
+  <text x="744" y="476" text-anchor="middle" font-size="11.5" fill="#1e293b">墊一根牙籤留出 2~3 mm 空間，抽籤後</text>
+  <text x="744" y="498" text-anchor="middle" font-size="11" fill="#475569">於鈕扣底部纏繞線頸 3 圈再打結固定</text>
+</svg>

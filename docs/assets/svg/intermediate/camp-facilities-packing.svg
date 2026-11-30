@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="580" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="56" fill="#166534" rx="12"/>
+  <rect x="0" y="40" width="960" height="16" fill="#166534"/>
+  <text x="480" y="36" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">中級旅行與露營圖解：登山背包重心配置 ＆ 簡易營地設施</text>
+
+  <!-- Left Panel: Backpack Packing -->
+  <rect x="20" y="72" width="430" height="488" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="20" y="72" width="430" height="36" fill="#dcfce7" rx="10"/>
+  <rect x="20" y="94" width="430" height="14" fill="#dcfce7"/>
+  <text x="235" y="96" text-anchor="middle" fill="#166534" font-size="15.5" font-weight="700">一、徒步旅行背包重心配置（上重下輕・貼背原則）</text>
+
+  <!-- Person's Back Side (Left side of pack) -->
+  <g transform="translate(56, 134)">
+    <!-- Back indicator -->
+    <rect x="0" y="28" width="26" height="296" rx="10" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.5"/>
+    <text x="13" y="176" text-anchor="middle" fill="#475569" font-size="13" font-weight="700" transform="rotate(-90 13 176)">← 貼近人體背部與脊椎</text>
+
+    <!-- Backpack outline -->
+    <rect x="34" y="16" width="166" height="316" rx="22" fill="#f8fafc" stroke="#1e293b" stroke-width="2.5"/>
+
+    <!-- Top lid (頂袋) -->
+    <path d="M36,38 C36,18 198,18 198,38 L198,64 L36,64 Z" fill="#fef08a" stroke="#ca8a04" stroke-width="1.5"/>
+    <text x="117" y="47" text-anchor="middle" fill="#854d0e" font-size="12.5" font-weight="700">頂袋：常用小物</text>
+
+    <!-- Heavy zone (close to upper-mid back) -->
+    <rect x="38" y="68" width="90" height="148" rx="6" fill="#fecaca" stroke="#dc2626" stroke-width="1.8"/>
+    <text x="83" y="132" text-anchor="middle" fill="#991b1b" font-size="13" font-weight="700">最重物品區</text>
+    <text x="83" y="150" text-anchor="middle" fill="#7f1d1d" font-size="11">緊貼背部</text>
+    <text x="83" y="166" text-anchor="middle" fill="#7f1d1d" font-size="11">重心穩不後仰</text>
+
+    <!-- Medium zone (outer front) -->
+    <rect x="132" y="68" width="64" height="148" rx="6" fill="#bfdbfe" stroke="#2563eb" stroke-width="1.5"/>
+    <text x="164" y="134" text-anchor="middle" fill="#1e40af" font-size="12" font-weight="700">次重物品</text>
+    <text x="164" y="152" text-anchor="middle" fill="#1e3a8a" font-size="10.5">衣物、餐具</text>
+
+    <!-- Light bottom zone (睡袋區) -->
+    <path d="M38,220 L196,220 L196,310 C196,324 184,330 170,330 L64,330 C50,330 38,324 38,310 Z" fill="#bbf7d0" stroke="#16a34a" stroke-width="1.5"/>
+    <text x="117" y="270" text-anchor="middle" fill="#166534" font-size="13" font-weight="700">輕軟體積大物品區</text>
+    <text x="117" y="290" text-anchor="middle" fill="#15803d" font-size="11">睡袋、備用保暖衣、羽絨</text>
+
+    <!-- Callouts on right -->
+    <g font-size="11.5" fill="#334155">
+      <line x1="200" y1="42" x2="216" y2="42" stroke="#ca8a04" stroke-width="1.5"/>
+      <text x="220" y="38" font-weight="700" fill="#854d0e">隨時取用：</text>
+      <text x="220" y="54">雨衣、頭燈、急救包、地圖</text>
+
+      <line x1="200" y1="126" x2="216" y2="126" stroke="#dc2626" stroke-width="1.5"/>
+      <text x="220" y="122" font-weight="700" fill="#991b1b">高密度重物：</text>
+      <text x="220" y="138">飲水、行動糧、爐頭鍋具</text>
+      <text x="220" y="154">帳篷本體（左右重量平衡）</text>
+
+      <line x1="200" y1="274" x2="216" y2="274" stroke="#16a34a" stroke-width="1.5"/>
+      <text x="220" y="270" font-weight="700" fill="#166534">底部緩衝：</text>
+      <text x="220" y="286">睡袋（須裝防水袋）、</text>
+      <text x="220" y="302">替換衣物（營地才取出）</text>
+    </g>
+  </g>
+
+  <!-- Packing tip bar -->
+  <rect x="36" y="484" width="398" height="60" fill="#f0fdf4" stroke="#86efac" rx="8"/>
+  <text x="50" y="505" fill="#166534" font-size="12.5" font-weight="700">打包三鐵則：1. 防水分裝（內襯大垃圾袋或防水袋）</text>
+  <text x="50" y="525" fill="#15803d" font-size="12">2. 扣緊腰帶讓骨盆分擔 70% 重量  3. 外掛越少越好防勾樹枝</text>
+
+  <!-- Right Panel: Camp Facilities -->
+  <rect x="470" y="72" width="470" height="488" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="470" y="72" width="470" height="36" fill="#ffedd5" rx="10"/>
+  <rect x="470" y="94" width="470" height="14" fill="#ffedd5"/>
+  <text x="705" y="96" text-anchor="middle" fill="#9a3412" font-size="15.5" font-weight="700">二、小隊簡易營地設施結構示意（應用中級結繩）</text>
+
+  <!-- Facility 1: Shoe Rack (鞋架) -->
+  <g transform="translate(490, 124)">
+    <rect width="206" height="196" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Two vertical A-frame/poles + horizontal crossbar -->
+    <line x1="48" y1="42" x2="36" y2="124" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+    <line x1="158" y1="42" x2="170" y2="124" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+    <line x1="34" y1="68" x2="172" y2="68" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>
+    <line x1="30" y1="102" x2="176" y2="102" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>
+    <!-- Lashing dots -->
+    <circle cx="44" cy="68" r="5" fill="#dc2626"/><circle cx="162" cy="68" r="5" fill="#dc2626"/>
+    <circle cx="39" cy="102" r="5" fill="#dc2626"/><circle cx="167" cy="102" r="5" fill="#dc2626"/>
+    <!-- Shoes hanging upside down -->
+    <rect x="64" y="44" width="20" height="24" rx="4" fill="#3b82f6"/>
+    <rect x="94" y="44" width="20" height="24" rx="4" fill="#3b82f6"/>
+    <rect x="124" y="44" width="20" height="24" rx="4" fill="#64748b"/>
+    <text x="103" y="148" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">1. 帳篷外簡易鞋架</text>
+    <text x="103" y="167" text-anchor="middle" fill="#475569" font-size="11">結繩：方回結＋剪立結</text>
+    <text x="103" y="184" text-anchor="middle" fill="#475569" font-size="11">鞋口朝下防露水與昆蟲進入</text>
+  </g>
+
+  <!-- Facility 2: Utensil / Towel Rack (餐具毛巾架) -->
+  <g transform="translate(714, 124)">
+    <rect width="206" height="196" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Bipod shear frames on left and right -->
+    <line x1="36" y1="44" x2="22" y2="122" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    <line x1="36" y1="44" x2="50" y2="122" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    <line x1="170" y1="44" x2="156" y2="122" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    <line x1="170" y1="44" x2="184" y2="122" stroke="#92400e" stroke-width="6" stroke-linecap="round"/>
+    <!-- Top crossbar -->
+    <line x1="26" y1="54" x2="180" y2="54" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="36" cy="54" r="5" fill="#dc2626"/><circle cx="170" cy="54" r="5" fill="#dc2626"/>
+    <!-- Hanging towel & pot -->
+    <rect x="60" y="54" width="32" height="44" rx="3" fill="#38bdf8" stroke="#0284c7" stroke-width="1.5"/>
+    <circle cx="128" cy="82" r="16" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <line x1="128" y1="54" x2="128" y2="66" stroke="#475569" stroke-width="2"/>
+    <text x="103" y="148" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">2. 毛巾／餐具晾乾架</text>
+    <text x="103" y="167" text-anchor="middle" fill="#475569" font-size="11">結繩：兩側剪立結撐起橫桿</text>
+    <text x="103" y="184" text-anchor="middle" fill="#475569" font-size="11">離地通風衛生，避免餐具沾土</text>
+  </g>
+
+  <!-- Facility 3: Tripod Washstand / Garbage Stand (三腳洗手架/垃圾架) -->
+  <g transform="translate(490, 336)">
+    <rect width="430" height="208" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Tripod on left -->
+    <g transform="translate(96, 22)">
+      <line x1="0" y1="12" x2="-46" y2="124" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+      <line x1="0" y1="12" x2="46" y2="124" stroke="#92400e" stroke-width="7" stroke-linecap="round"/>
+      <line x1="0" y1="12" x2="4" y2="132" stroke="#b45309" stroke-width="7" stroke-linecap="round"/>
+      <!-- Lashing at top -->
+      <rect x="-12" y="16" width="24" height="12" rx="3" fill="#dc2626"/>
+      <!-- Hanging trash bag or washbasin -->
+      <path d="M-24,62 L24,62 L18,108 L-18,108 Z" fill="#93c5fd" stroke="#2563eb" stroke-width="2"/>
+      <text x="0" y="89" text-anchor="middle" fill="#1e3a8a" font-size="11" font-weight="700">分類垃圾袋</text>
+    </g>
+    <!-- Descriptions on right -->
+    <g transform="translate(190, 36)" font-size="12.5" fill="#1e293b">
+      <text x="0" y="14" font-size="14" font-weight="700" fill="#0f172a">3. 三腳架式垃圾架／洗手盆架</text>
+      <text x="0" y="40" fill="#334155">• 結構：三根竹竿以剪立結（或三腳結）綁定頂端，</text>
+      <text x="10" y="58" fill="#334155">中段再綁橫木或掛鉤。</text>
+      <text x="0" y="84" fill="#334155">• 優點：不必挖洞破壞草皮，符合「無痕山林」。</text>
+      <text x="0" y="110" fill="#334155">• 垃圾分類：可分掛「一般垃圾」、「資源回收」、</text>
+      <text x="10" y="128" fill="#334155">「廚餘」，夜間務必綁緊離地防野狗與野生動物。</text>
+      <text x="0" y="156" fill="#166534" font-weight="700">★ 拔營復原：全數解繩拆解、竹竿歸位、不留繩屑！</text>
+    </g>
+  </g>
+</svg>

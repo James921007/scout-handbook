@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="580" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="56" fill="#0c4a6e" rx="12"/>
+  <rect x="0" y="40" width="960" height="16" fill="#0c4a6e"/>
+  <text x="480" y="36" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">中級方位圖解：十六方位羅盤刻度 ＆ 太陽與時錶找正南</text>
+
+  <!-- Left Panel: 16-Point Compass Rose -->
+  <rect x="20" y="72" width="460" height="488" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="20" y="72" width="460" height="36" fill="#e0f2fe" rx="10"/>
+  <rect x="20" y="94" width="460" height="14" fill="#e0f2fe"/>
+  <text x="250" y="96" text-anchor="middle" fill="#0369a1" font-size="15.5" font-weight="700">一、十六方位名稱與角度（每格 22.5°）</text>
+
+  <g transform="translate(250, 326)">
+    <!-- Outer rings -->
+    <circle cx="0" cy="0" r="158" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5"/>
+    <circle cx="0" cy="0" r="126" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="0" cy="0" r="118" fill="none" stroke="#bae6fd" stroke-width="1" stroke-dasharray="4,4"/>
+
+    <!-- 16 radial lines -->
+    <g stroke="#cbd5e1" stroke-width="1">
+      <line x1="0" y1="-126" x2="0" y2="126"/>
+      <line x1="-126" y1="0" x2="126" y2="0"/>
+      <line x1="-89" y1="-89" x2="89" y2="89"/>
+      <line x1="89" y1="-89" x2="-89" y2="89"/>
+      <line x1="-48" y1="-116" x2="48" y2="116"/>
+      <line x1="48" y1="-116" x2="-48" y2="116"/>
+      <line x1="-116" y1="-48" x2="116" y2="48"/>
+      <line x1="116" y1="-48" x2="-116" y2="48"/>
+    </g>
+
+    <!-- Main 4-point star -->
+    <polygon points="0,-116 14,-14 0,0 -14,-14" fill="#dc2626"/>
+    <polygon points="0,116 14,14 0,0 -14,14" fill="#334155"/>
+    <polygon points="116,0 14,-14 0,0 14,14" fill="#0284c7"/>
+    <polygon points="-116,0 -14,-14 0,0 -14,14" fill="#0284c7"/>
+
+    <!-- Intercardinal 4-point star -->
+    <polygon points="78,-78 10,-2 0,0 2,-10" fill="#64748b"/>
+    <polygon points="78,78 10,2 0,0 2,10" fill="#64748b"/>
+    <polygon points="-78,78 -10,2 0,0 -2,10" fill="#64748b"/>
+    <polygon points="-78,-78 -10,-2 0,0 -2,-10" fill="#64748b"/>
+    <circle cx="0" cy="0" r="8" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+
+    <!-- Cardinal labels (N, E, S, W) -->
+    <text x="0" y="-170" text-anchor="middle" fill="#dc2626" font-size="16" font-weight="700">北 N (0° / 360°)</text>
+    <text x="0" y="182" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">南 S (180°)</text>
+    <text x="174" y="6" text-anchor="start" fill="#0369a1" font-size="15" font-weight="700">東 E</text>
+    <text x="174" y="21" text-anchor="start" fill="#475569" font-size="11">(90°)</text>
+    <text x="-174" y="6" text-anchor="end" fill="#0369a1" font-size="15" font-weight="700">西 W</text>
+    <text x="-174" y="21" text-anchor="end" fill="#475569" font-size="11">(270°)</text>
+
+    <!-- Intercardinal labels (NE, SE, SW, NW) -->
+    <text x="122" y="-118" text-anchor="start" fill="#1e293b" font-size="12.5" font-weight="700">東北 NE 45°</text>
+    <text x="122" y="128" text-anchor="start" fill="#1e293b" font-size="12.5" font-weight="700">東南 SE 135°</text>
+    <text x="-122" y="128" text-anchor="end" fill="#1e293b" font-size="12.5" font-weight="700">西南 SW 225°</text>
+    <text x="-122" y="-118" text-anchor="end" fill="#1e293b" font-size="12.5" font-weight="700">西北 NW 315°</text>
+
+    <!-- Secondary intercardinal labels (NNE, ENE, etc.) inside outer ring -->
+    <text x="58" y="-134" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">NNE 22.5°</text>
+    <text x="136" y="-52" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">ENE 67.5°</text>
+    <text x="136" y="60" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">ESE 112.5°</text>
+    <text x="58" y="146" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">SSE 157.5°</text>
+    <text x="-58" y="146" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">SSW 202.5°</text>
+    <text x="-136" y="60" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">WSW 247.5°</text>
+    <text x="-136" y="-52" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">WNW 292.5°</text>
+    <text x="-58" y="-134" text-anchor="middle" fill="#475569" font-size="10.5" font-weight="600">NNW 337.5°</text>
+  </g>
+
+  <!-- Right Panel: Sun & Watch Method -->
+  <rect x="500" y="72" width="440" height="488" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="500" y="72" width="440" height="36" fill="#fef3c7" rx="10"/>
+  <rect x="500" y="94" width="440" height="14" fill="#fef3c7"/>
+  <text x="720" y="96" text-anchor="middle" fill="#92400e" font-size="15.5" font-weight="700">二、北半球太陽與指針手錶推測方位法</text>
+
+  <!-- Watch Diagram -->
+  <g transform="translate(720, 276)">
+    <!-- Sun at 4 o'clock direction (example: 16:00 / 4:00 PM) -->
+    <g transform="translate(120, 70)">
+      <circle cx="0" cy="0" r="22" fill="#facc15" stroke="#ea580c" stroke-width="2"/>
+      <g stroke="#ea580c" stroke-width="2.5" stroke-linecap="round">
+        <line x1="0" y1="-32" x2="0" y2="-26"/><line x1="0" y1="26" x2="0" y2="32"/>
+        <line x1="-32" y1="0" x2="-26" y2="0"/><line x1="26" y1="0" x2="32" y2="0"/>
+        <line x1="-22" y1="-22" x2="-18" y2="-18"/><line x1="18" y1="18" x2="22" y2="22"/>
+        <line x1="-22" y1="22" x2="-18" y2="18"/><line x1="18" y1="-18" x2="22" y2="-22"/>
+      </g>
+      <text x="0" y="4" text-anchor="middle" fill="#9a3412" font-size="11" font-weight="700">太陽</text>
+    </g>
+
+    <!-- Watch Bezel -->
+    <circle cx="0" cy="0" r="96" fill="#334155"/>
+    <circle cx="0" cy="0" r="86" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Clock numbers -->
+    <text x="0" y="-66" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700">12</text>
+    <text x="70" y="6" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">3</text>
+    <text x="0" y="76" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">6</text>
+    <text x="-70" y="6" text-anchor="middle" fill="#0f172a" font-size="15" font-weight="700">9</text>
+    <text x="36" y="-56" text-anchor="middle" fill="#64748b" font-size="12">1</text>
+    <text x="60" y="-32" text-anchor="middle" fill="#64748b" font-size="12">2</text>
+    <text x="60" y="40" text-anchor="middle" fill="#64748b" font-size="12">4</text>
+    <text x="36" y="64" text-anchor="middle" fill="#64748b" font-size="12">5</text>
+
+    <!-- Angle shading between 12 and 4 o'clock -->
+    <path d="M0,0 L0,-84 A84,84 0 0,1 72,42 Z" fill="#fef08a" fill-opacity="0.45"/>
+
+    <!-- 12 o'clock reference ray -->
+    <line x1="0" y1="0" x2="0" y2="-112" stroke="#64748b" stroke-width="2" stroke-dasharray="5,4"/>
+
+    <!-- Hour hand pointing to 4 o'clock (towards Sun) -->
+    <line x1="0" y1="0" x2="54" y2="31" stroke="#0f172a" stroke-width="6" stroke-linecap="round"/>
+    <line x1="54" y1="31" x2="96" y2="55" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="5,4"/>
+
+    <!-- Minute hand (at 12) -->
+    <line x1="0" y1="0" x2="0" y2="-56" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round"/>
+
+    <!-- Bisector = SOUTH (2 o'clock direction = 60 deg from 12) -->
+    <line x1="0" y1="0" x2="114" y2="-66" stroke="#dc2626" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="122,-71 106,-70 113,-57" fill="#dc2626"/>
+    <rect x="82" y="-114" width="116" height="36" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" rx="6"/>
+    <text x="140" y="-98" text-anchor="middle" fill="#b91c1c" font-size="13" font-weight="700">角平分線＝正南 (S)</text>
+    <text x="140" y="-84" text-anchor="middle" fill="#7f1d1d" font-size="10.5">（此例 16:00 → 2點方向）</text>
+
+    <!-- Opposite = NORTH -->
+    <line x1="0" y1="0" x2="-106" y2="61" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="5,4"/>
+    <text x="-126" y="78" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">反方向＝正北 (N)</text>
+
+    <circle cx="0" cy="0" r="6" fill="#dc2626"/>
+  </g>
+
+  <!-- Explanation Box -->
+  <rect x="520" y="422" width="400" height="122" fill="#f8fafc" stroke="#cbd5e1" rx="8"/>
+  <text x="534" y="444" fill="#0f172a" font-size="13" font-weight="700">操作三步驟（口訣：時數折半對太陽，十二所指是北方）：</text>
+  <text x="534" y="466" fill="#334155" font-size="12">1. 將指針手錶平放，讓「時針」精準指向太陽方向。</text>
+  <text x="534" y="486" fill="#334155" font-size="12">2. 找出「時針」與錶面「12 點鐘」之間較小夾角的角平分線。</text>
+  <text x="534" y="506" fill="#b91c1c" font-size="12" font-weight="700">3. 該角平分線所指即為「正南 (S)」，反方向即為「正北 (N)」。</text>
+  <text x="534" y="528" fill="#64748b" font-size="11">※ 若戴電子錶，只需在地面或紙上畫出當時的指針位置即可比照使用。</text>
+</svg>

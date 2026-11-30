@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="440" fill="#f8fafc" rx="12"/>
+  <text x="480" y="36" text-anchor="middle" font-size="20" font-weight="700" fill="#1b5e20">繩頭結（Stopper Knots &amp; Whipping）三種步驟圖解</text>
+
+  <!-- 1. 單結 (Overhand Knot) -->
+  <rect x="24" y="54" width="292" height="362" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="170" y="84" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1e3a8a">1. 單結（Overhand Knot）</text>
+  <text x="170" y="104" text-anchor="middle" font-size="11" fill="#64748b">最基本的止滑繩結</text>
+
+  <!-- 單結圖示：步驟1成圈 -> 步驟2穿入收緊 -->
+  <g transform="translate(170, 194)">
+    <!-- 繩圈主體 -->
+    <path d="M -90,34 C -40,34 -18,-36 16,-36 C 54,-36 58,28 10,28 C -20,28 -26,0 -10,-16" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+    <!-- 斷口白色底線營造穿過效果 -->
+    <path d="M -18,16 L 14,16" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <!-- 繩端穿出 -->
+    <path d="M -10,-16 C 4,-26 30,2 90,2" fill="none" stroke="#ea580c" stroke-width="8" stroke-linecap="round"/>
+    <!-- 方向箭頭 -->
+    <text x="-76" y="56" font-size="11" fill="#2563eb" font-weight="700">主繩</text>
+    <text x="58" y="22" font-size="11" fill="#ea580c" font-weight="700">繩端穿過</text>
+  </g>
+
+  <rect x="40" y="276" width="260" height="122" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="52" y="298" font-size="12" font-weight="700" fill="#1e3a8a">打法重點：</text>
+  <text x="52" y="318" font-size="11" fill="#334155">1. 將繩子彎成一個封閉圓環。</text>
+  <text x="52" y="336" font-size="11" fill="#334155">2. 繩端由下往上（或由後往前）穿過</text>
+  <text x="64" y="352" font-size="11" fill="#334155">圓環拉緊即可。</text>
+  <text x="52" y="374" font-size="11" font-weight="700" fill="#b45309">用途：防止繩頭鬆散、止滑；缺點是</text>
+  <text x="52" y="390" font-size="11" fill="#475569">受力後容易咬死不易解開。</text>
+
+  <!-- 2. 8字結 (Figure-Eight Knot) -->
+  <rect x="334" y="54" width="292" height="362" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="480" y="84" text-anchor="middle" font-size="15.5" font-weight="700" fill="#1b5e20">2. 8 字結（Figure-Eight Knot）</text>
+  <text x="480" y="104" text-anchor="middle" font-size="11" fill="#64748b">比單結體積大且受力後仍易解開</text>
+
+  <!-- 8字結圖示 -->
+  <g transform="translate(480, 194)">
+    <!-- 上半圈 -->
+    <path d="M -86,44 C -40,44 -20,-42 18,-42 C 52,-42 54,-6 18,4 C -18,14 -36,42 -4,52 C 26,62 46,32 24,8" fill="none" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
+    <!-- 交叉穿過處留白 -->
+    <path d="M 10,-2 L 26,12" fill="none" stroke="#ffffff" stroke-width="12"/>
+    <!-- 繩端穿過上圈 -->
+    <path d="M 24,8 C 6,-12 20,-34 86,-22" fill="none" stroke="#ea580c" stroke-width="8" stroke-linecap="round"/>
+    <text x="-76" y="64" font-size="11" fill="#2563eb" font-weight="700">主繩</text>
+    <text x="44" y="-32" font-size="11" fill="#ea580c" font-weight="700">穿入上環成8字</text>
+  </g>
+
+  <rect x="350" y="276" width="260" height="122" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <text x="362" y="298" font-size="12" font-weight="700" fill="#166534">打法重點：</text>
+  <text x="362" y="318" font-size="11" fill="#334155">1. 先做一個單環，繩端繞過主繩後方。</text>
+  <text x="362" y="336" font-size="11" fill="#334155">2. 繩端折回，從圓環正面穿入並拉緊，</text>
+  <text x="374" y="352" font-size="11" fill="#334155">整理成清晰的「8」字形狀。</text>
+  <text x="362" y="374" font-size="11" font-weight="700" fill="#166534">用途：滑輪擋結、攀岩止滑結，</text>
+  <text x="362" y="390" font-size="11" fill="#475569">體積較大且受力後仍容易推鬆解開。</text>
+
+  <!-- 3. 簡易繩頭結 (Common Whipping) -->
+  <rect x="644" y="54" width="292" height="362" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <text x="790" y="84" text-anchor="middle" font-size="15.5" font-weight="700" fill="#b45309">3. 簡易繩頭結（平纏繩頭結）</text>
+  <text x="790" y="104" text-anchor="middle" font-size="11" fill="#64748b">以細線緊密纏繞保護主繩尾端</text>
+
+  <!-- 簡易繩頭結圖示 -->
+  <g transform="translate(790, 190)">
+    <!-- 粗主繩 -->
+    <rect x="-108" y="-14" width="216" height="28" rx="6" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+    <!-- 預留細繩U形圈 -->
+    <path d="M -88,-16 L 62,-16 C 84,-16 84,16 62,16 L 38,16" fill="none" stroke="#ea580c" stroke-width="3.5" stroke-linecap="round"/>
+    <!-- 緊密平纏圈 -->
+    <g stroke="#b45309" stroke-width="5" stroke-linecap="round">
+      <line x1="-42" y1="-17" x2="-42" y2="17"/>
+      <line x1="-32" y1="-17" x2="-32" y2="17"/>
+      <line x1="-22" y1="-17" x2="-22" y2="17"/>
+      <line x1="-12" y1="-17" x2="-12" y2="17"/>
+      <line x1="-2" y1="-17" x2="-2" y2="17"/>
+      <line x1="8" y1="-17" x2="8" y2="17"/>
+      <line x1="18" y1="-17" x2="18" y2="17"/>
+      <line x1="28" y1="-17" x2="28" y2="17"/>
+      <line x1="38" y1="-17" x2="38" y2="17"/>
+    </g>
+    <!-- 拉緊方向箭頭 -->
+    <line x1="-58" y1="-34" x2="-98" y2="-34" stroke="#dc2626" stroke-width="2"/>
+    <polygon points="-102,-34 -94,-38 -94,-30" fill="#dc2626"/>
+    <text x="-78" y="-42" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">往左拉埋入</text>
+    <text x="72" y="34" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ea580c">尾端穿入U圈</text>
+  </g>
+
+  <rect x="660" y="276" width="260" height="122" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <text x="672" y="298" font-size="12" font-weight="700" fill="#b45309">打法重點：</text>
+  <text x="672" y="318" font-size="11" fill="#334155">1. 取細綿線在粗繩端排成 U 形圈。</text>
+  <text x="672" y="336" font-size="11" fill="#334155">2. 由內往外緊密平纏數圈（寬約繩徑</text>
+  <text x="684" y="352" font-size="11" fill="#334155">1.5倍），尾端穿入右側 U 形圈。</text>
+  <text x="672" y="370" font-size="11" fill="#334155">3. 拉動左側線頭，將交叉點拉入線圈</text>
+  <text x="684" y="386" font-size="11" fill="#334155">正中央藏好，剪去多餘線頭。</text>
+</svg>

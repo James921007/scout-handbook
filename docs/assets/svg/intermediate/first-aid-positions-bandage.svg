@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="620" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="56" fill="#0f766e" rx="12"/>
+  <rect x="0" y="40" width="960" height="16" fill="#0f766e"/>
+  <text x="480" y="36" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">中級急救圖解：傷患休息姿勢 ＆ 三角巾／繃帶包紮法</text>
+
+  <!-- Top Section: 4 Rest Positions -->
+  <rect x="20" y="70" width="920" height="256" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="20" y="70" width="920" height="34" fill="#ccfbf1" rx="10"/>
+  <rect x="20" y="90" width="920" height="14" fill="#ccfbf1"/>
+  <text x="480" y="93" text-anchor="middle" fill="#115e59" font-size="15.5" font-weight="700">一、四種常見傷患休息姿勢與適用時機</text>
+
+  <!-- Pos 1: Shock position (仰臥頭低腳高 / 頭朝上) -->
+  <g transform="translate(36, 118)">
+    <rect width="212" height="192" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <line x1="16" y1="112" x2="196" y2="112" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Cushion under feet -->
+    <polygon points="148,112 190,112 190,82 148,96" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+    <!-- Body lying with legs elevated 20-30cm -->
+    <circle cx="38" cy="100" r="11" fill="#0f766e"/>
+    <line x1="50" y1="104" x2="114" y2="104" stroke="#0f766e" stroke-width="12" stroke-linecap="round"/>
+    <line x1="114" y1="104" x2="184" y2="78" stroke="#14b8a6" stroke-width="9" stroke-linecap="round"/>
+    <text x="168" y="68" text-anchor="middle" fill="#dc2626" font-size="10.5" font-weight="700">抬高 20~30cm</text>
+    <text x="106" y="138" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">1. 仰臥（休克／頭朝下）</text>
+    <text x="106" y="158" text-anchor="middle" fill="#475569" font-size="11">• 頭低腳高：休克、大出血、中暑</text>
+    <text x="106" y="176" text-anchor="middle" fill="#475569" font-size="11">• 頭墊高：頭部外傷、中風、高血壓</text>
+  </g>
+
+  <!-- Pos 2: Supine knees flexed (仰臥屈膝) -->
+  <g transform="translate(262, 118)">
+    <rect width="212" height="192" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <line x1="16" y1="112" x2="196" y2="112" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Cushion under head & knees -->
+    <rect x="22" y="102" width="24" height="10" rx="3" fill="#cbd5e1"/>
+    <circle cx="146" cy="96" r="14" fill="#cbd5e1"/>
+    <!-- Body -->
+    <circle cx="36" cy="92" r="11" fill="#0f766e"/>
+    <line x1="48" y1="102" x2="114" y2="102" stroke="#0f766e" stroke-width="12" stroke-linecap="round"/>
+    <polyline points="114,102 146,72 178,108" fill="none" stroke="#14b8a6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="106" y="138" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">2. 仰臥屈膝姿勢</text>
+    <text x="106" y="158" text-anchor="middle" fill="#475569" font-size="11">• 適用：腹部外傷、腹痛、內出血</text>
+    <text x="106" y="176" text-anchor="middle" fill="#475569" font-size="11">• 作用：放鬆腹肌、減少腹壓與疼痛</text>
+  </g>
+
+  <!-- Pos 3: Semi-sitting (半坐臥) -->
+  <g transform="translate(488, 118)">
+    <rect width="212" height="192" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <line x1="16" y1="112" x2="196" y2="112" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Backrest wedge -->
+    <polygon points="24,112 90,112 24,52" fill="#cbd5e1" stroke="#64748b" stroke-width="1.5"/>
+    <!-- Body semi-sitting 45 deg -->
+    <circle cx="52" cy="52" r="11" fill="#0f766e"/>
+    <line x1="60" y1="62" x2="106" y2="102" stroke="#0f766e" stroke-width="12" stroke-linecap="round"/>
+    <polyline points="106,102 146,84 182,108" fill="none" stroke="#14b8a6" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="106" y="138" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">3. 半坐臥姿勢</text>
+    <text x="106" y="158" text-anchor="middle" fill="#475569" font-size="11">• 適用：呼吸困難、胸痛、氣喘、心臟病</text>
+    <text x="106" y="176" text-anchor="middle" fill="#475569" font-size="11">• 作用：降低橫膈膜壓力、助於呼吸</text>
+  </g>
+
+  <!-- Pos 4: Recovery position (復甦姿勢) -->
+  <g transform="translate(714, 118)">
+    <rect width="210" height="192" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <line x1="16" y1="112" x2="194" y2="112" stroke="#94a3b8" stroke-width="2"/>
+    <!-- Side lying figure -->
+    <circle cx="48" cy="96" r="11" fill="#0f766e"/>
+    <!-- Hand under cheek -->
+    <path d="M56,104 L42,104" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+    <line x1="60" y1="98" x2="120" y2="102" stroke="#0f766e" stroke-width="13" stroke-linecap="round"/>
+    <!-- Lower leg straight, upper leg bent forward -->
+    <line x1="120" y1="104" x2="182" y2="106" stroke="#0d9488" stroke-width="8" stroke-linecap="round"/>
+    <polyline points="120,100 144,78 164,104" fill="none" stroke="#14b8a6" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="105" y="138" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">4. 復甦姿勢（側臥）</text>
+    <text x="105" y="158" text-anchor="middle" fill="#475569" font-size="11">• 適用：無意識但「有正常呼吸」</text>
+    <text x="105" y="176" text-anchor="middle" fill="#475569" font-size="11">• 作用：防舌根後墜及嘔吐物嗆咳</text>
+  </g>
+
+  <!-- Bottom Section: 4 Bandaging Methods -->
+  <rect x="20" y="340" width="920" height="262" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+  <rect x="20" y="340" width="920" height="34" fill="#fef3c7" rx="10"/>
+  <rect x="20" y="360" width="920" height="14" fill="#fef3c7"/>
+  <text x="480" y="363" text-anchor="middle" fill="#92400e" font-size="15.5" font-weight="700">二、三角巾與彈性繃帶常見部位包紮示意圖</text>
+
+  <!-- Bandage 1: Head cap (頭部帽式包紮) -->
+  <g transform="translate(36, 388)">
+    <rect width="212" height="198" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Head -->
+    <circle cx="106" cy="74" r="34" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+    <!-- Eyes -->
+    <circle cx="94" cy="76" r="2.5" fill="#475569"/><circle cx="118" cy="76" r="2.5" fill="#475569"/>
+    <!-- Triangular bandage cap -->
+    <path d="M70,64 C72,30 140,30 142,64 Z" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <rect x="68" y="56" width="76" height="10" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+    <!-- Flat knot at forehead -->
+    <circle cx="106" cy="61" r="4.5" fill="#dc2626"/>
+    <text x="106" y="132" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">頭部帽式包紮（三角巾）</text>
+    <text x="106" y="152" text-anchor="middle" fill="#475569" font-size="11">1. 底邊反摺蓋眉上，頂角向後</text>
+    <text x="106" y="169" text-anchor="middle" fill="#475569" font-size="11">2. 兩底角繞枕骨交叉回前額打平結</text>
+    <text x="106" y="186" text-anchor="middle" fill="#475569" font-size="11">3. 後方頂角拉緊上摺塞入</text>
+  </g>
+
+  <!-- Bandage 2: Palm / Hand (手掌包紮) -->
+  <g transform="translate(262, 388)">
+    <rect width="212" height="198" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Hand inside triangular bandage -->
+    <polygon points="106,24 58,98 154,98" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+    <!-- Hand silhouette dashed -->
+    <path d="M94,96 L94,54 M102,96 L102,48 M110,96 L110,50 M118,96 L118,58" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+    <!-- Wrist wrap -->
+    <rect x="86" y="92" width="40" height="14" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="2"/>
+    <circle cx="106" cy="99" r="4" fill="#dc2626"/>
+    <text x="106" y="132" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">手掌全包紮（三角巾）</text>
+    <text x="106" y="152" text-anchor="middle" fill="#475569" font-size="11">1. 手平放巾上，指尖朝向頂角</text>
+    <text x="106" y="169" text-anchor="middle" fill="#475569" font-size="11">2. 頂角反摺蓋過手背至手腕</text>
+    <text x="106" y="186" text-anchor="middle" fill="#475569" font-size="11">3. 兩底角交叉繞腕打平結固定</text>
+  </g>
+
+  <!-- Bandage 3: Knee Figure-8 (膝部八字包紮) -->
+  <g transform="translate(488, 388)">
+    <rect width="212" height="198" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Leg bent slightly -->
+    <polyline points="62,36 112,72 86,112" fill="none" stroke="#fde68a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Figure-8 bandage lines -->
+    <path d="M84,48 L122,74 L76,94" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round"/>
+    <path d="M84,48 L122,74 L76,94" fill="none" stroke="#0284c7" stroke-width="2"/>
+    <path d="M72,58 L116,64 L88,104" fill="none" stroke="#e0f2fe" stroke-width="10" stroke-linecap="round"/>
+    <path d="M72,58 L116,64 L88,104" fill="none" stroke="#0284c7" stroke-width="2"/>
+    <text x="106" y="132" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">膝部八字包紮（繃帶）</text>
+    <text x="106" y="152" text-anchor="middle" fill="#475569" font-size="11">1. 膝關節微彎，中央定帶兩圈</text>
+    <text x="106" y="169" text-anchor="middle" fill="#475569" font-size="11">2. 上下交錯呈「8」字形纏繞</text>
+    <text x="106" y="186" text-anchor="middle" fill="#475569" font-size="11">3. 每圈覆蓋前圈 1/2～2/3</text>
+  </g>
+
+  <!-- Bandage 4: Ankle Figure-8 (足踝八字包紮) -->
+  <g transform="translate(714, 388)">
+    <rect width="210" height="198" fill="#f8fafc" stroke="#e2e8f0" rx="8"/>
+    <!-- Foot & lower leg L-shape -->
+    <polyline points="86,28 86,92 146,96" fill="none" stroke="#fde68a" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Figure-8 around ankle and arch -->
+    <path d="M72,64 L100,64" stroke="#ffffff" stroke-width="10"/>
+    <path d="M74,68 L116,96 M100,68 L112,106" stroke="#e0f2fe" stroke-width="10" stroke-linecap="round"/>
+    <path d="M74,68 L116,96 M100,68 L112,106" stroke="#0284c7" stroke-width="2"/>
+    <line x1="72" y1="62" x2="100" y2="62" stroke="#0284c7" stroke-width="2"/>
+    <text x="105" y="132" text-anchor="middle" fill="#0f172a" font-size="13.5" font-weight="700">足踝八字包紮（繃帶）</text>
+    <text x="105" y="152" text-anchor="middle" fill="#475569" font-size="11">1. 腳背近趾端定帶，斜繞腳踝</text>
+    <text x="105" y="169" text-anchor="middle" fill="#475569" font-size="11">2. 呈「8」字反覆繞足底與踝部</text>
+    <text x="105" y="186" text-anchor="middle" fill="#475569" font-size="11">3. 露出腳趾以觀察末梢血液循環</text>
+  </g>
+</svg>

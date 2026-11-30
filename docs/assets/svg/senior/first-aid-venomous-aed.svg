@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 580" width="920" height="580" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="580" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">民眾版 CPR+AED 操作、哈姆立克法與野外毒物急救速查圖</text>
+
+  <!-- 左上：CPR + AED 貼片位置 -->
+  <rect x="24" y="52" width="430" height="270" rx="12" fill="#ffffff" stroke="#93c5fd" stroke-width="1.8"/>
+  <rect x="24" y="52" width="430" height="34" rx="12" fill="#dbeafe"/>
+  <text x="239" y="75" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">公眾場所簡易版 CPR + AED（叫叫壓電）</text>
+
+  <!-- 人體軀幹簡圖 -->
+  <circle cx="130" cy="126" r="20" fill="#fed7aa" stroke="#9a3412" stroke-width="1.5"/>
+  <path d="M 90,152 Q 130,146 170,152 L 176,278 L 84,278 Z" fill="#ffedd5" stroke="#9a3412" stroke-width="1.5"/>
+  <!-- 按壓點（胸骨中點） -->
+  <circle cx="130" cy="200" r="14" fill="#ef4444" opacity="0.25"/>
+  <circle cx="130" cy="200" r="6" fill="#dc2626"/>
+  <text x="130" y="226" text-anchor="middle" font-size="10.5" font-weight="700" fill="#b91c1c">按壓點(胸中央)</text>
+  <!-- AED 貼片 1（患者右胸鎖骨下） -->
+  <rect x="92" y="160" width="26" height="32" rx="4" fill="#2563eb" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="105" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">右胸</text>
+  <!-- AED 貼片 2（患者左乳頭外側下方） -->
+  <rect x="148" y="226" width="26" height="32" rx="4" fill="#2563eb" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="161" y="246" text-anchor="middle" font-size="10" font-weight="700" fill="#ffffff">左腋</text>
+  <!-- 導線 -->
+  <path d="M 105,160 Q 105,144 198,144" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <path d="M 174,242 Q 198,242 198,164" fill="none" stroke="#2563eb" stroke-width="1.4" stroke-dasharray="3 2"/>
+
+  <!-- 右側文字步驟 -->
+  <g font-size="12" fill="#1e293b">
+    <text x="210" y="114" font-weight="700" fill="#1e40af">1. 叫：確認環境、拍肩呼喊、看呼吸</text>
+    <text x="210" y="138" font-weight="700" fill="#1e40af">2. 叫：打 119（開擴音）、取 AED</text>
+    <text x="210" y="162" font-weight="700" fill="#dc2626">3. 壓：胸骨中央垂直下壓</text>
+    <text x="224" y="180" font-size="11" fill="#475569">深度 5~6 cm・每分鐘 100~120 下</text>
+    <text x="224" y="196" font-size="11" fill="#475569">每次完全回彈・中斷不超過 10 秒</text>
+    <text x="210" y="222" font-weight="700" fill="#2563eb">4. 電：AED「開、貼、插、電」</text>
+    <text x="224" y="240" font-size="11" fill="#475569">貼於右鎖骨下與左乳頭外側下方</text>
+    <text x="224" y="256" font-size="11" fill="#b91c1c" font-weight="700">分析與電擊時，全員務必離開傷患！</text>
+    <text x="224" y="274" font-size="11" fill="#475569">電擊後立刻恢復胸外按壓</text>
+  </g>
+
+  <!-- 右上：哈姆立克法（異物梗塞） -->
+  <rect x="468" y="52" width="428" height="270" rx="12" fill="#ffffff" stroke="#fdba74" stroke-width="1.8"/>
+  <rect x="468" y="52" width="428" height="34" rx="12" fill="#ffedd5"/>
+  <text x="682" y="75" text-anchor="middle" font-size="14.5" font-weight="700" fill="#9a3412">異物梗塞急救：哈姆立克法（意識清醒）</text>
+
+  <!-- 施救者與患者側視示意 -->
+  <!-- 患者 -->
+  <circle cx="576" cy="126" r="16" fill="#fed7aa" stroke="#9a3412" stroke-width="1.5"/>
+  <path d="M 564,146 L 588,146 L 592,238 L 560,238 Z" fill="#fde68a" stroke="#9a3412" stroke-width="1.5"/>
+  <!-- 施救者（在後方） -->
+  <circle cx="534" cy="122" r="16" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <path d="M 520,142 L 548,142 L 550,242 L 518,242 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <!-- 環抱手臂與拳眼 -->
+  <path d="M 544,164 L 584,196" stroke="#1d4ed8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="586" cy="196" r="6" fill="#dc2626"/>
+  <!-- 箭頭：向內向上 -->
+  <path d="M 596,204 Q 614,192 606,174" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrow-red)"/>
+  <text x="614" y="168" font-size="11" font-weight="700" fill="#b91c1c">向內向上</text>
+  <text x="614" y="182" font-size="11" font-weight="700" fill="#b91c1c">快速壓擠</text>
+  <text x="560" y="264" text-anchor="middle" font-size="11" fill="#475569">弓箭步站於患者背後</text>
+
+  <!-- 步驟說明 -->
+  <g font-size="12" fill="#1e293b">
+    <text x="668" y="114" font-weight="700" fill="#9a3412">1. 辨識：雙手掐脖、無法出聲</text>
+    <text x="668" y="138" font-weight="700" fill="#9a3412">2. 站姿：前腳置於患者兩腳間</text>
+    <text x="668" y="162" font-weight="700" fill="#9a3412">3. 定位：一手握拳，拳眼朝內</text>
+    <text x="682" y="180" font-size="11" fill="#475569">置於「肚臍上方、胸骨下方」</text>
+    <text x="668" y="204" font-weight="700" fill="#dc2626">4. 施力：另一手包覆拳頭</text>
+    <text x="682" y="222" font-size="11" fill="#475569">連續「向內、向上」快速擠壓</text>
+    <text x="668" y="248" font-weight="700" fill="#b91c1c">※ 若失去意識：</text>
+    <text x="682" y="266" font-size="11" fill="#475569">立即平放地面、打 119 並開始 CPR</text>
+    <text x="682" y="284" font-size="11" fill="#475569">（孕婦或極肥胖者改按壓胸骨中段）</text>
+  </g>
+
+  <!-- 下半部：台灣野外有毒／惱人生物急救禁忌速查卡 -->
+  <rect x="24" y="340" width="872" height="220" rx="12" fill="#ffffff" stroke="#86efac" stroke-width="1.8"/>
+  <rect x="24" y="340" width="872" height="34" rx="12" fill="#dcfce7"/>
+  <text x="460" y="363" text-anchor="middle" font-size="14.5" font-weight="700" fill="#166534">台灣野外常見有毒與惱人生物防範與急救黃金守則</text>
+
+  <!-- 4 張小卡 -->
+  <rect x="40" y="388" width="198" height="156" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="139" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#991b1b">毒蛇咬傷（六大毒蛇）</text>
+  <text x="52" y="432" font-size="11.5" fill="#1e293b">✓ 記住特徵、保持冷靜</text>
+  <text x="52" y="452" font-size="11.5" fill="#1e293b">✓ 脫除飾品、患肢低於心臟</text>
+  <text x="52" y="472" font-size="11.5" fill="#1e293b">✓ 盡速送醫施打抗蛇毒血清</text>
+  <text x="52" y="496" font-size="11.5" font-weight="700" fill="#dc2626">✕ 切忌切開傷口吸吮</text>
+  <text x="52" y="516" font-size="11.5" font-weight="700" fill="#dc2626">✕ 切忌冰敷、飲酒、綁止血帶</text>
+
+  <rect x="254" y="388" width="198" height="156" rx="8" fill="#fffbeb" stroke="#fcd34d"/>
+  <text x="353" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#92400e">隱翅蟲 / 虎頭蜂</text>
+  <text x="266" y="432" font-size="11.5" fill="#1e293b">【隱翅蟲】體液具強腐蝕性</text>
+  <text x="266" y="452" font-size="11.5" font-weight="700" fill="#dc2626">✕ 絕勿拍打！輕吹或撥離</text>
+  <text x="266" y="472" font-size="11.5" fill="#1e293b">✓ 接觸後大量清水沖洗就醫</text>
+  <text x="266" y="496" font-size="11.5" fill="#1e293b">【虎頭蜂】著淺色長袖無香水</text>
+  <text x="266" y="516" font-size="11.5" fill="#1e293b">✓ 遇警戒壓低身姿安靜撤離</text>
+
+  <rect x="468" y="388" width="198" height="156" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="567" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">硬蜱 / 恙蟲 / 螞蝗</text>
+  <text x="480" y="432" font-size="11.5" fill="#1e293b">【硬蜱】用細鑷貼皮垂直拔出</text>
+  <text x="480" y="452" font-size="11.5" fill="#1e293b">【恙蟲】防草叢，發燒焦痂就醫</text>
+  <text x="480" y="472" font-size="11.5" fill="#1e293b">【螞蝗】勿硬扯，以鹽/酒精促脫</text>
+  <text x="480" y="496" font-size="11.5" fill="#1e293b">【小黑蚊】長袖+含DEET防蚊液</text>
+  <text x="480" y="516" font-size="11.5" fill="#1e293b">✓ 咬傷後清洗消毒、觀察感染</text>
+
+  <rect x="682" y="388" width="198" height="156" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="781" y="410" text-anchor="middle" font-size="13" font-weight="700" fill="#5b21b6">有毒植物與野生蕈菇</text>
+  <text x="694" y="432" font-size="11.5" fill="#1e293b">【咬人貓】焮毛刺痛→膠帶黏拔</text>
+  <text x="694" y="452" font-size="11.5" fill="#1e293b">　並以姑婆芋汁或氨水/肥皂緩解</text>
+  <text x="694" y="472" font-size="11.5" fill="#1e293b">【姑婆芋】誤食口舌灼痛→勿催吐</text>
+  <text x="694" y="492" font-size="11.5" fill="#1e293b">　漱口喝冰水/牛奶並立即送醫</text>
+  <text x="694" y="516" font-size="11.5" font-weight="700" fill="#dc2626">✕ 野生蕈菇一律不採不食</text>
+
+  <defs>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+  </defs>
+</svg>

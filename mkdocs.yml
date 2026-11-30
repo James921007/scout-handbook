@@ -1,0 +1,119 @@
+site_name: 童軍進程手冊
+site_description: 中華民國童軍、行義童軍訓練進程線上閱讀手冊（依民國110年2月21日修正標準編寫）
+site_author: 童軍進程手冊編製小組
+site_url: https://James921007.github.io/scout-handbook/
+repo_url: https://github.com/James921007/scout-handbook
+repo_name: James921007/scout-handbook
+
+theme:
+  name: material
+  language: zh-TW
+  logo: assets/svg/logo.svg
+  favicon: assets/svg/logo.svg
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/brightness-7
+        name: 切換深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: green
+      accent: amber
+      toggle:
+        icon: material/brightness-4
+        name: 切換淺色模式
+  font:
+    text: Noto Sans TC
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.tabs.link
+
+plugins:
+  - search:
+      lang:
+        - zh
+        - en
+  - glightbox:
+      touchNavigation: true
+      loop: false
+      effect: zoom
+      zoomable: true
+      draggable: true
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.mark
+  - pymdownx.keys
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra_css:
+  - stylesheets/extra.css
+
+nav:
+  - 首頁: index.md
+  - 初級童軍:
+      - junior/index.md
+      - 一、童軍精神: junior/spirit.md
+      - 二、群體生活: junior/group.md
+      - 三、(一) 記號與訊號: junior/signals.md
+      - 三、(二) 結繩（11種）: junior/knots.md
+      - 三、(三) 衛生與 (四) 資訊處理: junior/hygiene.md
+  - 中級童軍:
+      - intermediate/index.md
+      - 一、童軍精神與二、群體生活: intermediate/spirit-group.md
+      - 三、(一) 觀察: intermediate/observation.md
+      - 三、(二) 訊號與旗語: intermediate/signals.md
+      - 三、(三) 急救: intermediate/first-aid.md
+      - 三、(四) 結繩（9種）: intermediate/knots.md
+      - 三、(五) 方位: intermediate/navigation.md
+      - 三、(六) 生火與野炊: intermediate/fire-cooking.md
+      - 三、(七) 旅行、(八) 露營與 (九) 資訊: intermediate/hiking-camping.md
+  - 高級童軍:
+      - senior/index.md
+      - 一、童軍精神與二、群體生活: senior/spirit-group.md
+      - 三、(一) 觀察與 (二) 訊號: senior/observation-signals.md
+      - 三、(三) 急救: senior/first-aid.md
+      - 三、(四) 結繩（7種）: senior/knots.md
+      - 三、(五) 露營與 (六) 工藝: senior/camping-craft.md
+      - 三、(七) 估測、(八) 製圖與 (九) 工程: senior/estimation-mapping-pioneering.md
+      - 三、(十) 運動、(十一) 資訊與 (十二) 休閒: senior/sports-it-leisure.md
+  - 獅級・長城・國花級:
+      - advanced/index.md
+  - 附錄與檢核表:
+      - 晉級自我檢核表: appendix/checklist.md
+      - 參考資料與授權說明: appendix/references.md

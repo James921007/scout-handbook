@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" width="960" height="660" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="960" height="660" fill="#f8fafc" rx="12"/>
+  <!-- Title -->
+  <rect x="0" y="0" width="960" height="58" fill="#1e3a8a" rx="12"/>
+  <rect x="0" y="42" width="960" height="16" fill="#1e3a8a"/>
+  <text x="480" y="34" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="700">雙旗中文數碼旗語（0～9 與控制訊號）標準角度圖解</text>
+  <text x="480" y="52" text-anchor="middle" fill="#bfdbfe" font-size="12">圖示為「面向發信者（收信者視角）」：左側為發信者右手（紅黃旗）、右側為發信者左手（紅黃旗）</text>
+
+  <!-- Helper definitions -->
+  <defs>
+    <!-- Small figure torso & head -->
+    <g id="scoutBody">
+      <circle cx="0" cy="-24" r="9" fill="#334155"/>
+      <rect x="-8" y="-13" width="16" height="24" rx="4" fill="#1e40af"/>
+      <line x1="-4" y1="11" x2="-6" y2="30" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+      <line x1="4" y1="11" x2="6" y2="30" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Guide circle with 8 clock ticks -->
+    <g id="clockGuide">
+      <circle cx="0" cy="-8" r="46" fill="none" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3"/>
+    </g>
+  </defs>
+
+  <!-- Row 1: 1, 2, 3, 4, 5 -->
+  <!-- 1 (A): R down-left (7:30 = 135deg), L down (6:00 = 90deg) -->
+  <g transform="translate(105, 148)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm (viewer's left-down 7:30) -->
+    <line x1="-8" y1="-8" x2="-40" y2="24" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-40,24 -26,10 -40,10" fill="#dc2626"/>
+    <polygon points="-40,24 -26,10 -26,24" fill="#facc15"/>
+    <!-- Left arm (down 6:00) -->
+    <line x1="6" y1="-8" x2="6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">1（同 A）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗斜下 45°・左旗垂下</text>
+  </g>
+
+  <!-- 2 (B): R left-flat (9:00), L down -->
+  <g transform="translate(292, 148)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm (viewer's left 9:00) -->
+    <line x1="-8" y1="-8" x2="-52" y2="-8" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-52,-8 -32,-8 -52,12" fill="#dc2626"/>
+    <polygon points="-32,-8 -32,12 -52,12" fill="#facc15"/>
+    <!-- Left arm down -->
+    <line x1="6" y1="-8" x2="6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">2（同 B）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗平舉 90°・左旗垂下</text>
+  </g>
+
+  <!-- 3 (C): R up-left (10:30), L down -->
+  <g transform="translate(480, 148)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm (viewer's top-left 10:30) -->
+    <line x1="-8" y1="-8" x2="-40" y2="-40" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-40,-40 -26,-26 -40,-26" fill="#dc2626"/>
+    <polygon points="-40,-40 -26,-26 -26,-40" fill="#facc15"/>
+    <!-- Left arm down -->
+    <line x1="6" y1="-8" x2="6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">3（同 C／答號）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗斜上 45°・左旗垂下</text>
+  </g>
+
+  <!-- 4 (D): R straight up (12:00), L down -->
+  <g transform="translate(668, 148)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm (straight up 12:00) -->
+    <line x1="-4" y1="-12" x2="-4" y2="-56" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-4,-56 -4,-36 -24,-56" fill="#dc2626"/>
+    <polygon points="-4,-36 -24,-36 -24,-56" fill="#facc15"/>
+    <!-- Left arm down -->
+    <line x1="6" y1="-8" x2="6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">4（同 D）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">單旗直上 180°・另旗垂下</text>
+  </g>
+
+  <!-- 5 (E): R down, L up-right (1:30) -->
+  <g transform="translate(855, 148)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm down -->
+    <line x1="-6" y1="-8" x2="-6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <!-- Left arm (viewer's top-right 1:30) -->
+    <line x1="8" y1="-8" x2="40" y2="-40" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="40,-40 26,-26 40,-26" fill="#dc2626"/>
+    <polygon points="40,-40 26,-26 26,-40" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">5（同 E）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗垂下・左旗斜上 45°</text>
+  </g>
+
+  <!-- Row 2: 6, 7, 8, 9, 0 -->
+  <!-- 6 (F): R down, L right-flat (3:00) -->
+  <g transform="translate(105, 336)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <line x1="-6" y1="-8" x2="-6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="8" y1="-8" x2="52" y2="-8" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="52,-8 32,-8 52,12" fill="#dc2626"/>
+    <polygon points="32,-8 32,12 52,12" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">6（同 F）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗垂下・左旗平舉 90°</text>
+  </g>
+
+  <!-- 7 (G): R down, L down-right (4:30) -->
+  <g transform="translate(292, 336)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <line x1="-6" y1="-8" x2="-6" y2="32" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+    <line x1="8" y1="-8" x2="40" y2="24" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="40,24 26,10 40,10" fill="#dc2626"/>
+    <polygon points="40,24 26,10 26,24" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">7（同 G）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗垂下・左旗斜下 45°</text>
+  </g>
+
+  <!-- 8 (H): R left-flat (9:00), L across down-left (7:30) -->
+  <g transform="translate(480, 336)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm 9:00 -->
+    <line x1="-8" y1="-8" x2="-52" y2="-8" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-52,-8 -34,-8 -52,-26" fill="#dc2626"/>
+    <polygon points="-34,-8 -34,-26 -52,-26" fill="#facc15"/>
+    <!-- Left arm across to 7:30 -->
+    <line x1="6" y1="-6" x2="-38" y2="26" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-38,26 -24,14 -38,14" fill="#dc2626"/>
+    <polygon points="-38,26 -24,14 -24,26" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">8（同 H）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗平舉・左旗跨身斜下</text>
+  </g>
+
+  <!-- 9 (I): R up-left (10:30), L across down-left (7:30) -->
+  <g transform="translate(668, 336)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm 10:30 -->
+    <line x1="-8" y1="-8" x2="-40" y2="-40" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-40,-40 -26,-26 -40,-26" fill="#dc2626"/>
+    <polygon points="-40,-40 -26,-26 -26,-40" fill="#facc15"/>
+    <!-- Left arm across to 7:30 -->
+    <line x1="6" y1="-6" x2="-38" y2="26" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-38,26 -24,14 -38,14" fill="#dc2626"/>
+    <polygon points="-38,26 -24,14 -24,26" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">9（同 I）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗斜上・左旗跨身斜下</text>
+  </g>
+
+  <!-- 0 (K): R down-left (7:30), L straight up (12:00) -->
+  <g transform="translate(855, 336)">
+    <rect x="-80" y="-74" width="160" height="168" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+    <use href="#clockGuide"/>
+    <use href="#scoutBody"/>
+    <!-- Right arm 7:30 -->
+    <line x1="-8" y1="-8" x2="-40" y2="24" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="-40,24 -26,10 -40,10" fill="#dc2626"/>
+    <polygon points="-40,24 -26,10 -26,24" fill="#facc15"/>
+    <!-- Left arm straight up 12:00 -->
+    <line x1="4" y1="-12" x2="4" y2="-56" stroke="#0f172a" stroke-width="3.2" stroke-linecap="round"/>
+    <polygon points="4,-56 4,-36 24,-56" fill="#dc2626"/>
+    <polygon points="4,-36 24,-36 24,-56" fill="#facc15"/>
+    <text x="0" y="64" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">0（同 K）</text>
+    <text x="0" y="82" text-anchor="middle" fill="#475569" font-size="11">右旗斜下 45°・左旗直上</text>
+  </g>
+
+  <!-- Row 3: Control Signals (預備、數字號、呼叫/發信、錯誤、結束) -->
+  <text x="25" y="458" fill="#0f172a" font-size="15" font-weight="700">常用控制訊號（通訊程序）</text>
+
+  <!-- Rest / Ready -->
+  <g transform="translate(115, 550)">
+    <rect x="-90" y="-76" width="180" height="164" fill="#fffbeb" stroke="#fcd34d" rx="8"/>
+    <use href="#scoutBody"/>
+    <line x1="-8" y1="-8" x2="8" y2="28" stroke="#0f172a" stroke-width="3"/>
+    <line x1="8" y1="-8" x2="-8" y2="28" stroke="#0f172a" stroke-width="3"/>
+    <text x="0" y="56" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">預備／字間間隔</text>
+    <text x="0" y="74" text-anchor="middle" fill="#78350f" font-size="11">雙旗自然垂下交叉於身前</text>
+  </g>
+
+  <!-- Attention / Call -->
+  <g transform="translate(300, 550)">
+    <rect x="-84" y="-76" width="168" height="164" fill="#eff6ff" stroke="#93c5fd" rx="8"/>
+    <use href="#scoutBody"/>
+    <line x1="-8" y1="-8" x2="-38" y2="-38" stroke="#0f172a" stroke-width="3"/>
+    <line x1="8" y1="-8" x2="38" y2="-38" stroke="#0f172a" stroke-width="3"/>
+    <path d="M-42,-16 A32,32 0 0,1 -42,-36" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="3,2"/>
+    <path d="M42,-16 A32,32 0 0,0 42,-36" fill="none" stroke="#2563eb" stroke-width="2" stroke-dasharray="3,2"/>
+    <text x="0" y="56" text-anchor="middle" fill="#1e40af" font-size="14" font-weight="700">呼叫／發信開始</text>
+    <text x="0" y="74" text-anchor="middle" fill="#1e3a8a" font-size="11">雙旗上下反覆揮動引起注意</text>
+  </g>
+
+  <!-- Numeral Sign -->
+  <g transform="translate(480, 550)">
+    <rect x="-84" y="-76" width="168" height="164" fill="#f0fdf4" stroke="#86efac" rx="8"/>
+    <use href="#scoutBody"/>
+    <line x1="-4" y1="-12" x2="-4" y2="-54" stroke="#0f172a" stroke-width="3"/>
+    <polygon points="-4,-54 -4,-36 -20,-54" fill="#dc2626"/>
+    <line x1="8" y1="-8" x2="38" y2="-38" stroke="#0f172a" stroke-width="3"/>
+    <polygon points="38,-38 26,-26 38,-26" fill="#facc15"/>
+    <text x="0" y="56" text-anchor="middle" fill="#166534" font-size="14" font-weight="700">數碼記號（#）</text>
+    <text x="0" y="74" text-anchor="middle" fill="#15803d" font-size="11">右旗直上・左旗斜上 45°</text>
+  </g>
+
+  <!-- Error -->
+  <g transform="translate(660, 550)">
+    <rect x="-84" y="-76" width="168" height="164" fill="#fef2f2" stroke="#fca5a5" rx="8"/>
+    <use href="#scoutBody"/>
+    <line x1="-6" y1="-8" x2="-6" y2="30" stroke="#64748b" stroke-width="2.5"/>
+    <line x1="8" y1="-8" x2="38" y2="-38" stroke="#dc2626" stroke-width="3"/>
+    <text x="36" y="-44" fill="#dc2626" font-size="12" font-weight="700">×8</text>
+    <text x="0" y="56" text-anchor="middle" fill="#991b1b" font-size="14" font-weight="700">錯誤／請重發</text>
+    <text x="0" y="74" text-anchor="middle" fill="#b91c1c" font-size="11">連續打出數次「5 (E)」</text>
+  </g>
+
+  <!-- End -->
+  <g transform="translate(845, 550)">
+    <rect x="-90" y="-76" width="180" height="164" fill="#f5f3ff" stroke="#c4b5fd" rx="8"/>
+    <use href="#scoutBody"/>
+    <line x1="-8" y1="-10" x2="26" y2="-48" stroke="#0f172a" stroke-width="3"/>
+    <line x1="8" y1="-10" x2="-26" y2="-48" stroke="#0f172a" stroke-width="3"/>
+    <text x="0" y="56" text-anchor="middle" fill="#5b21b6" font-size="14" font-weight="700">發信完畢／結束</text>
+    <text x="0" y="74" text-anchor="middle" fill="#6d28d9" font-size="11">頭頂雙旗交錯揮動・待回 C</text>
+  </g>
+</svg>
