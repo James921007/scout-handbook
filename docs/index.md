@@ -1,60 +1,69 @@
 # 中華民國童軍進程手冊
 
-歡迎來到**線上童軍進程手冊**！本手冊依據中華民國童軍總會於**民國 110 年 2 月 21 日**第 26 屆第 5 次理監事聯席會議修正通過之《中華民國童軍進程合格標準（童軍、行義童軍訓練進程）》編寫，提供清楚的條文對照、查證後的理論知識、原創步驟圖解與自我檢核清單，適合童軍夥伴自學、小隊長教學與團長考驗參考。
+依據中華民國童軍總會**民國 110 年 2 月 21 日**修正通過之《中華民國童軍進程合格標準（童軍、行義童軍訓練進程）》編寫，提供條文對照、圖文詳解、步驟圖示與自我檢核清單。
 
 ---
 
-## 六級訓練進程總覽
-
-中華民國童軍、行義童軍訓練進程共分為六個階段，循序漸進培養童軍精神、群體生活與野外技能：
-
-```mermaid
-flowchart LR
-    A["初級童軍\n2個月以上"] --> B["中級童軍\n4個月以上"]
-    B --> C["高級童軍\n5個月以上"]
-    C --> D["獅級童軍\n6個月以上"]
-    D --> E["長城級童軍\n8個月以上"]
-    E --> F["國花級童軍\n8個月以上（19歲前）"]
-```
+## 六級訓練進程
 
 <div class="grid-cards" markdown>
 
 <div class="rank-card" markdown>
-<span class="rank-badge">第一階段・2個月以上</span>
+<div class="rank-card-header" markdown>
+![初級童軍章](assets/images/badges/junior.png)
+<div markdown>
+<span class="rank-badge">第一階段・2 個月</span>
 ### [初級童軍](junior/index.md)
-認識童軍精神與歷史、小隊制度、國旗與操法、基本追蹤記號、11 種基礎繩結、戶外衛生與簡易外傷處理。
+</div>
+</div>
+童軍精神、小隊制度、國旗操法、追蹤記號、11 種基礎繩結、戶外衛生與包紮。
 </div>
 
 <div class="rank-card" markdown>
-<span class="rank-badge">第二階段・4個月以上</span>
+<div class="rank-card-header" markdown>
+![中級童軍章](assets/images/badges/intermediate.png)
+<div markdown>
+<span class="rank-badge">第二階段・4 個月</span>
 ### [中級童軍](intermediate/index.md)
-強化觀察力、中文數碼旗語與對講機、基礎止血與民眾版 CPR、9 種進階繩結、方位判讀、生火野炊、旅行與露營實作。
+</div>
+</div>
+自然觀察、中文數碼旗語、對講機、止血與 CPR、9 種繩結、方位判讀、生火野炊與露營。
 </div>
 
 <div class="rank-card" markdown>
-<span class="rank-badge">第三階段・5個月以上</span>
+<div class="rank-card-header" markdown>
+![高級童軍章](assets/images/badges/senior.png)
+<div markdown>
+<span class="rank-badge">第三階段・5 個月</span>
 ### [高級童軍](senior/index.md)
-發揮領導力、星象與氣象預測、摩斯碼、進階急救與有毒生物處置、7 種繩結、無具炊事、估測製圖、斥堠工程與體能測驗。
+</div>
+</div>
+星象氣象、摩斯碼、進階急救與毒物防範、7 種繩結、無具炊事、估測製圖、斥堠工程與體能。
 </div>
 
 <div class="rank-card" markdown>
+<div class="rank-card-header" markdown>
+![國花級童軍章](assets/images/badges/nationalflower.png)
+<div markdown>
 <span class="rank-badge">進階榮譽階段</span>
 ### [獅級・長城・國花級](advanced/index.md)
-彙整高三級之服勤經歷、露營與長途旅行、社會服務及必備專科章總覽與官方規定說明。
+</div>
+</div>
+高三級之服勤經歷、露營與長途旅行、社會服務及專科章規定總覽。
 </div>
 
 </div>
+
+```mermaid
+flowchart LR
+    A["初級\n2個月"] --> B["中級\n4個月"] --> C["高級\n5個月"] --> D["獅級\n6個月"] --> E["長城級\n8個月"] --> F["國花級\n8個月（19歲前）"]
+```
 
 ---
 
-## 如何使用本手冊
+## 快速工具
+- **[晉級自我檢核表](appendix/checklist.md)**：六級完整項目清單，支援 `Ctrl + P` 列印攜帶。
+- **[參考資料與授權說明](appendix/references.md)**：官方標準、衛福部／氣象署／開放圖庫來源彙整。
 
-1. **對照原條文**：每個章節皆以綠色引用框標示民國 110 年修正版官方條文，方便考驗對照。
-2. **圖文搭配自學**：繩結、旗語、摩斯碼、方位、估測、急救姿勢與工程結構均配有步驟圖解，點擊圖片可放大檢視。
-3. **善用搜尋與檢核表**：可點擊上方搜尋列快速查詢特定繩結或技能，並於[晉級自我檢核表](appendix/checklist.md)列印或追蹤進度。
-
-!!! warning "安全與醫療免責聲明"
-    本手冊中之急救、用火、刀斧工具操作與野外活動內容皆參考中華民國童軍總會、衛生福利部、台灣紅十字會及美國心臟協會（AHA）之公開準則編寫，僅供知識學習與複習使用。**急救技能（如 CPR、AED、包紮固定）與戶外工具操作仍須在合格教練或成人服務員指導下實際演練。**
-
-!!! info "資料基準與更新說明"
-    本手冊條文依據中華民國 110 年 2 月 21 日修正通過之進程標準；時事類資料（如國家元首、近期國際童軍活動）查證日期為 **2026 年 11 月**。詳細出處請見[參考資料與授權說明](appendix/references.md)。
+!!! warning "安全與醫療提醒"
+    手冊中之急救（CPR、AED、包紮）與用火、刀斧操作僅供知識複習，實作時請務必在合格教練或成人服務員指導下進行。

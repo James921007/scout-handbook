@@ -61,6 +61,37 @@
 
 ### 3. 台灣野外惱人與有毒生物辨識、預防與處理（10 種全攻略）
 
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![隱翅蟲](../assets/images/photos/venom_paederus.jpg)
+  <figcaption>隱翅蟲（切勿拍打！用吹氣驅離）</figcaption>
+</figure>
+<figure markdown="span">
+  ![中華大虎頭蜂](../assets/images/photos/venom_hornet.jpg)
+  <figcaption>虎頭蜂（遇警戒蜂應低身安靜撤離）</figcaption>
+</figure>
+<figure markdown="span">
+  ![赤尾青竹絲](../assets/images/photos/venom_snake.jpg)
+  <figcaption>赤尾青竹絲（出血性毒蛇，記特徵速就醫）</figcaption>
+</figure>
+<figure markdown="span">
+  ![螞蝗](../assets/images/photos/venom_leech.jpg)
+  <figcaption>山林螞蝗（勿硬扯，可用酒精或指甲撥落）</figcaption>
+</figure>
+<figure markdown="span">
+  ![硬蜱](../assets/images/photos/venom_tick.jpg)
+  <figcaption>硬蜱（勿擠壓蟲體，以細鑷夾住口器拔除）</figcaption>
+</figure>
+<figure markdown="span">
+  ![姑婆芋](../assets/images/photos/venom_alocasia.jpg)
+  <figcaption>姑婆芋（全株有毒，葉面不聚水珠）</figcaption>
+</figure>
+<figure markdown="span">
+  ![咬人貓](../assets/images/photos/venom_urtica.jpg)
+  <figcaption>咬人貓（葉面具焮毛，誤觸劇痛）</figcaption>
+</figure>
+</div>
+
 !!! quote "進程合格標準"
     3. 能辨識、預防並處理野外惱人與有毒生物（台灣鋏蠓、螞蝗、隱翅蟲、硬蜱、恙蟲、蜂、蛇、蕈菇、咬人貓、菇婆芋等）所造成的傷害。
 
@@ -150,6 +181,11 @@
 ---
 
 ### 7. 公眾場所民眾簡易版 CPR + AED
+
+<figure markdown="span">
+  ![AED 自動體外心臟電擊去顫器](../assets/images/photos/skill_aed.jpg)
+  <figcaption>公共場所常見之 AED 自動體外心臟電擊去顫器（Wikimedia Commons / CC BY-SA 4.0）</figcaption>
+</figure>
 
 !!! quote "進程合格標準"
     7. 能正確操作 CPR+AED（公眾場所民眾簡易版）。

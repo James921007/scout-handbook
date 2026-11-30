@@ -10,6 +10,11 @@
     能正確使用及應用指北針，測量方位的度數，並知道十六方位的名稱。
 
 ### 透明底板指北針（森林指北針）主要構造
+
+<figure markdown="span">
+  ![透明底板指北針實景](../assets/images/photos/skill_compass.jpg)
+  <figcaption>指北針實景（Wikimedia Commons）</figcaption>
+</figure>
 1. **透明底板（Baseplate）**：邊緣刻有比例尺與公分刻度，方便直接壓在地形圖上量測距離。
 2. **進行方向箭頭（Direction of Travel Arrow）**：刻在底板前端，測量時永遠指向「你要前往或測量的目標物」。
 3. **可旋轉方位刻度盤（Bezel / Compass Housing）**：外圈刻有 **0°～360°**（每小格通常為 2°）及 N/E/S/W 方位標記。

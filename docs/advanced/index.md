@@ -1,5 +1,20 @@
 # 獅級・長城・國花級進程總覽
 
+<div class="badges-row" markdown>
+<div class="badge-item" markdown>
+![獅級童軍章](../assets/images/badges/lion.png)
+獅級童軍（6 個月）
+</div>
+<div class="badge-item" markdown>
+![長城級童軍章](../assets/images/badges/greatwall.png)
+長城級童軍（8 個月）
+</div>
+<div class="badge-item" markdown>
+![國花級童軍章](../assets/images/badges/nationalflower.png)
+國花級童軍（8 個月）
+</div>
+</div>
+
 完成初級、中級、高級童軍的基礎與進階技能訓練後，童軍與行義童軍將進入著重於**領導實踐、社區服務與專科智能**的高三級榮譽進程：**獅級**、**長城級**與**國花級**。
 
 本頁依據民國 110 年 2 月 21 日修正通過之《中華民國童軍進程合格標準》彙整高三級之完整資格、訓練期、核定單位、必備項目與官方說明。

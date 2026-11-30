@@ -127,6 +127,11 @@
 
 ### 1. 小隊簡易斥堠工程計畫書與滑車省力原理
 
+<figure markdown="span">
+  ![童軍斥堠工程實景](../assets/images/photos/skill_pioneering.jpg)
+  <figcaption>童軍斥堠工程高塔實景（Wikimedia Commons）</figcaption>
+</figure>
+
 斥堠工程（Pioneering）是運用原木、竹材、麻繩與滑車，**不使用任何一根鐵釘**，搭建出可承重或實用的營地結構（例如：小隊營門、旗桿吊升架、瞭望台、簡易吊橋、投石器或滑輪運水架）。
 
 #### 一份完整的斥堠工程計畫書應包含：

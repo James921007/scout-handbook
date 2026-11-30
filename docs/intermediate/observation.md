@@ -62,6 +62,33 @@
 
 ### 台灣校園與公園常見 6 種樹木特徵表
 
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![榕樹](../assets/images/photos/tree_banyan.jpg)
+  <figcaption>榕樹（Ficus microcarpa）</figcaption>
+</figure>
+<figure markdown="span">
+  ![樟樹](../assets/images/photos/tree_camphor.jpg)
+  <figcaption>樟樹（Cinnamomum camphora）</figcaption>
+</figure>
+<figure markdown="span">
+  ![大葉欖仁](../assets/images/photos/tree_terminalia.jpg)
+  <figcaption>大葉欖仁（Terminalia catappa）</figcaption>
+</figure>
+<figure markdown="span">
+  ![台灣欒樹](../assets/images/photos/tree_koelreuteria.jpg)
+  <figcaption>台灣欒樹（Koelreuteria elegans）</figcaption>
+</figure>
+<figure markdown="span">
+  ![鳳凰木](../assets/images/photos/tree_delonix.jpg)
+  <figcaption>鳳凰木（Delonix regia）</figcaption>
+</figure>
+<figure markdown="span">
+  ![楓香](../assets/images/photos/tree_liquidambar.jpg)
+  <figcaption>楓香（Liquidambar formosana）</figcaption>
+</figure>
+</div>
+
 | 樹種 | 葉型與分類 | 關鍵辨認特徵 | 生態與生活小知識 |
 | :--- | :--- | :--- | :--- |
 | **榕樹** | 單葉・互生・橢圓形・全緣 | 葉片革質光滑、葉尖微鈍；折斷葉柄或嫩枝會流出**白色乳汁**；樹幹常垂下大量**氣生根**（鬍鬚）。 | 台灣最常見的庇蔭大樹，隱花果是白頭翁、綠繡眼等鳥類的食物。 |
@@ -87,6 +114,33 @@
 
 ### 台灣常見 6 種昆蟲特徵與生態角色
 
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![蜜蜂](../assets/images/photos/insect_bee.jpg)
+  <figcaption>蜜蜂（重要授粉益蟲）</figcaption>
+</figure>
+<figure markdown="span">
+  ![七星瓢蟲](../assets/images/photos/insect_ladybug.jpg)
+  <figcaption>瓢蟲（捕食蚜蟲之益蟲）</figcaption>
+</figure>
+<figure markdown="span">
+  ![蜻蜓](../assets/images/photos/insect_dragonfly.jpg)
+  <figcaption>蜻蜓（捕食蚊蠅之益蟲）</figcaption>
+</figure>
+<figure markdown="span">
+  ![獨角仙](../assets/images/photos/insect_beetle.jpg)
+  <figcaption>獨角仙（森林腐植質分解者）</figcaption>
+</figure>
+<figure markdown="span">
+  ![鳳蝶](../assets/images/photos/insect_butterfly.jpg)
+  <figcaption>玉帶鳳蝶（授粉與生態指標）</figcaption>
+</figure>
+<figure markdown="span">
+  ![白線斑蚊](../assets/images/photos/insect_mosquito.jpg)
+  <figcaption>白線斑蚊（登革熱病媒蚊）</figcaption>
+</figure>
+</div>
+
 | 昆蟲名稱 | 外觀辨認特徵 | 與人類的關係與生態角色 |
 | :--- | :--- | :--- |
 | **蜜蜂**（義大利蜂／東方蜂） | 體色黃黑相間、全身覆細毛，後足特化為花粉籃。 | **重要益蟲**：替農作物與開花植物授粉（維持人類糧食生產），並產出蜂蜜、蜂蠟與蜂王乳。野外遇到不可拍打揮趕，以免遭螫傷。 |
@@ -110,6 +164,25 @@
 - **直展雲族（垂直發展極旺盛）**：積雲、積雨雲
 
 ### 野外活動最必認識的 5 種代表性雲層
+
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![積雲](../assets/images/photos/cloud_cumulus.jpg)
+  <figcaption>積雲（晴朗好天氣）</figcaption>
+</figure>
+<figure markdown="span">
+  ![積雨雲](../assets/images/photos/cloud_cumulonimbus.jpg)
+  <figcaption>積雨雲（雷陣雨與強風警訊）</figcaption>
+</figure>
+<figure markdown="span">
+  ![卷雲](../assets/images/photos/cloud_cirrus.jpg)
+  <figcaption>卷雲（高空冰晶，天氣轉變前兆）</figcaption>
+</figure>
+<figure markdown="span">
+  ![層雲](../assets/images/photos/cloud_stratus.jpg)
+  <figcaption>層雲（低空陰霾、毛毛雨或霧）</figcaption>
+</figure>
+</div>
 
 | 雲種（簡寫） | 所屬族群與高度 | 外觀特徵 | 與氣象的關係（天氣預兆） |
 | :--- | :--- | :--- | :--- |

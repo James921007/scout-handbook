@@ -59,6 +59,11 @@
 
 ### 1. 世界童軍運動的起源
 
+<figure markdown="span">
+  ![世界童軍創始人貝登堡爵士](../assets/images/photos/baden_powell.jpg)
+  <figcaption>世界童軍運動創始人：貝登堡爵士（Robert Baden-Powell，Wikimedia Commons / Public Domain）</figcaption>
+</figure>
+
 - **創始人**：英國陸軍中將**羅伯特·貝登堡爵士**（Lord Robert Baden-Powell，簡稱 B.-P.，1857–1941）。他在 1899 年南非**梅富根城（Mafeking）**守城戰中，成功訓練當地少年擔任傳令、觀測與救護任務，深感青少年只要給予信任與訓練，就能展現驚人潛力。
 - **1907 年白浪島實驗露營（世界童軍起源年）**：1907 年 8 月 1 日至 8 月 9 日，貝登堡帶領 20 名來自不同社會階層的英國少年，在英國南部**白浪島（Brownsea Island）**舉辦首次實驗露營，分成麻鷸、渡鴉、公牛、狼 4 個小隊，奠定了「小隊制度」與「從做中學」的教育基礎。
 - **1908 年《童軍警探》（Scouting for Boys）出版**：貝登堡將露營與野外偵察經驗整理出版，迅速風靡英國並傳遍全球，成為世界性的青少年運動。

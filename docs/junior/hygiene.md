@@ -108,6 +108,11 @@
 
 ### 6. 戶外活動急救包必備物品與用法
 
+<figure markdown="span">
+  ![急救包常見物品實景](../assets/images/photos/skill_first_aid_kit.jpg)
+  <figcaption>戶外急救包常見備品實景（Wikimedia Commons / CC BY-SA 4.0）</figcaption>
+</figure>
+
 !!! quote "進程合格標準"
     6. 明瞭從事戶外活動時急救包應準備之物品，並能夠正確使用。
 

@@ -8,6 +8,29 @@
 
 ### 1. 認識台灣常見野生動物（3 種以上）與習性
 
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![台灣獼猴](../assets/images/photos/wild_macaque.jpg)
+  <figcaption>台灣獼猴（台灣特有種）</figcaption>
+</figure>
+<figure markdown="span">
+  ![五色鳥](../assets/images/photos/wild_barbet.jpg)
+  <figcaption>五色鳥（台灣特有種，樹洞築巢）</figcaption>
+</figure>
+<figure markdown="span">
+  ![台灣穿山甲](../assets/images/photos/wild_pangolin.jpg)
+  <figcaption>穿山甲（夜行性保育類）</figcaption>
+</figure>
+<figure markdown="span">
+  ![白鼻心](../assets/images/photos/wild_civet.png)
+  <figcaption>白鼻心（果子狸，夜行雜食）</figcaption>
+</figure>
+<figure markdown="span">
+  ![赤腹松鼠](../assets/images/photos/wild_squirrel.jpg)
+  <figcaption>赤腹松鼠（中低海拔樹棲）</figcaption>
+</figure>
+</div>
+
 !!! quote "進程合格標準"
     1. 能認識野生動物 3 種以上，並能說出牠的習性。
 
@@ -24,6 +47,21 @@
 ---
 
 ### 2. 認識台灣常見野生植物（5 種以上）與用途
+
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![月桃](../assets/images/photos/plant_alpinia.jpg)
+  <figcaption>月桃（葉片包粽、莖鞘編繩）</figcaption>
+</figure>
+<figure markdown="span">
+  ![構樹](../assets/images/photos/plant_broussonetia.jpg)
+  <figcaption>構樹（樹皮造紙、熟果可食）</figcaption>
+</figure>
+<figure markdown="span">
+  ![鬼針草／咸豐草](../assets/images/photos/plant_bidens.jpg)
+  <figcaption>大花咸豐草（常見蜜源與青草茶原料）</figcaption>
+</figure>
+</div>
 
 !!! quote "進程合格標準"
     2. 能認識野生植物 5 種以上，能說出它的用途。
