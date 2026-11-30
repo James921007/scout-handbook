@@ -31,9 +31,7 @@ theme:
   features:
     - navigation.instant
     - navigation.tracking
-    - navigation.tabs
     - navigation.sections
-    - navigation.expand
     - navigation.indexes
     - navigation.top
     - navigation.footer
@@ -73,8 +71,6 @@ markdown_extensions:
           format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
       alternate_style: true
-  - pymdownx.tasklist:
-      custom_checkbox: true
   - pymdownx.mark
   - pymdownx.keys
   - pymdownx.emoji:
@@ -114,6 +110,6 @@ nav:
       - 三、(十) 運動、(十一) 資訊與 (十二) 休閒: senior/sports-it-leisure.md
   - 獅級・長城・國花級:
       - advanced/index.md
-  - 附錄與檢核表:
-      - 晉級自我檢核表: appendix/checklist.md
+  - 進程標準原文與附錄:
+      - 進程合格標準（原文參考）: appendix/standard.md
       - 參考資料與授權說明: appendix/references.md

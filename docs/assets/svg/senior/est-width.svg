@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 460" width="920" height="460" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="460" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">估寬法圖解：不渡河測出河面寬度</text>
+
+  <!-- 左側卡片：步測相似三角形法 -->
+  <rect x="20" y="50" width="495" height="390" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="267" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#2e6b3e">方法一：步測相似三角形法（最精準）</text>
+
+  <!-- 河流背景 -->
+  <rect x="35" y="128" width="465" height="82" fill="#bae6fd" opacity="0.85"/>
+  <path d="M45 155 Q115 147 185 155 T325 155 T485 155" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M55 184 Q130 176 205 184 T355 184 T485 184" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <text x="455" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#0369a1">河 流</text>
+
+  <!-- 岸線 -->
+  <line x1="35" y1="128" x2="500" y2="128" stroke="#64748b" stroke-width="2"/>
+  <line x1="35" y1="210" x2="500" y2="210" stroke="#64748b" stroke-width="2"/>
+  <text x="492" y="118" text-anchor="end" font-size="12" fill="#64748b">對岸</text>
+  <text x="492" y="228" text-anchor="end" font-size="12" fill="#64748b">本岸（測量側）</text>
+
+  <!-- 相似三角形填色（淡紅與淡藍） -->
+  <polygon points="115,128 115,210 250,210" fill="#fecaca" opacity="0.45"/>
+  <polygon points="250,210 385,210 385,292" fill="#bfdbfe" opacity="0.55"/>
+
+  <!-- 對岸目標 A（大樹） -->
+  <circle cx="115" cy="106" r="14" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+  <rect x="112" y="117" width="6" height="11" fill="#78350f"/>
+  <circle cx="115" cy="128" r="4.5" fill="#dc2626"/>
+  <text x="88" y="112" font-size="15" font-weight="700" fill="#dc2626">A</text>
+  <text x="136" y="111" font-size="12" fill="#15803d">對岸大樹目標</text>
+
+  <!-- AB 河寬 -->
+  <line x1="115" y1="128" x2="115" y2="210" stroke="#dc2626" stroke-width="3" stroke-dasharray="6,4"/>
+  <rect x="115" y="198" width="12" height="12" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="74" y="174" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">河寬 AB</text>
+
+  <!-- B -> C -> D 沿河岸線 -->
+  <line x1="115" y1="210" x2="385" y2="210" stroke="#1e293b" stroke-width="3"/>
+  <circle cx="115" cy="210" r="5" fill="#1e293b"/>
+  <text x="108" y="232" font-size="14" font-weight="700" fill="#1e293b">B</text>
+
+  <!-- C 標竿（精確中點 x=250, y=210） -->
+  <line x1="250" y1="192" x2="250" y2="210" stroke="#d97706" stroke-width="3"/>
+  <polygon points="250,192 266,197 250,202" fill="#f59e0b"/>
+  <circle cx="250" cy="210" r="5" fill="#d97706"/>
+  <text x="225" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">C（標竿）</text>
+
+  <!-- D 點 -->
+  <circle cx="385" cy="210" r="5" fill="#1e293b"/>
+  <rect x="373" y="210" width="12" height="12" fill="none" stroke="#475569" stroke-width="1.5"/>
+  <text x="394" y="226" font-size="14" font-weight="700" fill="#1e293b">D</text>
+
+  <!-- 長度標示 -->
+  <text x="182" y="203" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">20 步（BC）</text>
+  <text x="318" y="203" text-anchor="middle" font-size="12" font-weight="700" fill="#0f766e">20 步（CD）</text>
+
+  <!-- D -> E 往內陸垂直走 -->
+  <line x1="385" y1="210" x2="385" y2="292" stroke="#2563eb" stroke-width="3"/>
+  <circle cx="385" cy="292" r="5.5" fill="#2563eb"/>
+  <text x="396" y="297" font-size="13" font-weight="700" fill="#1d4ed8">E（停步瞄準）</text>
+  <text x="395" y="258" font-size="12" font-weight="700" fill="#1d4ed8">步測 DE</text>
+
+  <!-- A - C - E 精確共線瞄準視線 -->
+  <line x1="115" y1="128" x2="385" y2="292" stroke="#e11d48" stroke-width="2.5" stroke-dasharray="7,5"/>
+  <text x="200" y="286" font-size="12" font-weight="700" fill="#be123c">E、C、A 三點一直線</text>
+
+  <!-- 底部公式卡 -->
+  <rect x="35" y="325" width="465" height="100" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="50" y="350" font-size="13" font-weight="700" fill="#166534">計算方式（完全不需代數，照比例算）：</text>
+  <text x="50" y="374" font-size="13" fill="#1e293b">• 等距法（1 : 1）：BC 走 20 步、CD 也走 20 步 → 河寬 AB ＝ DE</text>
+  <text x="50" y="396" font-size="13" fill="#1e293b">• 省空間法（2 : 1）：BC 走 20 步、CD 走 10 步 → 河寬 AB ＝ DE × 2</text>
+  <text x="50" y="416" font-size="12" fill="#475569">（最後把 DE 的步數 × 個人平均步距，即可換算成公尺）</text>
+
+  <!-- 右側卡片：拿破崙帽簷法 -->
+  <rect x="530" y="50" width="370" height="390" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="715" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#2e6b3e">方法二：拿破崙帽簷法（免工具）</text>
+
+  <!-- 步驟 1 示意 -->
+  <rect x="548" y="94" width="334" height="132" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="560" y="114" font-size="13" font-weight="700" fill="#0f766e">① 面向對岸，低頭讓帽簷剛好切齊對岸岸線</text>
+  <!-- 河流 -->
+  <rect x="650" y="194" width="215" height="20" fill="#bae6fd"/>
+  <line x1="560" y1="194" x2="868" y2="194" stroke="#64748b" stroke-width="2"/>
+  <!-- 站立的人 -->
+  <circle cx="622" cy="142" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <!-- 帽子與帽簷 -->
+  <path d="M612 138 Q622 128 632 138 L644 140 L632 141 Z" fill="#2e6b3e"/>
+  <line x1="622" y1="152" x2="622" y2="180" stroke="#1e293b" stroke-width="3"/>
+  <line x1="622" y1="180" x2="615" y2="194" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="622" y1="180" x2="629" y2="194" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- 視線 -->
+  <line x1="632" y1="142" x2="862" y2="194" stroke="#dc2626" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="862" cy="194" r="4" fill="#dc2626"/>
+  <text x="862" y="176" text-anchor="end" font-size="11" font-weight="700" fill="#dc2626">對岸水際</text>
+  <text x="755" y="210" text-anchor="middle" font-size="11" fill="#0369a1">河面寬度</text>
+
+  <!-- 步驟 2 示意 -->
+  <rect x="548" y="238" width="334" height="132" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="560" y="258" font-size="13" font-weight="700" fill="#0f766e">② 保持頭的角度不動，身體平轉 90° 看向平地</text>
+  <rect x="560" y="338" width="308" height="18" fill="#dcfce7"/>
+  <line x1="560" y1="338" x2="868" y2="338" stroke="#16a34a" stroke-width="2"/>
+  <!-- 站立的人 -->
+  <circle cx="622" cy="286" r="10" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <path d="M612 282 Q622 272 632 282 L644 284 L632 285 Z" fill="#2e6b3e"/>
+  <line x1="622" y1="296" x2="622" y2="324" stroke="#1e293b" stroke-width="3"/>
+  <line x1="622" y1="324" x2="615" y2="338" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="622" y1="324" x2="629" y2="338" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- 視線 -->
+  <line x1="632" y1="286" x2="862" y2="338" stroke="#2563eb" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="862" cy="338" r="4.5" fill="#2563eb"/>
+  <text x="862" y="318" text-anchor="end" font-size="11" font-weight="700" fill="#1d4ed8">記住平地落點</text>
+  <text x="742" y="352" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">直接步測此段距離 ＝ 河寬</text>
+
+  <!-- 提示 -->
+  <rect x="548" y="382" width="334" height="44" rx="8" fill="#fefce8" stroke="#fde047"/>
+  <text x="715" y="401" text-anchor="middle" font-size="12" font-weight="700" fill="#854d0e">小提醒：沒戴帽子時，把手掌平放眉頭前</text>
+  <text x="715" y="418" text-anchor="middle" font-size="12" fill="#854d0e">當作「臨時帽簷」，同樣可以快速測出寬度！</text>
+</svg>

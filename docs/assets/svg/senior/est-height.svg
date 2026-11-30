@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="450" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">估高法圖解：三種野外常用測樹高方式</text>
+
+  <!-- 卡片 1：比例棒／鉛筆法 -->
+  <rect x="18" y="52" width="288" height="378" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="162" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">一、比例棒／鉛筆法</text>
+
+  <!-- 地面 -->
+  <line x1="30" y1="300" x2="294" y2="300" stroke="#64748b" stroke-width="2"/>
+  <!-- 觀測者 -->
+  <circle cx="62" cy="248" r="9" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="62" y1="257" x2="62" y2="284" stroke="#1e293b" stroke-width="3"/>
+  <line x1="62" y1="284" x2="55" y2="300" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="62" y1="284" x2="69" y2="300" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- 伸直的手與鉛筆 -->
+  <line x1="62" y1="264" x2="108" y2="258" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="108" y1="242" x2="108" y2="266" stroke="#d97706" stroke-width="4" stroke-linecap="round"/>
+  <text x="108" y="234" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">鉛筆</text>
+
+  <!-- 樹與助手 -->
+  <rect x="242" y="190" width="14" height="110" fill="#78350f"/>
+  <circle cx="249" cy="155" r="36" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+  <circle cx="226" cy="172" r="22" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <circle cx="272" cy="172" r="22" fill="#22c55e" stroke="#15803d" stroke-width="1.5"/>
+  <!-- 樹旁助手（身高 h） -->
+  <circle cx="212" cy="263" r="6.5" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <line x1="212" y1="270" x2="212" y2="288" stroke="#1d4ed8" stroke-width="2.5"/>
+  <line x1="212" y1="288" x2="207" y2="300" stroke="#1d4ed8" stroke-width="2"/>
+  <line x1="212" y1="288" x2="217" y2="300" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="193" y="286" text-anchor="end" font-size="11" font-weight="700" fill="#1d4ed8">助手 h</text>
+
+  <!-- 視線對齊線 -->
+  <line x1="70" y1="248" x2="212" y2="257" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <line x1="70" y1="248" x2="212" y2="300" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 分段高度刻度（4段） -->
+  <line x1="286" y1="119" x2="286" y2="300" stroke="#dc2626" stroke-width="2"/>
+  <line x1="280" y1="119" x2="292" y2="119" stroke="#dc2626" stroke-width="2"/>
+  <line x1="280" y1="164" x2="292" y2="164" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="280" y1="210" x2="292" y2="210" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="280" y1="255" x2="292" y2="255" stroke="#dc2626" stroke-width="1.5"/>
+  <line x1="280" y1="300" x2="292" y2="300" stroke="#dc2626" stroke-width="2"/>
+  <text x="276" y="146" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">×4</text>
+  <text x="276" y="191" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">×3</text>
+  <text x="276" y="236" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">×2</text>
+  <text x="276" y="281" text-anchor="end" font-size="10" font-weight="700" fill="#dc2626">×1</text>
+
+  <!-- 說明框 -->
+  <rect x="30" y="316" width="264" height="100" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="42" y="338" font-size="12" font-weight="700" fill="#166534">操作步驟：</text>
+  <text x="42" y="357" font-size="11.5" fill="#1e293b">1. 鉛筆對準樹旁助手頭腳，記住這段長度</text>
+  <text x="42" y="375" font-size="11.5" fill="#1e293b">2. 往上一段一段量到樹頂，數出共 N 段</text>
+  <text x="42" y="400" font-size="12.5" font-weight="700" fill="#dc2626">樹高 ＝ 助手身高 × 段數 N</text>
+
+  <!-- 卡片 2：日影比例法 -->
+  <rect x="316" y="52" width="288" height="378" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="460" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">二、日影比例法（晴天適用）</text>
+
+  <!-- 太陽 -->
+  <circle cx="566" cy="112" r="16" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="566" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#a16207">陽光平行射下</text>
+
+  <!-- 地面 -->
+  <line x1="328" y1="300" x2="592" y2="300" stroke="#64748b" stroke-width="2"/>
+  <!-- 大樹 -->
+  <rect x="468" y="200" width="12" height="100" fill="#78350f"/>
+  <circle cx="474" cy="172" r="28" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+  <!-- 大樹斜陽光與影子 -->
+  <line x1="474" y1="144" x2="344" y2="300" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="344" y1="300" x2="474" y2="300" stroke="#334155" stroke-width="5"/>
+  <text x="408" y="290" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">樹影長 L</text>
+  <text x="505" y="235" font-size="12" font-weight="700" fill="#15803d">樹高 H</text>
+
+  <!-- 童軍棍與棍影 -->
+  <line x1="566" y1="242" x2="566" y2="300" stroke="#92400e" stroke-width="4"/>
+  <line x1="566" y1="242" x2="518" y2="300" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5,4"/>
+  <line x1="518" y1="300" x2="566" y2="300" stroke="#0284c7" stroke-width="5"/>
+  <text x="542" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">棍影 l</text>
+  <text x="572" y="275" font-size="11" font-weight="700" fill="#92400e">棍高</text>
+
+  <!-- 說明框 -->
+  <rect x="328" y="316" width="264" height="100" rx="8" fill="#fefce8" stroke="#fde047"/>
+  <text x="340" y="338" font-size="12" font-weight="700" fill="#854d0e">操作步驟：</text>
+  <text x="340" y="357" font-size="11.5" fill="#1e293b">1. 同時量出大樹影長 L 與童軍棍影長 l</text>
+  <text x="340" y="375" font-size="11.5" fill="#1e293b">2. 兩者影長比值 ＝ 高度比值</text>
+  <text x="340" y="400" font-size="12.5" font-weight="700" fill="#b45309">樹高 ＝ (樹影 L ÷ 棍影 l) × 棍高</text>
+
+  <!-- 卡片 3：45度等腰直角法 -->
+  <rect x="614" y="52" width="288" height="378" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="758" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">三、45° 等腰直角法</text>
+
+  <!-- 地面 -->
+  <line x1="626" y1="300" x2="890" y2="300" stroke="#64748b" stroke-width="2"/>
+  <!-- 觀測者 -->
+  <circle cx="658" cy="248" r="9" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+  <line x1="658" y1="257" x2="658" y2="284" stroke="#1e293b" stroke-width="3"/>
+  <line x1="658" y1="284" x2="651" y2="300" stroke="#1e293b" stroke-width="2.5"/>
+  <line x1="658" y1="284" x2="665" y2="300" stroke="#1e293b" stroke-width="2.5"/>
+  <!-- 45度小三角板 -->
+  <polygon points="668,248 696,248 696,220" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+
+  <!-- 大樹（在 x=846, 水平距離 D=188? 不, 從眼(668,248)往右178到樹(846,248), 往上118? 為了嚴格45度, x=668到808是140, y=248往上140是108!） -->
+  <!-- 精確 45 度大樹在 x=808, 樹頂 y=108 -->
+  <rect x="802" y="185" width="12" height="115" fill="#78350f"/>
+  <circle cx="808" cy="144" r="36" fill="#22c55e" stroke="#15803d" stroke-width="2"/>
+
+  <!-- 等腰直角三角形（底=140, 高=140） -->
+  <polygon points="668,248 808,248 808,108" fill="#dbeafe" opacity="0.35"/>
+  <line x1="668" y1="248" x2="808" y2="108" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6,4"/>
+  <line x1="668" y1="248" x2="808" y2="248" stroke="#2563eb" stroke-width="2" stroke-dasharray="4,3"/>
+  <line x1="808" y1="108" x2="808" y2="248" stroke="#dc2626" stroke-width="2"/>
+  <rect x="796" y="236" width="12" height="12" fill="none" stroke="#475569" stroke-width="1.5"/>
+
+  <text x="708" y="242" font-size="12" font-weight="700" fill="#1d4ed8">45°</text>
+  <text x="738" y="264" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1d4ed8">水平距離 D</text>
+  <text x="852" y="182" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">高度＝D</text>
+  <text x="852" y="278" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">＋眼高</text>
+  <line x1="824" y1="248" x2="824" y2="300" stroke="#475569" stroke-width="2"/>
+
+  <!-- 說明框 -->
+  <rect x="626" y="316" width="264" height="100" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="638" y="338" font-size="12" font-weight="700" fill="#1e40af">操作步驟：</text>
+  <text x="638" y="357" font-size="11.5" fill="#1e293b">1. 沿 45° 斜邊瞄準樹頂，前後微調站位</text>
+  <text x="638" y="375" font-size="11.5" fill="#1e293b">2. 步測站立點到樹底的水平距離 D</text>
+  <text x="638" y="400" font-size="12.5" font-weight="700" fill="#1d4ed8">樹高 ＝ 水平距離 D ＋ 眼睛高度</text>
+</svg>

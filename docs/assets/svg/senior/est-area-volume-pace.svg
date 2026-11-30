@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <rect width="920" height="400" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="460" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">估面積、排水測體積與步測 100 公尺圖解</text>
+
+  <!-- 卡片 1：分割估面積 -->
+  <rect x="18" y="52" width="288" height="328" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="162" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">一、不規則營地分割估面積</text>
+
+  <!-- 分割多邊形 -->
+  <!-- 左側長方形 -->
+  <rect x="52" y="118" width="130" height="105" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>
+  <text x="117" y="168" text-anchor="middle" font-size="13" font-weight="700" fill="#166534">長方形 A</text>
+  <text x="117" y="188" text-anchor="middle" font-size="11" fill="#166534">長 × 寬</text>
+  <!-- 右側三角形 -->
+  <polygon points="182,118 268,223 182,223" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+  <text x="215" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#92400e">三角形 B</text>
+  <text x="216" y="213" text-anchor="middle" font-size="10.5" fill="#92400e">底 × 高 ÷ 2</text>
+  <!-- 標記尺寸 -->
+  <text x="117" y="110" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">步測長 20 m</text>
+  <text x="38" y="172" text-anchor="middle" font-size="11" font-weight="700" fill="#334155" transform="rotate(-90 38 172)">步測寬 15 m</text>
+  <text x="225" y="242" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">底 10 m</text>
+
+  <rect x="30" y="264" width="264" height="100" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="42" y="286" font-size="12" font-weight="700" fill="#166534">範例計算：</text>
+  <text x="42" y="306" font-size="11.5" fill="#1e293b">• 長方形 A ＝ 20 × 15 ＝ 300 平方公尺</text>
+  <text x="42" y="325" font-size="11.5" fill="#1e293b">• 三角形 B ＝ 10 × 15 ÷ 2 ＝ 75 平方公尺</text>
+  <text x="42" y="348" font-size="12.5" font-weight="700" fill="#15803d">營地總面積 ＝ 300 ＋ 75 ＝ 375 平方公尺</text>
+
+  <!-- 卡片 2：排水法測體積 -->
+  <rect x="316" y="52" width="288" height="328" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="460" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">二、阿基米德排水法測體積</text>
+
+  <!-- 左量杯（放入前） -->
+  <rect x="352" y="115" width="76" height="120" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <rect x="354" y="170" width="72" height="63" fill="#7dd3fc" opacity="0.8"/>
+  <line x1="354" y1="170" x2="426" y2="170" stroke="#0284c7" stroke-width="2"/>
+  <text x="390" y="162" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0369a1">原水位 500 mL</text>
+  <text x="390" y="252" text-anchor="middle" font-size="11.5" fill="#475569">放入前</text>
+
+  <!-- 箭頭 -->
+  <text x="460" y="182" text-anchor="middle" font-size="22" font-weight="700" fill="#d97706">➜</text>
+  <text x="460" y="202" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">沉入物體</text>
+
+  <!-- 右量杯（放入後） -->
+  <rect x="492" y="115" width="76" height="120" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <rect x="494" y="142" width="72" height="91" fill="#38bdf8" opacity="0.85"/>
+  <line x1="494" y1="142" x2="566" y2="142" stroke="#0369a1" stroke-width="2"/>
+  <line x1="494" y1="170" x2="566" y2="170" stroke="#ffffff" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 沉底石頭 -->
+  <ellipse cx="530" cy="212" rx="18" ry="13" fill="#64748b" stroke="#334155" stroke-width="1.5"/>
+  <text x="530" y="134" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">新水位 680 mL</text>
+  <text x="530" y="252" text-anchor="middle" font-size="11.5" fill="#475569">完全沉入後</text>
+
+  <rect x="328" y="264" width="264" height="100" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="340" y="286" font-size="12" font-weight="700" fill="#1e40af">不規則物體體積算法：</text>
+  <text x="340" y="306" font-size="11.5" fill="#1e293b">• 水面上升量 ＝ 680 － 500 ＝ 180 mL</text>
+  <text x="340" y="325" font-size="11.5" fill="#1e293b">• 換算：1 毫升（mL）＝ 1 立方公分（cm³）</text>
+  <text x="340" y="348" font-size="12.5" font-weight="700" fill="#1d4ed8">石頭實體體積 ＝ 180 立方公分</text>
+
+  <!-- 卡片 3：步測 100 公尺與童軍步 -->
+  <rect x="614" y="52" width="288" height="328" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <text x="758" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#2e6b3e">三、步測 100 公尺與童軍步</text>
+
+  <!-- 100m 跑道刻度 -->
+  <rect x="634" y="108" width="248" height="36" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="758" y="131" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">標準跑道 100 公尺（例：共走 140 步）</text>
+
+  <!-- 單步 vs 複步 -->
+  <text x="640" y="172" font-size="12" font-weight="700" fill="#1e293b">個人步距 ＝ 100 公尺 ÷ 140 步 ≒ 0.71 公尺</text>
+  <text x="640" y="194" font-size="11.5" fill="#475569">複步技巧：只數右腳，70 複步 ＝ 100 公尺</text>
+
+  <!-- 童軍步節奏條 -->
+  <text x="640" y="226" font-size="12.5" font-weight="700" fill="#2e6b3e">童軍步（跑走相間完成 2 公里）：</text>
+  <rect x="634" y="236" width="80" height="22" rx="4" fill="#22c55e"/>
+  <text x="674" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">慢跑 20 步</text>
+  <rect x="718" y="236" width="80" height="22" rx="4" fill="#3b82f6"/>
+  <text x="758" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">快走 20 步</text>
+  <rect x="802" y="236" width="80" height="22" rx="4" fill="#22c55e"/>
+  <text x="842" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">慢跑 20 步</text>
+
+  <rect x="626" y="272" width="264" height="92" rx="8" fill="#fefce8" stroke="#fde047"/>
+  <text x="638" y="294" font-size="12" font-weight="700" fill="#854d0e">考驗合格標準：</text>
+  <text x="638" y="314" font-size="11.5" fill="#1e293b">• 步測 100 公尺誤差需在 ±5%（95～105 m）內</text>
+  <text x="638" y="333" font-size="11.5" fill="#1e293b">• 童軍步 2 公里正常約 12～15 分鐘完成</text>
+  <text x="638" y="352" font-size="11.5" fill="#1e293b">• 上坡步距會變短，需依地形微調步數</text>
+</svg>
