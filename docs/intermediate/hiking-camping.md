@@ -154,13 +154,49 @@
 
 童軍小隊通常設有五股幹事（名稱依各團習慣略有微調），皆可運用文書軟體（Word / Google 文件）、試算表（Excel / Google 試算表）或簡報軟體提升效率：
 
-| 幹事股別 | 職責簡介 | 電腦化實作範例 |
-| :--- | :--- | :--- |
-| **文書股** | 小隊會議紀錄、出席點名、小隊日誌 | 用 Word／Google 文件撰寫集會紀錄與旅行書面報告 |
-| **財務股** | 收支記帳、營隊預算與採買結算 | 用 Excel／Google 試算表建立小隊帳本，以 `=SUM()` 公式自動加總收支餘額 |
-| **事務／器材股** | 管理小隊公物、帳篷與炊具清點 | 用試算表建立「小隊器材借還與損壞檢查表」 |
-| **活動／康樂股** | 規劃遊戲、營火節目與行程表 | 用簡報或文件製作「3 天 2 夜露營流程表與營火節目單」 |
-| **衛生／炊事股** | 菜單營養設計、採買清單與值日表 | 用表格製作「小隊炊事菜單與採買份量清單」 |
+<div class="v-cards-3" markdown>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">文書股</div>
+
+<span class="pill pill-blue">核心職責</span> 小隊會議紀錄、出席點名、小隊日誌。
+
+<span class="pill pill-green">電腦化實作</span> 用 Word／Google 文件撰寫集會紀錄與旅行書面報告。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">財務股</div>
+
+<span class="pill pill-amber">核心職責</span> 收支記帳、營隊預算與採買結算。
+
+<span class="pill pill-green">電腦化實作</span> 用 Excel／Google 試算表建立小隊帳本，以 `=SUM()` 公式自動加總收支餘額。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">事務／器材股</div>
+
+<span class="pill pill-blue">核心職責</span> 管理小隊公物、帳篷與炊具清點。
+
+<span class="pill pill-green">電腦化實作</span> 用試算表建立「小隊器材借還與損壞檢查表」。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">活動／康樂股</div>
+
+<span class="pill pill-purple">核心職責</span> 規劃遊戲、營火節目與行程表。
+
+<span class="pill pill-green">電腦化實作</span> 用簡報或文件製作「3 天 2 夜露營流程表與營火節目單」。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">衛生／炊事股</div>
+
+<span class="pill pill-green">核心職責</span> 菜單營養設計、採買清單與值日表。
+
+<span class="pill pill-blue">電腦化實作</span> 用數位清單與表單製作「小隊炊事菜單與採買份量清單」。
+</div>
+
+</div>
 
 ### 2. 運用網路搜尋小隊露營資料
 

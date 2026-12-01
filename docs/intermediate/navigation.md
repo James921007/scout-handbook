@@ -31,26 +31,47 @@
   <figcaption>圖 1：十六方位名稱與角度對照大圖（左）與指北針「紅箭套紅針」測量方位角三步驟（右）</figcaption>
 </figure>
 
-### 十六方位名稱與度數完整對照表（每格 22.5°）
+### 十六方位名稱與度數四象限對照（每格 22.5°）
 
-| 中文名稱 | 英文縮寫 | 方位角（度數） | 記憶規律 |
-| :--- | :---: | :---: | :--- |
-| **北** | N | 0°（360°） | 主方位（四正方位） |
-| **北北東** | NNE | 22.5° | 北偏東（介於 N 與 NE） |
-| **東北** | NE | 45° | 四隅方位 |
-| **東北東** | ENE | 67.5° | 東偏北（介於 NE 與 E） |
-| **東** | E | 90° | 主方位 |
-| **東南東** | ESE | 112.5° | 東偏南（介於 E 與 SE） |
-| **東南** | SE | 135° | 四隅方位 |
-| **南南東** | SSE | 157.5° | 南偏東（介於 SE 與 S） |
-| **南** | S | 180° | 主方位 |
-| **南南西** | SSW | 202.5° | 南偏西（介於 S 與 SW） |
-| **西南** | SW | 225° | 四隅方位 |
-| **西南西** | WSW | 247.5° | 西偏南（介於 SW 與 W） |
-| **西** | W | 270° | 主方位 |
-| **西北西** | WNW | 292.5° | 西偏北（介於 W 與 NW） |
-| **西北** | NW | 315° | 四隅方位 |
-| **北北西** | NNW | 337.5° | 北偏西（介於 NW 與 N） |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">第一象限：北 → 東（0°～67.5°）</div>
+
+- <span class="pill pill-blue">0°（360°）</span> **北（N）** — 主方位（四正方位）
+- <span class="pill pill-blue">22.5°</span> **北北東（NNE）** — 北偏東（介於 N 與 NE）
+- <span class="pill pill-blue">45°</span> **東北（NE）** — 四隅方位
+- <span class="pill pill-blue">67.5°</span> **東北東（ENE）** — 東偏北（介於 NE 與 E）
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">第二象限：東 → 南（90°～157.5°）</div>
+
+- <span class="pill pill-amber">90°</span> **東（E）** — 主方位
+- <span class="pill pill-amber">112.5°</span> **東南東（ESE）** — 東偏南（介於 E 與 SE）
+- <span class="pill pill-amber">135°</span> **東南（SE）** — 四隅方位
+- <span class="pill pill-amber">157.5°</span> **南南東（SSE）** — 南偏東（介於 SE 與 S）
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">第三象限：南 → 西（180°～247.5°）</div>
+
+- <span class="pill pill-red">180°</span> **南（S）** — 主方位
+- <span class="pill pill-red">202.5°</span> **南南西（SSW）** — 南偏西（介於 S 與 SW）
+- <span class="pill pill-red">225°</span> **西南（SW）** — 四隅方位
+- <span class="pill pill-red">247.5°</span> **西南西（WSW）** — 西偏南（介於 SW 與 W）
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">第四象限：西 → 北（270°～337.5°）</div>
+
+- <span class="pill pill-green">270°</span> **西（W）** — 主方位
+- <span class="pill pill-green">292.5°</span> **西北西（WNW）** — 西偏北（介於 W 與 NW）
+- <span class="pill pill-green">315°</span> **西北（NW）** — 四隅方位
+- <span class="pill pill-green">337.5°</span> **北北西（NNW）** — 北偏西（介於 NW 與 N）
+</div>
+
+</div>
 
 !!! tip "十六方位口訣記憶法"
     先記四正（**北東南西 → N、E、S、W**，每次 +90°），再記四隅（**東北、東南、西南、西北**，每次 +45°），最後在每兩個之間填入「**主方位＋隅方位**」（例如 N 與 NE 之間就是 N＋NE = **NNE 北北東**），每格剛好差 **22.5°**！

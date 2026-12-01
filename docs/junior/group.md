@@ -13,13 +13,49 @@
 
 每一個童軍小隊都擁有獨一無二的專屬文化，凝聚成員的向心力：
 
-| 象徵項目 | 說明與設計原則 | 範例 |
-| :--- | :--- | :--- |
-| **隊名** | 通常以臺灣本土或世界常見的**動物、植物或自然現象**命名，象徵小隊特質。 | 雲豹小隊、藍鵲小隊、老鷹小隊、松樹小隊 |
-| **隊呼** | 簡短有力、節奏明快的口號，用於集合回應、比賽加油或儀式開場。 | 「雲豹雲豹，敏捷如風！團結合作，勇往直前！」 |
-| **隊聲** | 模仿隊名動物的叫聲或特定聲響，可在野外或遊戲中用來呼喚隊員。 | 貓頭鷹「咕—咕—」、老鷹清脆長鳴 |
-| **小隊歌** | 搭配熟悉旋律填詞或改編的短歌，傳唱小隊精神與榮譽。 | 改編〈營火歌〉或〈小蜜蜂〉融入隊名與特色 |
-| **隊徽** | 繪製於小隊旗、小隊日誌或隊牌上；設計原則為**線條簡潔、辨識度高、色彩鮮明（2～3 色為佳）、能一眼看出隊名特色**。 | 黃底黑邊的躍起雲豹剪影 |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">隊名</div>
+
+通常以臺灣本土或世界常見的**動物、植物或自然現象**命名，象徵小隊特質。
+
+<span class="pill pill-green">範例</span> 雲豹小隊、藍鵲小隊、老鷹小隊、松樹小隊
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">隊呼</div>
+
+簡短有力、節奏明快的口號，用於集合回應、比賽加油或儀式開場。
+
+<span class="pill pill-amber">範例</span> 「雲豹雲豹，敏捷如風！團結合作，勇往直前！」
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">隊聲</div>
+
+模仿隊名動物的叫聲或特定聲響，可在野外或遊戲中用來呼喚隊員。
+
+<span class="pill pill-green">範例</span> 貓頭鷹「咕—咕—」、老鷹清脆長鳴
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">小隊歌</div>
+
+搭配熟悉旋律填詞或改編的短歌，傳唱小隊精神與榮譽。
+
+<span class="pill pill-purple">範例</span> 改編〈營火歌〉或〈小蜜蜂〉融入隊名與特色
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">隊徽</div>
+
+繪製於小隊旗、小隊日誌或隊牌上；設計原則為**線條簡潔、辨識度高、色彩鮮明（2～3 色為佳）、能一眼看出隊名特色**。
+
+<span class="pill pill-blue">範例</span> 黃底黑邊的躍起雲豹剪影
+</div>
+
+</div>
 
 ### 2. 小隊組織與五股幹事分工
 
@@ -29,13 +65,44 @@
 - **副小隊長（Assistant Patrol Leader, APL）**：協助小隊長處理隊務，小隊長缺席時代理其職務，集合時常居隊尾押隊並協助維持秩序。
 - **五股幹事職責**：
 
-| 股別 | 核心職責 | 露營／團集會實務範例 |
-| :--- | :--- | :--- |
-| **文書股（紀錄）** | 撰寫小隊日誌、會議紀錄、點名與活動通知。 | 記錄每次團集會內容、發布小隊活動通知單。 |
-| **事務股（器材）** | 管理小隊公用裝備、帳篷、繩索與器材借還保養。 | 清點營具清單、確保炊具與帳篷乾淨歸還。 |
-| **財務股（會計）** | 管理小隊費收支、採買預算編列與單據核銷。 | 採購野炊食材時記帳並向全隊公開帳目。 |
-| **康樂股（活動）** | 策劃團康遊戲、營火表演、教唱小隊歌與帶動氣氛。 | 設計營火晚會短劇、主持小隊破冰遊戲。 |
-| **衛生股（保健／炊事）** | 維護營地清潔、督導飲食衛生、管理小隊急救包。 | 檢查急救包藥品效期、督導垃圾分類與洗手。 |
+<div class="v-cards-3" markdown>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">文書股（紀錄）</div>
+
+- <span class="pill pill-blue">核心職責</span> 撰寫小隊日誌、會議紀錄、點名與活動通知。
+- <span class="pill pill-green">實務範例</span> 記錄每次團集會內容、發布小隊活動通知單。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">事務股（器材）</div>
+
+- <span class="pill pill-amber">核心職責</span> 管理小隊公用裝備、帳篷、繩索與器材借還保養。
+- <span class="pill pill-green">實務範例</span> 清點營具清單、確保炊具與帳篷乾淨歸還。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">財務股（會計）</div>
+
+- <span class="pill pill-green">核心職責</span> 管理小隊費收支、採買預算編列與單據核銷。
+- <span class="pill pill-blue">實務範例</span> 採購野炊食材時記帳並向全隊公開帳目。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">康樂股（活動）</div>
+
+- <span class="pill pill-purple">核心職責</span> 策劃團康遊戲、營火表演、教唱小隊歌與帶動氣氛。
+- <span class="pill pill-amber">實務範例</span> 設計營火晚會短劇、主持小隊破冰遊戲。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">衛生股（保健／炊事）</div>
+
+- <span class="pill pill-green">核心職責</span> 維護營地清潔、督導飲食衛生、管理小隊急救包。
+- <span class="pill pill-red">實務範例</span> 檢查急救包藥品效期、督導垃圾分類與洗手。
+</div>
+
+</div>
 
 *(註：若小隊人數較少，可由隊員兼任部分股別，並定期輪調讓大家都能學習不同任務。)*
 
@@ -55,13 +122,26 @@
 3. **建立紀錄表**：將調查結果記錄在小隊手冊或手機記事本中，並記熟最近派出所、醫院急診與消防分隊的位置。
 
 ??? example "展開檢視：鄰近公共設施調查紀錄表（範例模板）"
-    | 設施類別 | 機構名稱（範例） | 所在路名／明顯地標 | 距離與步行時間 | 聯絡電話／服務資訊 |
-    | :--- | :--- | :--- | :--- | :--- |
-    | **警察機關** | ○○分局○○派出所 | 中正路 100 號（國小斜對面） | 約 450 公尺（6 分鐘） | 110 / (02) xxxx-xxxx |
-    | **醫療院所** | ○○綜合醫院（含急診） | 民生路 250 號（公園旁） | 約 1.2 公里（15 分鐘） | 急診 24 小時開放 |
-    | **消防隊** | 消防局○○分隊 | 復興路 88 號（加油站旁） | 約 800 公尺（10 分鐘） | 119 |
-    | **郵局** | ○○郵局（第○支局） | 文化路 32 號（市場口） | 約 500 公尺（7 分鐘） | 週一至週五 08:30–17:00 |
-    | **大眾交通** | 捷運○○站 / 公車○○站 | 光復路與和平路口 | 約 300 公尺（4 分鐘） | 公車 201、305 路；YouBike 站 |
+    - <span class="pill pill-red">緊急・110</span> **警察機關｜○○分局○○派出所**
+        - **位置地標**：中正路 100 號（國小斜對面）
+        - **距離時間**：約 450 公尺（步行 6 分鐘）
+        - **聯絡資訊**：110 / (02) xxxx-xxxx
+    - <span class="pill pill-red">緊急・急診</span> **醫療院所｜○○綜合醫院（含急診）**
+        - **位置地標**：民生路 250 號（公園旁）
+        - **距離時間**：約 1.2 公里（步行 15 分鐘）
+        - **服務資訊**：急診 24 小時開放
+    - <span class="pill pill-amber">緊急・119</span> **消防隊｜消防局○○分隊**
+        - **位置地標**：復興路 88 號（加油站旁）
+        - **距離時間**：約 800 公尺（步行 10 分鐘）
+        - **聯絡資訊**：119
+    - <span class="pill pill-green">便民服務</span> **郵局｜○○郵局（第○支局）**
+        - **位置地標**：文化路 32 號（市場口）
+        - **距離時間**：約 500 公尺（步行 7 分鐘）
+        - **服務時間**：週一至週五 08:30–17:00
+    - <span class="pill pill-blue">大眾交通</span> **大眾交通｜捷運○○站 / 公車○○站**
+        - **位置地標**：光復路與和平路口
+        - **距離時間**：約 300 公尺（步行 4 分鐘）
+        - **交通資訊**：公車 201、305 路；YouBike 站
 
 ---
 
@@ -152,12 +232,37 @@
   <figcaption>圖 4：小隊四種常用集合隊形（橫隊、單縱隊、馬蹄形、圓形）</figcaption>
 </figure>
 
-| 隊形名稱 | 排列方式 | 常見用途 |
-| :--- | :--- | :--- |
-| **橫隊** | 全隊橫向排成一列，小隊長在最右端（基準），副小隊長在最左端。 | 點名報數、服裝儀容檢查、頒獎。 |
-| **單縱隊** | 全隊縱向排成一路，小隊長在最前方領隊，副小隊長殿後。 | 行軍移防、野外健行、通過狹窄路段。 |
-| **馬蹄形（U 字形）** | 全團各小隊圍成開口朝向指揮者的 U 字形。 | 升降旗典禮、宣誓入團儀式、團長訓勉。 |
-| **圓形／半圓形** | 以指揮者為中心圍成圓圈或半圓圈。 | 營火晚會、團康遊戲、繩結或急救示範教學。 |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">橫隊</div>
+
+- <span class="pill pill-green">排列方式</span> 全隊橫向排成一列，小隊長在最右端（基準），副小隊長在最左端。
+- <span class="pill pill-blue">常見用途</span> 點名報數、服裝儀容檢查、頒獎。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">單縱隊</div>
+
+- <span class="pill pill-blue">排列方式</span> 全隊縱向排成一路，小隊長在最前方領隊，副小隊長殿後。
+- <span class="pill pill-green">常見用途</span> 行軍移防、野外健行、通過狹窄路段。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">馬蹄形（U 字形）</div>
+
+- <span class="pill pill-amber">排列方式</span> 全團各小隊圍成開口朝向指揮者的 U 字形。
+- <span class="pill pill-purple">常見用途</span> 升降旗典禮、宣誓入團儀式、團長訓勉。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">圓形／半圓形</div>
+
+- <span class="pill pill-purple">排列方式</span> 以指揮者為中心圍成圓圈或半圓圈。
+- <span class="pill pill-amber">常見用途</span> 營火晚會、團康遊戲、繩結或急救示範教學。
+</div>
+
+</div>
 
 ## 參考資料
 

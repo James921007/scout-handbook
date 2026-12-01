@@ -253,6 +253,183 @@ figcaption {
   margin: 0.8rem 0;
 }
 
+/* ===== 豐富視覺排版元件（取代冗長表格：色卡、時間軸、彩色標籤、大字指標） ===== */
+.md-typeset h2 {
+  border-bottom: 2px solid rgba(46, 107, 62, 0.22);
+  padding-bottom: 0.3rem;
+  color: var(--scout-green);
+}
+
+[data-md-color-scheme="slate"] .md-typeset h2 {
+  color: #81c784;
+  border-bottom-color: rgba(129, 199, 132, 0.25);
+}
+
+.md-typeset h3 {
+  border-left: 4px solid var(--scout-gold);
+  padding-left: 0.65rem;
+}
+
+/* 彩色視覺資訊卡片網格 */
+.v-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.4rem 0;
+}
+
+.v-cards-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+  margin: 1rem 0 1.4rem 0;
+}
+
+.v-card {
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid var(--scout-green);
+  border-radius: 10px;
+  padding: 0.9rem 1.05rem;
+  background: var(--md-default-bg-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.v-card--green  { border-left-color: #2e6b3e; }
+.v-card--blue   { border-left-color: #0284c7; }
+.v-card--amber  { border-left-color: #d97706; }
+.v-card--red    { border-left-color: #dc2626; }
+.v-card--purple { border-left-color: #7c3aed; }
+.v-card--teal   { border-left-color: #0d9488; }
+
+.v-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin: 0 0 0.45rem 0;
+  line-height: 1.35;
+  color: var(--scout-green);
+}
+
+.v-card--blue .v-card-title   { color: #0369a1; }
+.v-card--amber .v-card-title  { color: #b45309; }
+.v-card--red .v-card-title    { color: #b91c1c; }
+.v-card--purple .v-card-title { color: #6d28d9; }
+.v-card--teal .v-card-title   { color: #0f766e; }
+
+[data-md-color-scheme="slate"] .v-card--green .v-card-title,
+[data-md-color-scheme="slate"] .v-card-title { color: #86efac; }
+[data-md-color-scheme="slate"] .v-card--blue .v-card-title   { color: #7dd3fc; }
+[data-md-color-scheme="slate"] .v-card--amber .v-card-title  { color: #fcd34d; }
+[data-md-color-scheme="slate"] .v-card--red .v-card-title    { color: #fca5a5; }
+[data-md-color-scheme="slate"] .v-card--purple .v-card-title { color: #c4b5fd; }
+[data-md-color-scheme="slate"] .v-card--teal .v-card-title   { color: #5eead4; }
+
+.v-card p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.v-card ul {
+  margin: 0.35rem 0 0.1rem 0;
+  padding-left: 1.1rem;
+  font-size: 0.88rem;
+}
+
+/* 彩色 inline 標籤（強調分類、禁忌、重要數據） */
+.pill {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 700;
+  padding: 0.12rem 0.52rem;
+  border-radius: 999px;
+  vertical-align: middle;
+  margin-right: 0.3rem;
+}
+
+.pill-green  { background: rgba(46, 107, 62, 0.14); color: #166534; }
+.pill-blue   { background: rgba(2, 132, 199, 0.14); color: #075985; }
+.pill-amber  { background: rgba(217, 119, 6, 0.16); color: #92400e; }
+.pill-red    { background: rgba(220, 38, 38, 0.14); color: #991b1b; }
+.pill-purple { background: rgba(124, 58, 237, 0.14); color: #5b21b6; }
+
+[data-md-color-scheme="slate"] .pill-green  { background: rgba(74, 222, 128, 0.18); color: #86efac; }
+[data-md-color-scheme="slate"] .pill-blue   { background: rgba(56, 189, 248, 0.18); color: #7dd3fc; }
+[data-md-color-scheme="slate"] .pill-amber  { background: rgba(251, 191, 36, 0.2);  color: #fcd34d; }
+[data-md-color-scheme="slate"] .pill-red    { background: rgba(248, 113, 113, 0.2); color: #fca5a5; }
+[data-md-color-scheme="slate"] .pill-purple { background: rgba(167, 139, 250, 0.2); color: #c4b5fd; }
+
+/* 放大醒目關鍵數據 */
+.big-stat {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #2e6b3e;
+  line-height: 1.25;
+}
+
+.big-stat--red   { color: #dc2626; }
+.big-stat--blue  { color: #0284c7; }
+.big-stat--amber { color: #d97706; }
+
+[data-md-color-scheme="slate"] .big-stat       { color: #86efac; }
+[data-md-color-scheme="slate"] .big-stat--red  { color: #fca5a5; }
+[data-md-color-scheme="slate"] .big-stat--blue { color: #7dd3fc; }
+[data-md-color-scheme="slate"] .big-stat--amber{ color: #fcd34d; }
+
+/* 視覺時間軸（取代歷史年表） */
+.timeline {
+  position: relative;
+  margin: 1.1rem 0 1.5rem 0.5rem;
+  padding-left: 1.5rem;
+  border-left: 3px solid rgba(46, 107, 62, 0.35);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  background: var(--md-code-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -1.92rem;
+  top: 0.95rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--scout-green);
+  border: 2px solid var(--md-default-bg-color);
+}
+
+.timeline-year {
+  display: inline-block;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #ffffff;
+  background: var(--scout-green);
+  padding: 0.1rem 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.3rem;
+}
+
+.timeline-item p {
+  margin: 0.25rem 0 0 0;
+  font-size: 0.92rem;
+}
+
+@media screen and (max-width: 47.9375em) {
+  .v-cards,
+  .v-cards-3 {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+  .v-card {
+    padding: 0.8rem 0.9rem;
+  }
+}
+
 /* ===== 手機版深度適配（< 768px） ===== */
 @media screen and (max-width: 47.9375em) {
   .md-grid {

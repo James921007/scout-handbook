@@ -43,11 +43,31 @@
   <figcaption>圖 2：三種野外常用估測樹高、電桿與建物高度的方法（點擊可放大）</figcaption>
 </figure>
 
-| 方法 | 操作要領 | 簡易算法 |
-|---|---|---|
-| **一、比例棒／鉛筆法** | 請已知身高的助手站在樹旁；觀測者伸直手臂拿鉛筆，使筆尖對頭頂、拇指對腳底，再往上逐段量出整棵樹有幾段（N 段）。 | **樹高 ＝ 助手身高 × 段數 N** |
-| **二、日影比例法** | 晴天同時量出大樹的影長，以及垂直立地的童軍棍影長。 | **樹高 ＝ (樹影長 ÷ 棍影長) × 棍高** |
-| **三、45° 等腰直角法** | 用 45° 三角板（或將木棍露出長度調成與「眼睛到手」等長），後退直到視線沿斜邊剛好看到樹頂，量出與樹底的水平距離 D。 | **樹高 ＝ 水平距離 D ＋ 眼睛高度** |
+<div class="v-cards-3" markdown>
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">一、比例棒／鉛筆法</div>
+
+<span class="big-stat">樹高 ＝ 助手身高 × 段數 N</span>
+
+<span class="pill pill-green">操作要領</span> 請已知身高的助手站在樹旁；觀測者伸直手臂拿鉛筆，使筆尖對頭頂、拇指對腳底，再往上逐段量出整棵樹有幾段（N 段）。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">二、日影比例法</div>
+
+<span class="big-stat big-stat--amber">樹高 ＝ (樹影長 ÷ 棍影長) × 棍高</span>
+
+<span class="pill pill-amber">操作要領</span> 晴天同時量出大樹的影長，以及垂直立地的童軍棍影長，利用太陽平行光之相似三角形比例推算。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">三、45° 等腰直角法</div>
+
+<span class="big-stat big-stat--blue">樹高 ＝ 水平距離 D ＋ 眼睛高度</span>
+
+<span class="pill pill-blue">操作要領</span> 用 45° 三角板（或將木棍露出長度調成與「眼睛到手」等長），後退直到視線沿斜邊剛好看到樹頂，量出與樹底的水平距離 D。
+</div>
+</div>
 
 ---
 
@@ -144,11 +164,37 @@
   <figcaption>圖 6：定滑輪、動滑輪與複滑輪組受力方向、承重繩段數與省力原理對照。</figcaption>
 </figure>
 
-| 滑輪類型 | 省力效果（理想狀態，不計滑輪自重與繩索摩擦力） | 斥堠工程實務用途 |
-|---|---|---|
-| **定滑輪**（固定於高架） | 不省力（拉力 ＝ 物重） | **改變施力方向**，站地面向下拉繩即可升旗或吊掛器材。 |
-| **動滑輪**（隨重物移動） | **省力一半**（拉力 ＝ 物重的一半） | 兩股繩索共同承重，省力但拉繩長度為上升高度的 2 倍。 |
-| **複滑輪組**（定＋動組合） | **省力 n 倍**（n ＝ 承重繩段數） | 兼具**省力與向下拉繩**優勢，廣泛用於吊橋張緊與重物吊掛。 |
+<div class="v-cards-3" markdown>
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">定滑輪（固定於高架）</div>
+
+<span class="big-stat big-stat--blue">不省力（1×）</span>
+
+<span class="pill pill-amber">理想受力</span> 拉力 ＝ 物重
+
+<span class="pill pill-green">工程用途</span> **改變施力方向**，站地面向下拉繩即可升旗或吊掛器材。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">動滑輪（隨重物移動）</div>
+
+<span class="big-stat big-stat--blue">省力一半（2×）</span>
+
+<span class="pill pill-blue">理想受力</span> 拉力 ＝ 物重的一半
+
+<span class="pill pill-green">工程用途</span> 兩股繩索共同承重，省力但拉繩長度為上升高度的 2 倍。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">複滑輪組（定＋動組合）</div>
+
+<span class="big-stat big-stat--blue">省力 n 倍（n×）</span>
+
+<span class="pill pill-green">理想受力</span> n ＝ 承重繩段數
+
+<span class="pill pill-green">工程用途</span> 兼具**省力與向下拉繩**優勢，廣泛用於吊橋張緊與重物吊掛。
+</div>
+</div>
 
 *附註：上述省力公式均為理想狀態，不計滑輪自重與繩索摩擦力；實際斥堠工程作業須考量摩擦損耗並預留安全係數。*
 

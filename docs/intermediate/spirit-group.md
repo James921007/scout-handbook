@@ -19,21 +19,107 @@
 - **第二、隨時隨地扶助他人，服務社會**：不計較回報，在別人需要幫忙時主動伸出援手（例如主動禮讓博愛座、協助低年級同學、參與社區淨灘或資源回收）。
 - **第三、力求自己智識、品德、體格之健全**：持續充實知識、修養品格並鍛鍊強健體魄，讓自己有能力幫助更多人。
 
-#### 2. 童軍規律十二條的生活實踐對照
-| 規律 | 深層意涵 | 日常實踐案例 |
-| :--- | :--- | :--- |
-| **誠實** | 言行一致，不欺騙、不作弊，犯錯勇於承認 | 忘記帶作業時誠實向老師說明並補交，不抄襲同學作業 |
-| **忠孝** | 孝敬父母師長，忠於所負的責任與團隊 | 主動分擔家務、準時完成小隊分配的工作 |
-| **助人** | 樂於助人，不求回報，力行日行一善 | 幫行動不便的長輩提重物、主動拾起校園垃圾 |
-| **仁愛** | 友愛夥伴、尊重多元文化、愛護自然萬物 | 不霸凌同學、不隨意傷害流浪動物與校園植栽 |
-| **禮節** | 待人謙恭有禮，懂得進退應對 | 見到師長與鄰居主動問好，借物必先詢問並道謝 |
-| **公平** | 處事公正客觀，不偏私、遵守規則 | 遊戲與比賽遵守裁判判決，分配小隊工作公平輪流 |
-| **負責** | 勇於承擔分內事務，不推諉卸責 | 擔任值日生或小隊幹事時，確實完成任務再離開 |
-| **快樂** | 保持樂觀正向，遇到挫折不輕易氣餒 | 露營遇雨不抱怨，主動想辦法保護裝備並鼓勵夥伴 |
-| **勤儉** | 勤勞節儉，珍惜食物、水電與各種資源 | 吃飯不挑食不浪費、隨手關燈關水龍頭 |
-| **勇敢** | 面對困難與不公義時有勇氣堅持做對的事 | 看到同學被排擠時挺身而出，不盲從起鬨 |
-| **整潔** | 注重個人衛生、儀容端莊與環境清潔 | 維持制服整齊、整理自己書桌與營地環境 |
-| **公德** | 愛護公物、遵守公共秩序與社會規範 | 搭乘捷運排隊禮讓、在圖書館保持安靜 |
+#### 2. 童軍規律十二條的生活實踐
+
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">1. 誠實</div>
+
+<span class="pill pill-green">深層意涵</span> 言行一致，不欺騙、不作弊，犯錯勇於承認。
+
+<span class="pill pill-blue">日常實踐</span> 忘記帶作業時誠實向老師說明並補交，不抄襲同學作業。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">2. 忠孝</div>
+
+<span class="pill pill-green">深層意涵</span> 孝敬父母師長，忠於所負的責任與團隊。
+
+<span class="pill pill-blue">日常實踐</span> 主動分擔家務、準時完成小隊分配的工作。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">3. 助人</div>
+
+<span class="pill pill-green">深層意涵</span> 樂於助人，不求回報，力行日行一善。
+
+<span class="pill pill-blue">日常實踐</span> 幫行動不便的長輩提重物、主動拾起校園垃圾。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">4. 仁愛</div>
+
+<span class="pill pill-green">深層意涵</span> 友愛夥伴、尊重多元文化、愛護自然萬物。
+
+<span class="pill pill-blue">日常實踐</span> 不霸凌同學、不隨意傷害流浪動物與校園植栽。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">5. 禮節</div>
+
+<span class="pill pill-green">深層意涵</span> 待人謙恭有禮，懂得進退應對。
+
+<span class="pill pill-blue">日常實踐</span> 見到師長與鄰居主動問好，借物必先詢問並道謝。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">6. 公平</div>
+
+<span class="pill pill-green">深層意涵</span> 處事公正客觀，不偏私、遵守規則。
+
+<span class="pill pill-blue">日常實踐</span> 遊戲與比賽遵守裁判判決，分配小隊工作公平輪流。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">7. 負責</div>
+
+<span class="pill pill-green">深層意涵</span> 勇於承擔分內事務，不推諉卸責。
+
+<span class="pill pill-blue">日常實踐</span> 擔任值日生或小隊幹事時，確實完成任務再離開。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">8. 快樂</div>
+
+<span class="pill pill-green">深層意涵</span> 保持樂觀正向，遇到挫折不輕易氣餒。
+
+<span class="pill pill-blue">日常實踐</span> 露營遇雨不抱怨，主動想辦法保護裝備並鼓勵夥伴。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">9. 勤儉</div>
+
+<span class="pill pill-green">深層意涵</span> 勤勞節儉，珍惜食物、水電與各種資源。
+
+<span class="pill pill-blue">日常實踐</span> 吃飯不挑食不浪費、隨手關燈關水龍頭。
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">10. 勇敢</div>
+
+<span class="pill pill-green">深層意涵</span> 面對困難與不公義時有勇氣堅持做對的事。
+
+<span class="pill pill-blue">日常實踐</span> 看到同學被排擠時挺身而出，不盲從起鬨。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">11. 整潔</div>
+
+<span class="pill pill-green">深層意涵</span> 注重個人衛生、儀容端莊與環境清潔。
+
+<span class="pill pill-blue">日常實踐</span> 維持制服整齊、整理自己書桌與營地環境。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">12. 公德</div>
+
+<span class="pill pill-green">深層意涵</span> 愛護公物、遵守公共秩序與社會規範。
+
+<span class="pill pill-blue">日常實踐</span> 搭乘捷運排隊禮讓、在圖書館保持安靜。
+</div>
+
+</div>
 
 #### 3. 童軍銘言的實踐
 - **準備（Be Prepared）**：隨時在心理、知識與技能上做好準備，遇到突發狀況能冷靜應對（如出門前看天氣預報、隨身攜帶簡易急救小物）。
@@ -157,11 +243,37 @@
     能落實垃圾分類及住家環保。
 
 #### 1. 台灣垃圾三大分類原則
-| 分類 | 內容物範例 | 處理方式 |
-| :--- | :--- | :--- |
-| **一般垃圾** | 衛生紙、髒污塑膠袋、複合材質無法回收物、陶瓷碎片 | 裝入專用垃圾袋（依各縣市規定）交由垃圾車清運 |
-| **資源回收** | 廢紙類、乾淨塑膠容器（寶特瓶、便當盒）、鐵鋁罐、玻璃瓶、廢乾電池、廢燈管、3C 電子用品 | **先清洗、壓扁、分類**，避免殘留湯汁發臭；電池與玻璃須分開包裝防破裂短路 |
-| **廚餘** | **養豬廚餘**（熟食剩菜、肉類、米飯）與**堆肥廚餘**（果皮、茶葉渣、蛋殼、大骨，依縣市最新規定區分） | 瀝乾水分，不可混入牙籤、塑膠袋、免洗筷或衛生紙 |
+
+<div class="v-cards-3" markdown>
+
+<div class="v-card" style="border-left-color: #64748b;" markdown>
+<div class="v-card-title" style="color: var(--md-default-fg-color);">一般垃圾</div>
+
+<span class="pill" style="background: rgba(100, 116, 139, 0.16); color: var(--md-default-fg-color);">不可回收</span>
+
+- **內容物範例**：衛生紙、髒污塑膠袋、複合材質無法回收物、陶瓷碎片。
+- **處理方式**：裝入專用垃圾袋（依各縣市規定）交由垃圾車清運。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">資源回收</div>
+
+<span class="pill pill-blue">循環再生</span>
+
+- **內容物範例**：廢紙類、乾淨塑膠容器（寶特瓶、便當盒）、鐵鋁罐、玻璃瓶、廢乾電池、廢燈管、3C 電子用品。
+- **處理方式**：**先清洗、壓扁、分類**，避免殘留湯汁發臭；電池與玻璃須分開包裝防破裂短路。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">廚餘</div>
+
+<span class="pill pill-green">養豬／堆肥</span>
+
+- **內容物範例**：**養豬廚餘**（熟食剩菜、肉類、米飯）與**堆肥廚餘**（果皮、茶葉渣、蛋殼、大骨，依縣市最新規定區分）。
+- **處理方式**：瀝乾水分，不可混入牙籤、塑膠袋、免洗筷或衛生紙。
+</div>
+
+</div>
 
 #### 2. 住家環保與減塑實踐（5R 原則）
 - **Refuse（拒絕）**：自備環保杯、環保餐具與購物袋，拒絕一次性吸管與塑膠袋。

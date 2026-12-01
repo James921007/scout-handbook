@@ -21,20 +21,105 @@
 
 ### 2. 童軍規律（十二條標準原文）
 
-| 條次 | 德目 | 標準原文 | 日常實踐範例 |
-| :---: | :---: | :--- | :--- |
-| **一** | **誠實** | 為人之道，首在誠實，無論做事、說話、居心，均須真實不欺。 | 不抄襲、不說謊，做錯事勇於承認。 |
-| **二** | **忠孝** | 對國家須盡忠，對父母應盡孝。 | 敬愛國家與師長，主動分擔家務、關心長輩。 |
-| **三** | **助人** | 盡己之力，扶助他人，每日至少行一善事，不受酬，不居功。 | 主動讓座、協助同學搬重物，不求回報。 |
-| **四** | **仁愛** | 待朋友須親愛，待眾人須和善，對生命要尊重，對社會要關心，對大自然要維護。 | 愛護小動物與花草樹木，友善對待每個人。 |
-| **五** | **禮節** | 對人須有禮貌，凡應對進退，均應合乎規矩。 | 見師長主動問好，常說「請、謝謝、對不起」。 |
-| **六** | **公平** | 明事理、辨是非，待人公正，處事和平。 | 比賽遵守規則，不偏袒好友、不排擠他人。 |
-| **七** | **負責** | 信守承諾，克盡職責，遵守團體紀律，服從國家法令。 | 準時赴約，把小隊分配的工作確實完成。 |
-| **八** | **快樂** | 心常愉快，時露笑容，無論遇何困難，均應處之泰然。 | 遇到挫折不抱怨，用樂觀態度與夥伴一起克服。 |
-| **九** | **勤儉** | 好學力行，刻苦耐勞，不浪費時間，不妄用金錢。 | 珍惜食物與文具，妥善規劃讀書與休閒時間。 |
-| **十** | **勇敢** | 義所當為，毅然為之，不為利誘，不為威屈，成敗在所不計。 | 拒絕霸凌與不良誘惑，敢於說真話、做對的事。 |
-| **十一** | **整潔** | 身體、服裝、住所、用具須整齊清潔，言語須謹慎，心地須光明。 | 保持制服整齊、營地乾淨，不說髒話。 |
-| **十二** | **公德** | 愛惜公物，重視環保，勿因個人便利，妨害公眾。 | 落實垃圾分類、自備環保餐具，公共場合輕聲細語。 |
+<div class="v-cards-3" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title"><span class="pill pill-green">第一條</span> 誠實</div>
+
+**為人之道，首在誠實，無論做事、說話、居心，均須真實不欺。**
+
+<span class="pill pill-green">日常實踐</span> 不抄襲、不說謊，做錯事勇於承認。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title"><span class="pill pill-blue">第二條</span> 忠孝</div>
+
+**對國家須盡忠，對父母應盡孝。**
+
+<span class="pill pill-blue">日常實踐</span> 敬愛國家與師長，主動分擔家務、關心長輩。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title"><span class="pill pill-green">第三條</span> 助人</div>
+
+**盡己之力，扶助他人，每日至少行一善事，不受酬，不居功。**
+
+<span class="pill pill-green">日常實踐</span> 主動讓座、協助同學搬重物，不求回報。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title"><span class="pill pill-green">第四條</span> 仁愛</div>
+
+**待朋友須親愛，待眾人須和善，對生命要尊重，對社會要關心，對大自然要維護。**
+
+<span class="pill pill-green">日常實踐</span> 愛護小動物與花草樹木，友善對待每個人。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title"><span class="pill pill-purple">第五條</span> 禮節</div>
+
+**對人須有禮貌，凡應對進退，均應合乎規矩。**
+
+<span class="pill pill-purple">日常實踐</span> 見師長主動問好，常說「請、謝謝、對不起」。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title"><span class="pill pill-blue">第六條</span> 公平</div>
+
+**明事理、辨是非，待人公正，處事和平。**
+
+<span class="pill pill-blue">日常實踐</span> 比賽遵守規則，不偏袒好友、不排擠他人。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title"><span class="pill pill-amber">第七條</span> 負責</div>
+
+**信守承諾，克盡職責，遵守團體紀律，服從國家法令。**
+
+<span class="pill pill-amber">日常實踐</span> 準時赴約，把小隊分配的工作確實完成。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title"><span class="pill pill-amber">第八條</span> 快樂</div>
+
+**心常愉快，時露笑容，無論遇何困難，均應處之泰然。**
+
+<span class="pill pill-amber">日常實踐</span> 遇到挫折不抱怨，用樂觀態度與夥伴一起克服。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title"><span class="pill pill-green">第九條</span> 勤儉</div>
+
+**好學力行，刻苦耐勞，不浪費時間，不妄用金錢。**
+
+<span class="pill pill-green">日常實踐</span> 珍惜食物與文具，妥善規劃讀書與休閒時間。
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title"><span class="pill pill-red">第十條</span> 勇敢</div>
+
+**義所當為，毅然為之，不為利誘，不為威屈，成敗在所不計。**
+
+<span class="pill pill-red">日常實踐</span> 拒絕霸凌與不良誘惑，敢於說真話、做對的事。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title"><span class="pill pill-blue">第十一條</span> 整潔</div>
+
+**身體、服裝、住所、用具須整齊清潔，言語須謹慎，心地須光明。**
+
+<span class="pill pill-blue">日常實踐</span> 保持制服整齊、營地乾淨，不說髒話。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title"><span class="pill pill-green">第十二條</span> 公德</div>
+
+**愛惜公物，重視環保，勿因個人便利，妨害公眾。**
+
+<span class="pill pill-green">日常實踐</span> 落實垃圾分類、自備環保餐具，公共場合輕聲細語。
+</div>
+
+</div>
 
 ### 3. 童軍銘言
 
@@ -71,14 +156,45 @@
 
 ### 2. 中華民國童軍的歷史里程碑
 
-| 年份 | 重要歷史事件 |
-| :--- | :--- |
-| **1912 年（民國元年）2 月 25 日** | **嚴家麟**先生於湖北**武昌文華書院**號召學生組織中國第一支童軍團並舉行宣誓儀式。嚴家麟被尊為中華民國童軍創始人，每年 2 月 25 日亦定為「思源日（創始紀念日）」。 |
-| **1915 年（民國 4 年）** | 第二屆遠東運動會於上海舉行，各地童軍展現優異服務能力，促使全國各地學校紛紛成立童軍團，並成立「中華全國童子軍協會」。 |
-| **1926 年（民國 15 年）3 月 5 日** | 成立中國國民黨童子軍委員會，此為我國童軍節之歷史淵源；隨後於 **1934 年（民國 23 年）11 月 1 日**在南京正式成立**「中國童子軍總會」**（英文名稱 *Scouts of China*），並於 **1935 年（民國 24 年）**正式議決每年 **3 月 5 日**為「中華民國童軍節」。 |
-| **1937 年（民國 26 年）** | 正式加入世界童軍運動組織（WOSM），成為早期重要會員國之一（WOSM 建立於 1920–1922 年，我國非創始會員國）；同年抗戰爆發，童軍戰時服務團（如楊惠敏冒險獻旗四行倉庫）寫下英勇事蹟。 |
-| **1950 年（民國 39 年）** | 總會隨政府遷臺後在臺北復會，持續推動各級童軍教育與國際交流。 |
-| **2009 年（民國 98 年）6 月 7 日** | 經全國會員代表大會決議，正式將中文名稱更名為**「中華民國童軍總會」**（對外英文名稱維持 *Scouts of China*），並將「童子軍」統稱為「童軍」。 |
+<div class="timeline" markdown>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">1912 年（民國元年）2 月 25 日</span>
+
+**嚴家麟**先生於湖北**武昌文華書院**號召學生組織中國第一支童軍團並舉行宣誓儀式。嚴家麟被尊為中華民國童軍創始人，每年 2 月 25 日亦定為「思源日（創始紀念日）」。
+</div>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">1915 年（民國 4 年）</span>
+
+第二屆遠東運動會於上海舉行，各地童軍展現優異服務能力，促使全國各地學校紛紛成立童軍團，並成立「中華全國童子軍協會」。
+</div>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">1926 年（民國 15 年）3 月 5 日</span>
+
+成立中國國民黨童子軍委員會，此為我國童軍節之歷史淵源；隨後於 **1934 年（民國 23 年）11 月 1 日**在南京正式成立**「中國童子軍總會」**（英文名稱 *Scouts of China*），並於 **1935 年（民國 24 年）**正式議決每年 **3 月 5 日**為「中華民國童軍節」。
+</div>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">1937 年（民國 26 年）</span>
+
+正式加入世界童軍運動組織（WOSM），成為早期重要會員國之一（WOSM 建立於 1920–1922 年，我國非創始會員國）；同年抗戰爆發，童軍戰時服務團（如楊惠敏冒險獻旗四行倉庫）寫下英勇事蹟。
+</div>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">1950 年（民國 39 年）</span>
+
+總會隨政府遷臺後在臺北復會，持續推動各級童軍教育與國際交流。
+</div>
+
+<div class="timeline-item" markdown>
+<span class="timeline-year">2009 年（民國 98 年）6 月 7 日</span>
+
+經全國會員代表大會決議，正式將中文名稱更名為**「中華民國童軍總會」**（對外英文名稱維持 *Scouts of China*），並將「童子軍」統稱為「童軍」。
+</div>
+
+</div>
 
 ---
 
@@ -112,16 +228,48 @@
 
 童軍制服象徵平等、紀律與榮譽——穿上制服時，你的言行舉止代表全體童軍的形象。
 
-| 部位 | 佩戴項目 | 規範與說明 |
-| :--- | :--- | :--- |
-| **衣領** | **團領巾與領巾圈** | 宣誓入團後始可佩戴；領巾摺疊平整、兩端對稱，以領巾圈束於領口正中。 |
-| **左胸口袋中央** | **進程級別章** | 佩戴目前所獲最高進程章（如初級、中級、高級、獅級、長城級、國花級）。 |
-| **左胸口袋上方** | **世界童軍徽（世界章）** | 紫底白百合圓徽（WOSM 標誌），縫於左胸口袋正上方中央；服務年資星可置於其上。 |
-| **右胸口袋上方** | **中華民國國旗章／姓名條** | 國旗章縫於右胸口袋上方正中，可搭配所屬團名條或姓名條。 |
-| **右胸口袋中央** | **活動紀念章** | 總會、國際或大型露營活動布章，一次以佩戴 **1 枚**為原則。 |
-| **左袖上方** | **縣市章、團次章** | 由上而下依序為：緊貼肩線下方為**縣市章**，其下為**團次章**。 |
-| **右袖** | **小隊徽與專科章** | 右袖上方佩戴現行標準**小隊徽（小隊布章）**；**專科章**整齊排列於右袖中下方或佩戴於專科章佩帶上。 |
-| **雙肩** | **支部／職級肩章** | 雙肩肩帶佩戴支部色肩章（童軍為綠色）與職級條紋（**小隊長兩條、副小隊長一條**）。 |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">領部（衣領）</div>
+
+- <span class="pill pill-green">團領巾與領巾圈</span> 宣誓入團後始可佩戴；領巾摺疊平整、兩端對稱，以領巾圈束於領口正中。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">左胸（口袋上方與中央）</div>
+
+- <span class="pill pill-blue">左胸口袋上方</span> **世界童軍徽（世界章）**：紫底白百合圓徽（WOSM 標誌），縫於左胸口袋正上方中央；服務年資星可置於其上。
+- <span class="pill pill-green">左胸口袋中央</span> **進程級別章**：佩戴目前所獲最高進程章（如初級、中級、高級、獅級、長城級、國花級）。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">右胸（口袋上方與中央）</div>
+
+- <span class="pill pill-amber">右胸口袋上方</span> **中華民國國旗章／姓名條**：國旗章縫於右胸口袋上方正中，可搭配所屬團名條或姓名條。
+- <span class="pill pill-blue">右胸口袋中央</span> **活動紀念章**：總會、國際或大型露營活動布章，一次以佩戴 **1 枚**為原則。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">左袖（上方）</div>
+
+- <span class="pill pill-green">縣市章・團次章</span> 由上而下依序為：緊貼肩線下方為**縣市章**，其下為**團次章**。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">右袖（上方與中下方）</div>
+
+- <span class="pill pill-purple">小隊徽</span> 右袖上方佩戴現行標準**小隊徽（小隊布章）**。
+- <span class="pill pill-blue">專科章</span> **專科章**整齊排列於右袖中下方或佩戴於專科章佩帶上。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">雙肩（肩帶）</div>
+
+- <span class="pill pill-green">支部／職級肩章</span> 雙肩肩帶佩戴支部色肩章（童軍為綠色）與職級條紋（**小隊長兩條、副小隊長一條**）。
+</div>
+
+</div>
 
 *(註：左肩垂掛小隊色帶為早期承襲英國傳統做法，現行標準制服以右袖小隊徽為主；實際細節以中華民國童軍總會最新服裝規範及所屬團部規定為準。)*
 
@@ -144,11 +292,30 @@
   <figcaption>圖 3：童軍三指符號與全禮、半禮（諾言禮）、持棍禮示範圖</figcaption>
 </figure>
 
-| 敬禮名稱 | 標準動作要領 | 使用時機 |
-| :--- | :--- | :--- |
-| **全禮（三指禮）** | 立正站好，右手做三指符號，舉至**右眉梢**（掌心朝前微向內，上臂平舉、小臂自然斜上，不可貼臉）。 | 穿著童軍制服時，對國旗、團旗、師長、服務員或童軍夥伴行禮。 |
-| **半禮（諾言禮）** | 立正站好，右手做三指符號，舉至**與右肩同高**，掌心朝前。 | 舉行**宣誓儀式**、重溫童軍諾言、唱童軍歌，或未著全套制服（便服）致敬時。 |
-| **持棍禮** | 持棍立正時（右手握棍直立於右腳外側），**左手平舉過胸**，做三指符號橫觸於童軍棍上（掌心向下、手指伸直）。 | 手持童軍棍立正或行進中需要敬禮時。 |
+<div class="v-cards-3" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">全禮（三指禮）</div>
+
+- <span class="pill pill-green">動作要領</span> 立正站好，右手做三指符號，舉至**右眉梢**（掌心朝前微向內，上臂平舉、小臂自然斜上，不可貼臉）。
+- <span class="pill pill-blue">使用時機</span> 穿著童軍制服時，對國旗、團旗、師長、服務員或童軍夥伴行禮。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">半禮（諾言禮）</div>
+
+- <span class="pill pill-blue">動作要領</span> 立正站好，右手做三指符號，舉至**與右肩同高**，掌心朝前。
+- <span class="pill pill-purple">使用時機</span> 舉行**宣誓儀式**、重溫童軍諾言、唱童軍歌，或未著全套制服（便服）致敬時。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">持棍禮</div>
+
+- <span class="pill pill-amber">動作要領</span> 持棍立正時（右手握棍直立於右腳外側），**左手平舉過胸**，做三指符號橫觸於童軍棍上（掌心向下、手指伸直）。
+- <span class="pill pill-green">使用時機</span> 手持童軍棍立正或行進中需要敬禮時。
+</div>
+
+</div>
 
 ### 3. 童軍左握（Left Handshake）的含意
 

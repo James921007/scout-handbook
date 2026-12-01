@@ -65,12 +65,43 @@
   <figcaption>圖 2：高級童軍四項體能合格標準速查卡（伏地挺身、仰臥起坐、引體向上／跳繩、800 公尺耐力跑）與暖身提醒。</figcaption>
 </figure>
 
-| 項目 | 合格標準 | 正確動作要領 | 訓練建議 |
-| :--- | :--- | :--- | :--- |
-| **伏地挺身** | 標準 **10 次**<br>或跪膝 **20 次** | 雙手略寬於肩、核心收緊，**頭、背、臀、腿成一直線**（不可塌腰或翹臀）；下降時手肘微收約 45°，胸部貼近地面再推直。 | 若標準伏地挺身做不滿 10 下，可從「推牆」→「跪姿」循序漸進，每兩天做 3 組。 |
-| **仰臥起坐** | **10 次** | 屈膝雙腳平放地面，雙手輕交叉於胸前（**切勿雙手抱頭猛拉頸椎**）；吐氣時以腹部核心捲起使手肘觸及大腿／膝蓋，再緩慢躺回。 | 動作重質不重量，配合呼吸（起身吐氣、躺下吸氣）避免憋氣頭暈。 |
-| **引體向上 ／ 跳繩** | 引體向上 **3 次**<br>或 2 分鐘跳繩 **120 下** | **引體向上**：雙手正握單槓、全身不劇烈擺盪，拉至下巴超過槓面。<br>**跳繩**：前腳掌輕盈落地、手腕小幅度搖繩，維持每秒 1 下以上即可輕鬆達標。 | 多數夥伴選擇「2 分鐘跳繩 120 下」較容易穩定達標，考前每週練習 3 次、每次連續跳 2 分鐘建立節奏。 |
-| **800 公尺耐力跑** | 男：**4 分 30 秒**內<br>女：**5 分 30 秒**內 | 400 公尺標準操場共 **2 圈**。前 200 公尺切忌衝太快，維持穩定節奏（例如男生每圈約 2 分 05 秒、女生約 2 分 35 秒），最後 200 公尺再加速衝刺。 | 考前 4～6 週開始每週慢跑 2～3 次（每次 15 分鐘以上）建立心肺底氣，跑步時採「兩步一吸、兩步一吐」節奏呼吸，跑完記得緩和步行與伸展。 |
+<div class="v-cards" markdown>
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">💪 伏地挺身</div>
+
+標準 <span class="big-stat">10 次</span> ／ 跪膝 <span class="big-stat">20 次</span>
+
+- <span class="pill pill-green">動作要領</span> 雙手略寬於肩、核心收緊，**頭、背、臀、腿成一直線**（不可塌腰或翹臀）；下降時手肘微收約 45°，胸部貼近地面再推直。
+- <span class="pill pill-blue">訓練建議</span> 若標準伏地挺身做不滿 10 下，可從「推牆」→「跪姿」循序漸進，每兩天做 3 組。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">🧘 仰臥起坐</div>
+
+合格標準 <span class="big-stat big-stat--blue">10 次</span>
+
+- <span class="pill pill-green">動作要領</span> 屈膝雙腳平放地面，雙手輕交叉於胸前（**切勿雙手抱頭猛拉頸椎**）；吐氣時以腹部核心捲起使手肘觸及大腿／膝蓋，再緩慢躺回。
+- <span class="pill pill-blue">訓練建議</span> 動作重質不重量，配合呼吸（起身吐氣、躺下吸氣）避免憋氣頭暈。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">🪢 引體向上 ／ 跳繩</div>
+
+引體向上 <span class="big-stat big-stat--amber">3 次</span> ／ 2 分鐘跳繩 <span class="big-stat big-stat--amber">120 下</span>
+
+- <span class="pill pill-green">動作要領</span> **引體向上**：雙手正握單槓、全身不劇烈擺盪，拉至下巴超過槓面。**跳繩**：前腳掌輕盈落地、手腕小幅度搖繩，維持每秒 1 下以上即可輕鬆達標。
+- <span class="pill pill-blue">訓練建議</span> 多數夥伴選擇「2 分鐘跳繩 120 下」較容易穩定達標，考前每週練習 3 次、每次連續跳 2 分鐘建立節奏。
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">🏃 800 公尺耐力跑</div>
+
+男 <span class="big-stat big-stat--red">4 分 30 秒</span> ／ 女 <span class="big-stat big-stat--red">5 分 30 秒</span> 內
+
+- <span class="pill pill-green">動作要領</span> 400 公尺標準操場共 **2 圈**。前 200 公尺切忌衝太快，維持穩定節奏（例如男生每圈約 2 分 05 秒、女生約 2 分 35 秒），最後 200 公尺再加速衝刺。
+- <span class="pill pill-blue">訓練建議</span> 考前 4～6 週開始每週慢跑 2～3 次（每次 15 分鐘以上）建立心肺底氣，跑步時採「兩步一吸、兩步一吐」節奏呼吸，跑完記得緩和步行與伸展。
+</div>
+</div>
 
 ---
 

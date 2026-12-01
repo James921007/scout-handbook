@@ -36,16 +36,74 @@
 </figure>
 </div>
 
-### 常用追蹤記號對照表
+### 常用追蹤記號製作與意義
 
-| 記號名稱 | 粉筆／地面畫法 | 石頭製作法 | 樹枝製作法 | 草束製作法 | 意義與使用時機 |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **前進記號** | 畫一箭頭 `→` | 大石頭上疊一顆小石頭 | 枯枝擺成箭頭指向前方 | 將一把長草打結，草尖倒向前進方向 | 指示夥伴沿此方向繼續前進。 |
-| **向右轉／向左轉** | 折角箭頭 `↰` `↱` | 大石疊小石，再於**右側（或左側）**放一顆小石 | 枯枝擺出左轉或右轉折角 | 打結草束的草尖明確彎向右（或左）方 | 遇岔路或轉彎處指示行進方向。 |
-| **止步記號（此路不通）** | 畫大交叉 `✕` | 三顆石頭橫向排成一列阻路 | 兩根枯枝交叉擺成 `✕` | 兩束草交叉橫放於路口 | 告知後方夥伴「此路不通、切勿進入」。 |
-| **藏信記號** | 畫信封（或方框）＋箭頭＋數字（如 `□ → 5`） | 擺出方向石並於旁放對應數量的小石代表步數 | 樹枝圍成方框，旁放箭頭與步數小枝 | — | 表示沿箭頭方向走 **N 步**（如 5 步）藏有紙條或線索。 |
-| **我已回記號** | 圓圈正中加一點 `☉` | 用小石圍成圓圈，正中央放一顆石頭 | 樹枝圍成圓，中央插一小枝 | — | 表示「任務完成，我已返回營地／家」（亦刻於貝登堡爵士墓碑上）。 |
-| **危險記號** | 三角形內加驚嘆號 `⚠` | **三顆石頭垂直向上疊起**（由大到小） | 三根枯枝擺成三角形 | — | 警告前方有懸崖、落石、蜂窩、毒蛇或濕滑危險，務必減速警覺！ |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">前進記號</div>
+
+**意義與使用時機**：指示夥伴沿此方向繼續前進。
+
+- <span class="pill pill-green">粉筆／地面</span> 畫一箭頭 `→`
+- <span class="pill pill-blue">石頭</span> 大石頭上疊一顆小石頭
+- <span class="pill pill-amber">樹枝</span> 枯枝擺成箭頭指向前方
+- <span class="pill pill-purple">草束</span> 將一把長草打結，草尖倒向前進方向
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">向右轉／向左轉</div>
+
+**意義與使用時機**：遇岔路或轉彎處指示行進方向。
+
+- <span class="pill pill-green">粉筆／地面</span> 折角箭頭 `↰` `↱`
+- <span class="pill pill-blue">石頭</span> 大石疊小石，再於**右側（或左側）**放一顆小石
+- <span class="pill pill-amber">樹枝</span> 枯枝擺出左轉或右轉折角
+- <span class="pill pill-purple">草束</span> 打結草束的草尖明確彎向右（或左）方
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">止步記號（此路不通）</div>
+
+**意義與使用時機**：告知後方夥伴「此路不通、切勿進入」。
+
+- <span class="pill pill-green">粉筆／地面</span> 畫大交叉 `✕`
+- <span class="pill pill-blue">石頭</span> 三顆石頭橫向排成一列阻路
+- <span class="pill pill-amber">樹枝</span> 兩根枯枝交叉擺成 `✕`
+- <span class="pill pill-purple">草束</span> 兩束草交叉橫放於路口
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">藏信記號</div>
+
+**意義與使用時機**：表示沿箭頭方向走 **N 步**（如 5 步）藏有紙條或線索。
+
+- <span class="pill pill-green">粉筆／地面</span> 畫信封（或方框）＋箭頭＋數字（如 `□ → 5`）
+- <span class="pill pill-blue">石頭</span> 擺出方向石並於旁放對應數量的小石代表步數
+- <span class="pill pill-amber">樹枝</span> 樹枝圍成方框，旁放箭頭與步數小枝
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">我已回記號</div>
+
+**意義與使用時機**：表示「任務完成，我已返回營地／家」（亦刻於貝登堡爵士墓碑上）。
+
+- <span class="pill pill-green">粉筆／地面</span> 圓圈正中加一點 `☉`
+- <span class="pill pill-blue">石頭</span> 用小石圍成圓圈，正中央放一顆石頭
+- <span class="pill pill-amber">樹枝</span> 樹枝圍成圓，中央插一小枝
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">危險記號</div>
+
+**意義與使用時機**：警告前方有懸崖、落石、蜂窩、毒蛇或濕滑危險，務必減速警覺！
+
+- <span class="pill pill-green">粉筆／地面</span> 三角形內加驚嘆號 `⚠`
+- <span class="pill pill-red">石頭</span> **三顆石頭垂直向上疊起**（由大到小）
+- <span class="pill pill-amber">樹枝</span> 三根枯枝擺成三角形
+</div>
+
+</div>
 
 ### 野外佈設追蹤記號的 4 大守則
 
@@ -70,16 +128,65 @@
 
 當指揮者需要無聲指揮隊伍或環境吵雜時，透過明確的手臂動作下達隊形與管制指令：
 
-| 指令名稱 | 指揮者手勢動作 | 隊員反應動作 |
-| :--- | :--- | :--- |
-| **成橫隊** | 雙臂向左右水平伸直，掌心朝前。 | 迅速面向指揮者排成一列橫隊。 |
-| **成縱隊** | 雙臂向前水平伸直，掌心相對平行。 | 各小隊面向指揮者排成直列縱隊。 |
-| **成馬蹄形（U 字形）** | 雙臂自然下垂於身側，略向前微張呈倒 U 弧形。 | 全團圍成開口朝向指揮者的馬蹄形。 |
-| **成圓形** | 右手高舉過頭，順時針在頭頂畫圓圈。 | 以指揮者為圓心，迅速圍成一個大圓圈。 |
-| **安靜／注意** | **高舉右手做童軍三指符號**，保持靜默。 | 凡看見者立即停止說話、舉起右手三指符號並注視指揮者，直到全場安靜。 |
-| **解散** | 雙臂於胸前交叉後，迅速向左右上方揮開。 | 結束集合，自由活動或依指示帶開。 |
-| **向前進／靠近** | 單手舉起，掌心朝內向自己方向連續招手。 | 全隊保持隊形向指揮者靠近。 |
-| **停止／立定** | 單手高舉過頭，掌心朝前（五指併攏）靜止不動。 | 行進中的隊伍立刻停止前進。 |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">成橫隊</div>
+
+- <span class="pill pill-green">指揮手勢</span> 雙臂向左右水平伸直，掌心朝前。
+- <span class="pill pill-blue">隊員反應</span> 迅速面向指揮者排成一列橫隊。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">成縱隊</div>
+
+- <span class="pill pill-blue">指揮手勢</span> 雙臂向前水平伸直，掌心相對平行。
+- <span class="pill pill-green">隊員反應</span> 各小隊面向指揮者排成直列縱隊。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">成馬蹄形（U 字形）</div>
+
+- <span class="pill pill-green">指揮手勢</span> 雙臂自然下垂於身側，略向前微張呈倒 U 弧形。
+- <span class="pill pill-blue">隊員反應</span> 全團圍成開口朝向指揮者的馬蹄形。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">成圓形</div>
+
+- <span class="pill pill-purple">指揮手勢</span> 右手高舉過頭，順時針在頭頂畫圓圈。
+- <span class="pill pill-blue">隊員反應</span> 以指揮者為圓心，迅速圍成一個大圓圈。
+</div>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">安靜／注意</div>
+
+- <span class="pill pill-amber">指揮手勢</span> **高舉右手做童軍三指符號**，保持靜默。
+- <span class="pill pill-green">隊員反應</span> 凡看見者立即停止說話、舉起右手三指符號並注視指揮者，直到全場安靜。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">解散</div>
+
+- <span class="pill pill-blue">指揮手勢</span> 雙臂於胸前交叉後，迅速向左右上方揮開。
+- <span class="pill pill-purple">隊員反應</span> 結束集合，自由活動或依指示帶開。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">向前進／靠近</div>
+
+- <span class="pill pill-green">指揮手勢</span> 單手舉起，掌心朝內向自己方向連續招手。
+- <span class="pill pill-blue">隊員反應</span> 全隊保持隊形向指揮者靠近。
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">停止／立定</div>
+
+- <span class="pill pill-red">指揮手勢</span> 單手高舉過頭，掌心朝前（五指併攏）靜止不動。
+- <span class="pill pill-amber">隊員反應</span> 行進中的隊伍立刻停止前進。
+</div>
+
+</div>
 
 ### (2) 常用警笛訊號（Whistle Signals）
 
@@ -90,14 +197,57 @@
 
 警笛訊號以「**長音（▬，約 1.5～2 秒）**」與「**短音（●，約 0.3 秒）**」的節奏組合傳遞命令：
 
-| 訊號名稱 | 節奏記號 | 吹法說明 | 隊員應有行動 |
-| :--- | :---: | :--- | :--- |
-| **注意（靜肅）** | `▬` | 一長音 | 立即停止手邊工作與交談，面向吹哨者立正聽候指示。 |
-| **全體集合** | `● ● ● ●` | 連續短音 | 立即放下手邊事務，跑步至指揮者指定地點集合。 |
-| **小隊長集合** | `● ● ● ▬` | 三短一長 | 各小隊小隊長迅速出列至指揮者處集合聽令。 |
-| **副小隊長集合** | `● ● ▬` | 二短一長 | 各小隊副小隊長迅速出列集合。 |
-| **緊急／求救訊號** | `● ● ● ▬ ▬ ▬ ● ● ●` | 三短、三長、三短（國際 SOS） | 發生緊急事故或遇險求救！全體立即停止活動，依安全程序應變或趕赴救援。 |
-| **解散** | `▬ ● ●` | 一長二短（依各團慣例） | 活動結束或原地解散。 |
+<div class="v-cards" markdown>
+
+<div class="v-card v-card--amber" markdown>
+<div class="v-card-title">注意（靜肅）</div>
+
+<span class="big-stat big-stat--amber">▬</span>　<span class="pill pill-amber">一長音</span>
+
+立即停止手邊工作與交談，面向吹哨者立正聽候指示。
+</div>
+
+<div class="v-card v-card--green" markdown>
+<div class="v-card-title">全體集合</div>
+
+<span class="big-stat">● ● ● ●</span>　<span class="pill pill-green">連續短音</span>
+
+立即放下手邊事務，跑步至指揮者指定地點集合。
+</div>
+
+<div class="v-card v-card--blue" markdown>
+<div class="v-card-title">小隊長集合</div>
+
+<span class="big-stat big-stat--blue">● ● ● ▬</span>　<span class="pill pill-blue">三短一長</span>
+
+各小隊小隊長迅速出列至指揮者處集合聽令。
+</div>
+
+<div class="v-card v-card--teal" markdown>
+<div class="v-card-title">副小隊長集合</div>
+
+<span class="big-stat big-stat--blue">● ● ▬</span>　<span class="pill pill-blue">二短一長</span>
+
+各小隊副小隊長迅速出列集合。
+</div>
+
+<div class="v-card v-card--red" markdown>
+<div class="v-card-title">緊急／求救訊號 <span class="pill pill-red">SOS</span></div>
+
+<span class="big-stat big-stat--red">● ● ● ▬ ▬ ▬ ● ● ●</span>　<span class="pill pill-red">三短、三長、三短（國際 SOS）</span>
+
+發生緊急事故或遇險求救！全體立即停止活動，依安全程序應變或趕赴救援。
+</div>
+
+<div class="v-card v-card--purple" markdown>
+<div class="v-card-title">解散</div>
+
+<span class="big-stat">▬ ● ●</span>　<span class="pill pill-purple">一長二短（依各團慣例）</span>
+
+活動結束或原地解散。
+</div>
+
+</div>
 
 !!! tip "警笛使用禮儀"
     警笛是童軍指揮與緊急求救的重要工具，平時**絕不可無故亂吹嬉戲**，以免造成夥伴誤判或「放羊的孩子」效應，延誤真正緊急狀況的應變！
