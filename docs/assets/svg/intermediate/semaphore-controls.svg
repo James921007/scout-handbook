@@ -74,18 +74,37 @@
     <text x="0" y="74" text-anchor="middle" fill="#b91c1c" font-size="13">連續打出數次 5 (E)</text>
   </g>
 
-  <!-- 5. End -->
+  <!-- 5. End (International Standard AR) -->
   <g transform="translate(785, 152)">
     <rect x="-80" y="-92" width="160" height="184" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.4" rx="9"/>
-    <use href="#scoutBodyCtrl"/>
-    <line x1="-8" y1="-24" x2="26" y2="-62" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="26,-62 14,-50 26,-50" fill="#dc2626"/>
-    <polygon points="26,-62 14,-50 14,-62" fill="#facc15"/>
-    <line x1="8" y1="-24" x2="-26" y2="-62" stroke="#0f172a" stroke-width="3" stroke-linecap="round"/>
-    <polygon points="-26,-62 -14,-50 -26,-50" fill="#dc2626"/>
-    <polygon points="-26,-62 -14,-50 -14,-62" fill="#facc15"/>
-    <path d="M-24,-72 Q0,-84 24,-72" fill="none" stroke="#7c3aed" stroke-width="2" stroke-dasharray="3,2"/>
+    <!-- A & R labels -->
+    <rect x="-57" y="-82" width="26" height="18" rx="5" fill="#7c3aed"/>
+    <text x="-44" y="-69" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">A</text>
+    <rect x="23" y="-82" width="26" height="18" rx="5" fill="#7c3aed"/>
+    <text x="36" y="-69" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="700">R</text>
+    <!-- Sequence arrow A -> R -->
+    <line x1="-22" y1="-26" x2="-10" y2="-26" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round"/>
+    <polygon points="-11,-31 -3,-26 -11,-21" fill="#7c3aed"/>
+    <!-- Mini-scout 1: A (R 7:30, L 6:00) -->
+    <g transform="translate(-44, -12) scale(0.65)">
+      <use href="#scoutBodyCtrl"/>
+      <line x1="-8" y1="-22" x2="-38" y2="8" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round"/>
+      <polygon points="-38,8 -22,-8 -38,-8" fill="#dc2626"/>
+      <polygon points="-38,8 -22,-8 -22,8" fill="#facc15"/>
+      <line x1="6" y1="-22" x2="6" y2="16" stroke="#64748b" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <!-- Mini-scout 2: R (R 9:00, L 3:00) -->
+    <g transform="translate(36, -12) scale(0.65)">
+      <use href="#scoutBodyCtrl"/>
+      <line x1="-8" y1="-22" x2="-50" y2="-22" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round"/>
+      <polygon points="-50,-22 -30,-22 -50,-2" fill="#dc2626"/>
+      <polygon points="-30,-22 -30,-2 -50,-2" fill="#facc15"/>
+      <line x1="8" y1="-22" x2="50" y2="-22" stroke="#0f172a" stroke-width="3.6" stroke-linecap="round"/>
+      <polygon points="50,-22 30,-22 50,-2" fill="#dc2626"/>
+      <polygon points="30,-22 30,-2 50,-2" fill="#facc15"/>
+    </g>
+    <text x="0" y="24" text-anchor="middle" fill="#6d28d9" font-size="11.5" font-weight="600">A(7:30) → R(雙平舉)</text>
     <text x="0" y="50" text-anchor="middle" fill="#5b21b6" font-size="15" font-weight="700">發信完畢／結束</text>
-    <text x="0" y="74" text-anchor="middle" fill="#6d28d9" font-size="13">頭頂交叉揮・待回 C</text>
+    <text x="0" y="74" text-anchor="middle" fill="#6d28d9" font-size="12.5">依序打 AR、待回 R/C</text>
   </g>
 </svg>

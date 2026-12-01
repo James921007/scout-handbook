@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 358" width="840" height="358" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
   <!-- Background -->
-  <rect width="840" height="340" fill="#f8fafc" rx="12"/>
-  <rect x="0.5" y="0.5" width="839" height="339" fill="none" stroke="#e2e8f0" rx="12"/>
+  <rect width="840" height="358" fill="#f8fafc" rx="12"/>
+  <rect x="0.5" y="0.5" width="839" height="357" fill="none" stroke="#e2e8f0" rx="12"/>
 
   <!-- Header -->
   <rect x="0" y="0" width="840" height="46" fill="#b45309" rx="12"/>
@@ -151,6 +151,7 @@
   </g>
 
   <!-- Bottom Principle Strip -->
-  <rect x="16" y="302" width="808" height="28" fill="#fef3c7" stroke="#fcd34d" rx="6"/>
-  <text x="420" y="321" text-anchor="middle" fill="#78350f" font-size="13.5" font-weight="700">口訣：平放手錶、時針對太陽，時針與 12 點「較小夾角」平分線＝正南 (S)（24 小時制：時數折半對太陽，12 指北方）</text>
+  <rect x="16" y="302" width="808" height="44" fill="#fef3c7" stroke="#fcd34d" rx="6"/>
+  <text x="420" y="320" text-anchor="middle" fill="#78350f" font-size="13.5" font-weight="700">口訣：平放手錶、時針對太陽，時針與 12 點「較小夾角」平分線＝正南 (S)</text>
+  <text x="420" y="339" text-anchor="middle" fill="#92400e" font-size="12.5" font-weight="600">（適用於 06:00～18:00；上午順時針、下午逆時針取夾角｜24 小時制：時數折半對太陽，12 指北方）</text>
 </svg>

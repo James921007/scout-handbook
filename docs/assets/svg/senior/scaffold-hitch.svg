@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 320" width="840" height="320" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+  <!-- 外框底板 -->
+  <rect width="840" height="320" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="420" y="33" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">鞦韆結（Scaffold Hitch / 吊板結）三步驟圖解</text>
+
+  <!-- ==================== 步驟一：平繞木板兩圈 ==================== -->
+  <rect x="18" y="48" width="256" height="256" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="30" y="58" width="232" height="26" rx="13" fill="#1d4ed8"/>
+  <text x="146" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">① 繩索平繞木板兩圈</text>
+
+  <!-- 步驟一插圖區 -->
+  <rect x="30" y="92" width="232" height="138" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
+
+  <!-- 背面繞回之繩段（位於木板後方） -->
+  <path d="M114,182 Q122,196 138,144" fill="none" stroke="#1e3a8a" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M148,182 Q156,196 172,144" fill="none" stroke="#991b1b" stroke-width="4.5" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- 立體木板 -->
+  <polygon points="50,148 214,148 232,166 68,166" fill="#fde68a" stroke="#b45309" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="68,166 232,166 232,182 68,182" fill="#d97706" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <polygon points="50,148 68,166 68,182 50,164" fill="#b45309" stroke="#78350f" stroke-width="1.8" stroke-linejoin="round"/>
+  <!-- 木紋細節 -->
+  <line x1="74" y1="156" x2="210" y2="156" stroke="#d97706" stroke-width="1" opacity="0.5"/>
+  <line x1="84" y1="161" x2="218" y2="161" stroke="#d97706" stroke-width="1" opacity="0.4"/>
+
+  <!-- 繩段 1（左側主繩，深藍） -->
+  <path d="M98,104 L98,148 L114,166 L114,184" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98,104 L98,148 L114,166 L114,184" fill="none" stroke="#1d4ed8" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 繩段 2（中間繩段，中藍） -->
+  <path d="M134,148 L150,166 L150,184" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M134,148 L150,166 L150,184" fill="none" stroke="#2563eb" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 繩段 3（右側繩段，醒目紅，尾端向右延伸） -->
+  <path d="M170,148 L186,166 L186,184 Q186,198 206,198 L244,198" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170,148 L186,166 L186,184 Q186,198 206,198 L244,198" fill="none" stroke="#dc2626" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- 步驟一標註文字 -->
+  <text x="64" y="118" text-anchor="middle" font-size="12" font-weight="700" fill="#1e40af">主繩</text>
+  <line x1="80" y1="114" x2="94" y2="114" stroke="#1e40af" stroke-width="1.5"/>
+  <text x="136" y="130" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">中段</text>
+  <text x="206" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">右側繩段</text>
+  <line x1="196" y1="127" x2="178" y2="146" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="146" y="218" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">板面平繞兩圈（形成左、中、右三股）</text>
+
+  <!-- 步驟一底部文字 -->
+  <text x="146" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">平整纏繞木板兩圈</text>
+  <text x="146" y="273" text-anchor="middle" font-size="12.5" fill="#475569">主繩預留吊掛長度向上，</text>
+  <text x="146" y="292" text-anchor="middle" font-size="12.5" fill="#475569">右側繩尾預留足夠長度收尾</text>
+
+  <!-- 流程箭頭 1 -> 2 -->
+  <polygon points="278,162 289,170 278,178" fill="#64748b"/>
+
+  <!-- ==================== 步驟二：右段跨中翻套至板底 ==================== -->
+  <rect x="292" y="48" width="256" height="256" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="304" y="58" width="232" height="26" rx="13" fill="#c2410c"/>
+  <text x="420" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">② 右段跨中翻套托底</text>
+
+  <!-- 步驟二插圖區 -->
+  <rect x="304" y="92" width="232" height="138" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
+
+  <!-- 上半：木板俯視動作（右段跨過中段並翻套至板端下方） -->
+  <text x="420" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#c2410c">右段跨過中段 → 翻套至左板端下方</text>
+  <rect x="352" y="128" width="144" height="28" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+  <!-- 左繩段與中繩段 -->
+  <line x1="384" y1="123" x2="384" y2="161" stroke="#1d4ed8" stroke-width="4.5" stroke-linecap="round"/>
+  <line x1="422" y1="123" x2="422" y2="161" stroke="#2563eb" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- 右側紅色繩段跨過中段上方、往左翻套板端 -->
+  <path d="M460,161 C460,141 428,134 394,137 C356,141 336,135 338,148 C340,157 352,161 368,161" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round"/>
+  <path d="M460,161 C460,141 428,134 394,137 C356,141 336,135 338,148 C340,157 352,161 368,161" fill="none" stroke="#dc2626" stroke-width="4.6" stroke-linecap="round"/>
+  <!-- 紅色翻套方向箭頭（完全位於木板與繩段上方，不交叉） -->
+  <path d="M454,119 Q400,111 344,124" fill="none" stroke="#dc2626" stroke-width="2" stroke-dasharray="4,2"/>
+  <polygon points="349,127 338,125 346,119" fill="#dc2626"/>
+
+  <!-- 下半：板底透視示意（十字交叉托底） -->
+  <rect x="352" y="174" width="144" height="32" rx="4" fill="#fef3c7" stroke="#d97706" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <!-- 板底十字交叉繩（藍＋紅交叉托住木板） -->
+  <line x1="376" y1="172" x2="468" y2="208" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="376" y1="172" x2="468" y2="208" stroke="#1d4ed8" stroke-width="4.4" stroke-linecap="round"/>
+  <line x1="468" y1="172" x2="376" y2="208" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+  <line x1="468" y1="172" x2="376" y2="208" stroke="#dc2626" stroke-width="4.4" stroke-linecap="round"/>
+  <text x="424" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">▲ 板底視角：形成十字交叉托底</text>
+
+  <!-- 步驟二底部文字 -->
+  <text x="420" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">板底十字交叉托底</text>
+  <text x="420" y="273" text-anchor="middle" font-size="12.5" fill="#475569">右側繩段跨過中段並翻套板端，</text>
+  <text x="420" y="292" text-anchor="middle" font-size="12.5" fill="#475569">於木板底部交叉鎖固不側滑</text>
+
+  <!-- 流程箭頭 2 -> 3 -->
+  <polygon points="552,162 563,170 552,178" fill="#64748b"/>
+
+  <!-- ==================== 步驟三：正上方稱人結收尾 ==================== -->
+  <rect x="566" y="48" width="256" height="256" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="578" y="58" width="232" height="26" rx="13" fill="#15803d"/>
+  <text x="694" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">③ 上方稱人結收尾成吊環</text>
+
+  <!-- 步驟三插圖區 -->
+  <rect x="578" y="92" width="232" height="138" rx="8" fill="#f0fdf4" stroke="#bbf7d0" stroke-width="1.2"/>
+
+  <!-- 向上懸吊箭頭與中軸虛線 -->
+  <line x1="694" y1="126" x2="694" y2="102" stroke="#15803d" stroke-width="4.2" stroke-linecap="round"/>
+  <polygon points="688,106 694,95 700,106" fill="#15803d"/>
+  <text x="748" y="108" text-anchor="middle" font-size="11.5" font-weight="700" fill="#15803d">向上懸吊</text>
+
+  <!-- 中軸基準虛線 -->
+  <line x1="694" y1="146" x2="694" y2="212" stroke="#16a34a" stroke-width="1.3" stroke-dasharray="3,3" opacity="0.7"/>
+
+  <!-- 兩側斜上承重吊繩（成平衡等腰三角形） -->
+  <path d="M694,140 L638,194 L638,208 L750,208 L750,194 L694,140" fill="none" stroke="#1d4ed8" stroke-width="4.2" stroke-linejoin="round"/>
+  <!-- 木板底部雙托繩補強線 -->
+  <line x1="638" y1="208" x2="750" y2="208" stroke="#dc2626" stroke-width="3.2" stroke-dasharray="8,4"/>
+
+  <!-- 水平木板（正面端視） -->
+  <rect x="630" y="191" width="128" height="15" rx="3" fill="#fde68a" stroke="#b45309" stroke-width="1.8"/>
+  <line x1="646" y1="198" x2="742" y2="198" stroke="#d97706" stroke-width="1" opacity="0.5"/>
+
+  <!-- 稱人結結體（於木板正上方中軸線） -->
+  <circle cx="694" cy="136" r="10" fill="#dcfce7" stroke="#15803d" stroke-width="2.6"/>
+  <path d="M686,133 Q694,124 702,135 Q694,146 686,139" fill="none" stroke="#dc2626" stroke-width="3.4" stroke-linecap="round"/>
+  <!-- 稱人結標註 -->
+  <rect x="716" y="125" width="84" height="22" rx="6" fill="#ffffff" stroke="#16a34a" stroke-width="1.2"/>
+  <text x="758" y="140" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">稱人結收尾</text>
+  <line x1="716" y1="136" x2="705" y2="136" stroke="#16a34a" stroke-width="1.6"/>
+
+  <!-- 平衡標註 -->
+  <text x="694" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">受力在中軸線，水平平衡不翻轉</text>
+
+  <!-- 步驟三底部文字 -->
+  <text x="694" y="252" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">稱人結收尾成平衡吊環</text>
+  <text x="694" y="273" text-anchor="middle" font-size="12.5" fill="#475569">兩股拉緊於木板正上方打稱人結，</text>
+  <text x="694" y="292" text-anchor="middle" font-size="12.5" fill="#475569">吊掛鞦韆板或跳板穩固不傾倒</text>
+</svg>

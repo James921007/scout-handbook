@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" width="860" height="360" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
   <!-- 外框底板 -->
   <rect width="860" height="360" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
-  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#14532d">無痕山林（Leave No Trace, LNT）七大原則</text>
+  <text x="430" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#14532d">無痕山林（Leave No Trace, LNT）七大準則</text>
 
   <!-- ==================== 上排 4 張圖卡 (y=50, h=142, w=193, gap=16) ==================== -->
 
-  <!-- 原則 1：事前充分規劃與準備 (x=20) -->
+  <!-- 準則 1：事前充分的規劃與準備 (x=20) -->
   <rect x="20" y="50" width="193" height="142" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.6"/>
   <circle cx="44" cy="74" r="14" fill="#15803d"/>
   <text x="44" y="80" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">1</text>
@@ -15,7 +15,7 @@
   <line x1="172" y1="77" x2="188" y2="77" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
   <line x1="172" y1="85" x2="183" y2="85" stroke="#15803d" stroke-width="2" stroke-linecap="round"/>
 
-  <text x="32" y="114" font-size="14.5" font-weight="700" fill="#0f172a">事前充分規劃與準備</text>
+  <text x="32" y="114" font-size="14.5" font-weight="700" fill="#0f172a">事前充分的規劃與準備</text>
   <text x="32" y="137" font-size="12" fill="#334155">• 查明法規、天氣與路線</text>
   <text x="32" y="157" font-size="12" fill="#334155">• 重包食材減少山林垃圾</text>
   <text x="32" y="179" font-size="10.5" fill="#64748b">Plan Ahead and Prepare</text>
@@ -55,7 +55,7 @@
   <path d="M798,89 Q796,65 820,62 Q822,84 798,89 Z" fill="#d9f99d" stroke="#4d7c0f" stroke-width="1.8"/>
   <line x1="794" y1="92" x2="813" y2="70" stroke="#4d7c0f" stroke-width="1.8" stroke-linecap="round"/>
 
-  <text x="659" y="114" font-size="14.5" font-weight="700" fill="#0f172a">保持環境原有風貌</text>
+  <text x="659" y="114" font-size="14.5" font-weight="700" fill="#0f172a">保持環境原有的風貌</text>
   <text x="659" y="137" font-size="12" fill="#334155">• 不摘花木、不帶走石貝</text>
   <text x="659" y="157" font-size="12" fill="#334155">• 不在樹幹與岩壁上刻字</text>
   <text x="659" y="179" font-size="10.5" fill="#64748b">Leave What You Find</text>
@@ -103,7 +103,7 @@
   <circle cx="822" cy="224" r="5" fill="#1d4ed8"/>
   <path d="M814,242 Q814,232 822,232 Q830,232 830,242 Z" fill="#bfdbfe" stroke="#1d4ed8" stroke-width="1.4"/>
 
-  <text x="626" y="236" font-size="15" font-weight="700" fill="#0f172a">考量其他使用者</text>
+  <text x="626" y="236" font-size="15" font-weight="700" fill="#0f172a">考量其他的使用者</text>
   <text x="590" y="270" font-size="12.5" fill="#334155">• 狹窄山徑禮讓上坡山友優先通行</text>
   <text x="590" y="294" font-size="12.5" fill="#334155">• 營地夜間放低音量，維護山林寧靜</text>
   <text x="590" y="322" font-size="11" fill="#64748b">Be Considerate of Other Visitors</text>

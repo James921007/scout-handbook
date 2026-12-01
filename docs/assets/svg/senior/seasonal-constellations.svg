@@ -8,40 +8,54 @@
   <rect x="22" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
   <rect x="34" y="56" width="170" height="26" rx="13" fill="#166534"/>
   <text x="119" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">春季（3～5 月）</text>
-  <!-- 春季大曲線示意 -->
-  <polyline points="48,118 68,112 88,114 106,126 102,144 82,142 88,114" fill="none" stroke="#86efac" stroke-width="1.8"/>
-  <path d="M48,118 Q84,96 144,108 Q174,116 190,144" fill="none" stroke="#fde047" stroke-width="1.8" stroke-dasharray="4,3"/>
-  <!-- 獅子座鐮刀小圖 -->
-  <path d="M138,144 Q130,130 144,126 Q156,126 156,138 L156,154" fill="none" stroke="#93c5fd" stroke-width="1.5"/>
+  <!-- 北斗七星（勺斗 4 顆 + 勺柄 3 顆 = 7 顆星）與向外延伸之春季大曲線 -->
+  <!-- 勺斗：天樞(40,104) - 天璇(38,128) - 天璣(62,130) - 天權(66,110) -->
+  <polygon points="40,104 38,128 62,130 66,110" fill="none" stroke="#86efac" stroke-width="1.7"/>
+  <!-- 勺柄：天權(66,110) - 玉衡(84,104) - 開陽(101,100) - 搖光(117,107) -->
+  <polyline points="66,110 84,104 101,100 117,107" fill="none" stroke="#86efac" stroke-width="1.7"/>
+  <!-- 春季大曲線：由勺柄末端搖光向外延伸（遠離勺斗）至大角星、角宿一 -->
+  <path d="M117,107 Q138,114 156,124 Q173,136 186,154" fill="none" stroke="#fde047" stroke-width="1.8" stroke-dasharray="4,3"/>
+  <!-- 獅子座鐮刀（反問號）小圖 -->
+  <polyline points="116,142 110,136 100,138 96,146 102,155 103,164" fill="none" stroke="#93c5fd" stroke-width="1.4"/>
   <g fill="#fef08a">
-    <circle cx="48" cy="118" r="3.2"/><circle cx="68" cy="112" r="3.2"/><circle cx="88" cy="114" r="3.2"/>
-    <circle cx="106" cy="126" r="3.2"/><circle cx="102" cy="144" r="3.2"/><circle cx="82" cy="142" r="3.2"/>
-    <circle cx="144" cy="108" r="4.5" fill="#fb923c"/>
-    <circle cx="190" cy="144" r="4.2" fill="#93c5fd"/>
+    <!-- 勺斗 4 顆星 -->
+    <circle cx="40" cy="104" r="3.2"/><circle cx="38" cy="128" r="3.2"/>
+    <circle cx="62" cy="130" r="3.2"/><circle cx="66" cy="110" r="3.0"/>
+    <!-- 勺柄 3 顆星 -->
+    <circle cx="84" cy="104" r="3.2"/><circle cx="101" cy="100" r="3.2"/><circle cx="117" cy="107" r="3.2"/>
+    <!-- 獅子座軒轅十四 -->
+    <circle cx="103" cy="164" r="3.0" fill="#bae6fd"/>
+    <!-- 大角星（橘色）與角宿一（藍白色） -->
+    <circle cx="156" cy="124" r="4.6" fill="#fb923c"/>
+    <circle cx="186" cy="154" r="4.2" fill="#93c5fd"/>
   </g>
-  <text x="148" y="102" font-size="11" fill="#fdba74">大角</text>
-  <text x="166" y="160" font-size="11" fill="#93c5fd">角宿一</text>
+  <text x="51" y="146" text-anchor="middle" font-size="10.5" fill="#86efac">北斗七星</text>
+  <text x="162" y="114" text-anchor="middle" font-size="11" fill="#fdba74">大角</text>
+  <text x="184" y="169" text-anchor="middle" font-size="11" fill="#93c5fd">角宿一</text>
   <text x="119" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#bbf7d0">北斗七星・獅子座</text>
-  <text x="119" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">順勺柄找「春季大曲線」</text>
+  <text x="119" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">順勺柄向外找「春季大曲線」</text>
 
-  <!-- 夏季卡片 -->
+  <!-- 夏季卡片（面向南方：左東右西） -->
   <rect x="230" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
   <rect x="242" y="56" width="170" height="26" rx="13" fill="#b91c1c"/>
   <text x="327" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">夏季（6～8 月）</text>
-  <!-- 夏季大三角 + 天蠍座 -->
-  <polygon points="266,108 334,98 308,144" fill="#fde047" fill-opacity="0.14" stroke="#fde047" stroke-width="1.8"/>
+  <!-- 夏季大三角：天津四在左上(東北)、織女在右上(西側)、牛郎在下方(偏南) -->
+  <polygon points="274,105 326,110 304,156" fill="#fde047" fill-opacity="0.14" stroke="#fde047" stroke-width="1.8"/>
   <g fill="#fef08a">
-    <circle cx="266" cy="108" r="4.4"/><circle cx="334" cy="98" r="4.2"/><circle cx="308" cy="144" r="4.2"/>
+    <circle cx="274" cy="105" r="4.2"/>
+    <circle cx="326" cy="110" r="4.5"/>
+    <circle cx="304" cy="156" r="4.2"/>
   </g>
-  <text x="242" y="99" font-size="11" fill="#fef08a">織女</text>
-  <text x="342" y="102" font-size="11" fill="#fef08a">天津四</text>
-  <text x="276" y="156" font-size="11" fill="#fef08a">牛郎</text>
-  <!-- 天蠍 S 形 -->
-  <polyline points="374,116 382,126 378,138 386,152 400,156 406,148" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
-  <circle cx="382" cy="126" r="4.2" fill="#ef4444"/>
-  <text x="390" y="128" font-size="11" fill="#fca5a5">心宿二</text>
+  <text x="266" y="96" text-anchor="middle" font-size="11" fill="#fef08a">天津四</text>
+  <text x="336" y="101" text-anchor="middle" font-size="11" fill="#fef08a">織女</text>
+  <text x="280" y="162" text-anchor="middle" font-size="11" fill="#fef08a">牛郎</text>
+  <!-- 天蠍座在右下方（西南低空）：頭爪在右上、心宿二居中、蠍尾向左下彎勾 -->
+  <polyline points="404,116 408,125 404,134" fill="none" stroke="#fca5a5" stroke-width="1.5"/>
+  <polyline points="408,125 394,129 384,140 378,152 368,159 358,156 355,148" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
+  <circle cx="394" cy="129" r="4.2" fill="#ef4444"/>
+  <text x="386" y="114" text-anchor="middle" font-size="11" fill="#fca5a5">心宿二</text>
   <text x="327" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#fecaca">夏季大三角・天蠍座</text>
-  <text x="327" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">南方低空見 S 形天蠍</text>
+  <text x="327" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">面南左東右西・西南低空見天蠍</text>
 
   <!-- 秋季卡片 -->
   <rect x="438" y="46" width="194" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
@@ -64,28 +78,34 @@
   <text x="535" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#fde68a">飛馬四邊形・仙后座</text>
   <text x="535" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">天頂大框、北空見 W</text>
 
-  <!-- 冬季卡片 -->
+  <!-- 冬季卡片（面向南方：左東右西） -->
   <rect x="646" y="46" width="192" height="172" rx="10" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
   <rect x="658" y="56" width="168" height="26" rx="13" fill="#1d4ed8"/>
   <text x="742" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">冬季（12～2 月）</text>
-  <!-- 獵戶座沙漏 + 冬季大三角 -->
-  <polyline points="676,102 718,98 708,128 724,154 680,158 692,128 676,102" fill="none" stroke="#93c5fd" stroke-width="1.8"/>
-  <line x1="692" y1="128" x2="708" y2="128" stroke="#ffffff" stroke-width="2"/>
-  <!-- 冬季大三角虛線 -->
-  <polygon points="718,98 796,118 766,154" fill="#93c5fd" fill-opacity="0.14" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4,3"/>
-  <circle cx="718" cy="98" r="4.5" fill="#fb923c"/>
-  <circle cx="676" cy="102" r="3.4" fill="#fef08a"/>
-  <circle cx="680" cy="158" r="4" fill="#bae6fd"/>
-  <circle cx="724" cy="154" r="3.4" fill="#fef08a"/>
-  <circle cx="692" cy="128" r="3" fill="#ffffff"/>
-  <circle cx="700" cy="128" r="3" fill="#ffffff"/>
-  <circle cx="708" cy="128" r="3" fill="#ffffff"/>
-  <circle cx="766" cy="154" r="5" fill="#e0f2fe"/>
-  <circle cx="796" cy="118" r="3.8" fill="#fef08a"/>
-  <text x="794" y="158" text-anchor="middle" font-size="11" fill="#7dd3fc">天狼星</text>
-  <text x="796" y="109" text-anchor="middle" font-size="11" fill="#fef08a">南河三</text>
+  <!-- 冬季大三角虛線（左側南河三、左下方天狼星、獵戶座左上肩參宿四） -->
+  <polygon points="762,105 686,112 722,157" fill="#93c5fd" fill-opacity="0.14" stroke="#60a5fa" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- 獵戶座沙漏（位於右側西方）：參宿四左上、參宿七右下，腰帶由右上向左下斜指天狼星 -->
+  <polyline points="762,105 804,109 794,126 812,152 768,155 774,135 762,105" fill="none" stroke="#93c5fd" stroke-width="1.8"/>
+  <!-- 腰帶三星與向東南方（左下）延伸指天狼星之虛線 -->
+  <line x1="794" y1="126" x2="774" y2="135" stroke="#ffffff" stroke-width="2"/>
+  <line x1="774" y1="135" x2="726" y2="155" stroke="#7dd3fc" stroke-width="1.3" stroke-dasharray="3,2"/>
+  <!-- 獵戶座主要星點 -->
+  <circle cx="762" cy="105" r="4.5" fill="#fb923c"/>
+  <circle cx="804" cy="109" r="3.2" fill="#fef08a"/>
+  <circle cx="768" cy="155" r="3.2" fill="#fef08a"/>
+  <circle cx="812" cy="152" r="4.2" fill="#bae6fd"/>
+  <circle cx="794" cy="126" r="2.9" fill="#ffffff"/>
+  <circle cx="784" cy="130.5" r="2.9" fill="#ffffff"/>
+  <circle cx="774" cy="135" r="2.9" fill="#ffffff"/>
+  <!-- 天狼星（左側下方）與南河三（左側東方） -->
+  <circle cx="722" cy="157" r="5" fill="#e0f2fe"/>
+  <circle cx="686" cy="112" r="3.8" fill="#fef08a"/>
+  <text x="684" y="100" text-anchor="middle" font-size="11" fill="#fef08a">南河三</text>
+  <text x="760" y="96" text-anchor="middle" font-size="11" fill="#fdba74">參宿四</text>
+  <text x="688" y="161" text-anchor="middle" font-size="11" fill="#7dd3fc">天狼星</text>
+  <text x="808" y="168" text-anchor="middle" font-size="10.5" fill="#bae6fd">參宿七</text>
   <text x="742" y="186" text-anchor="middle" font-size="14" font-weight="700" fill="#bfdbfe">獵戶座・冬季大三角</text>
-  <text x="742" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">腰帶三星指全天最亮星</text>
+  <text x="742" y="206" text-anchor="middle" font-size="12" fill="#cbd5e1">腰帶向東南斜指天狼星</text>
 
   <!-- ==================== 下半部：月相與方位速記 ==================== -->
   <rect x="22" y="230" width="816" height="116" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>

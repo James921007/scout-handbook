@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 300" width="840" height="300" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 316" width="840" height="316" font-family="Noto Sans TC, Microsoft JhengHei, sans-serif">
   <!-- 外框與底色 -->
-  <rect width="840" height="300" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect width="840" height="316" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
   <text x="420" y="34" text-anchor="middle" font-size="20" font-weight="700" fill="#b91c1c">童軍左握（Left Handshake）的雙重含意</text>
 
   <!-- 左側主視覺插圖卡 -->
-  <rect x="20" y="52" width="320" height="228" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
+  <rect x="20" y="52" width="320" height="244" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
   <text x="180" y="78" text-anchor="middle" font-size="14.5" font-weight="700" fill="#dc2626">全世界童軍專屬的左手問候禮</text>
 
   <!-- 愛心與左手交握插圖 -->
-  <g transform="translate(180, 162)">
+  <g transform="translate(180, 170)">
     <!-- 愛心背景 -->
     <path d="M 0,62 C -74,18 -82,-42 -38,-56 C -16,-63 0,-44 0,-32 C 0,-44 16,-63 38,-56 C 82,-42 74,18 0,62 Z" fill="#fee2e2" stroke="#ef4444" stroke-width="2"/>
     <!-- 左方制服袖口與手臂 -->
@@ -26,26 +26,27 @@
     <text x="-114" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#166534">左手</text>
     <text x="114" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1d4ed8">左手</text>
   </g>
-  <rect x="64" y="242" width="232" height="26" rx="13" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
-  <text x="180" y="260" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b91c1c">伸出左手 ／ 以心交心 ／ 彼此信任</text>
+  <rect x="64" y="254" width="232" height="26" rx="13" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.2"/>
+  <text x="180" y="272" text-anchor="middle" font-size="13.5" font-weight="700" fill="#b91c1c">伸出左手 ／ 以心交心 ／ 彼此信任</text>
 
   <!-- 右側雙重含意卡片 1：左手最靠近心臟 -->
-  <rect x="356" y="52" width="464" height="108" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
-  <circle cx="404" cy="106" r="28" fill="#fee2e2" stroke="#ef4444" stroke-width="1.8"/>
+  <rect x="356" y="52" width="464" height="106" rx="10" fill="#ffffff" stroke="#fecaca" stroke-width="1.8"/>
+  <circle cx="404" cy="105" r="28" fill="#fee2e2" stroke="#ef4444" stroke-width="1.8"/>
   <!-- 向量愛心圖示 -->
-  <path d="M 404,120 C 386,108 384,92 394,88 C 400,86 404,92 404,95 C 404,92 408,86 414,88 C 424,92 422,108 404,120 Z" fill="#dc2626"/>
-  <text x="448" y="82" font-size="16" font-weight="700" fill="#b91c1c">含意一：左手最靠近心臟</text>
-  <text x="448" y="109" font-size="14" fill="#334155">人的心臟位於胸腔偏左側，伸出左手相握</text>
-  <text x="448" y="135" font-size="14" fill="#334155">象徵「以心交心」的真誠友誼與互信。</text>
+  <path d="M 404,119 C 386,107 384,91 394,87 C 400,85 404,91 404,94 C 404,91 408,85 414,87 C 424,91 422,107 404,119 Z" fill="#dc2626"/>
+  <text x="448" y="81" font-size="16" font-weight="700" fill="#b91c1c">含意一：左手最靠近心臟</text>
+  <text x="448" y="108" font-size="14" fill="#334155">人的心臟位於胸腔偏左側，伸出左手相握</text>
+  <text x="448" y="134" font-size="14" fill="#334155">象徵「以心交心」的真誠友誼與互信。</text>
 
   <!-- 右側雙重含意卡片 2：阿散蒂族放下盾牌傳說 -->
-  <rect x="356" y="172" width="464" height="108" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="1.8"/>
-  <circle cx="404" cy="226" r="28" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
+  <rect x="356" y="170" width="464" height="126" rx="10" fill="#ffffff" stroke="#fcd34d" stroke-width="1.8"/>
+  <circle cx="404" cy="233" r="28" fill="#fef3c7" stroke="#d97706" stroke-width="1.8"/>
   <!-- 向量盾牌放下圖示 -->
-  <path d="M 404,206 L 418,211 L 418,224 C 418,233 411,240 404,244 C 397,240 390,233 390,224 L 390,211 Z" fill="#f59e0b" stroke="#92400e" stroke-width="1.8"/>
-  <line x1="396" y1="224" x2="412" y2="224" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
-  <line x1="404" y1="216" x2="404" y2="232" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
-  <text x="448" y="202" font-size="16" font-weight="700" fill="#b45309">含意二：阿散蒂族放下盾牌的傳說</text>
-  <text x="448" y="229" font-size="14" fill="#334155">西非阿散蒂族勇士左手持盾，見面放下盾牌</text>
-  <text x="448" y="255" font-size="14" fill="#334155">伸出左手握手，代表毫無防備的勇敢與信任。</text>
+  <path d="M 404,213 L 418,218 L 418,231 C 418,240 411,247 404,251 C 397,247 390,240 390,231 L 390,218 Z" fill="#f59e0b" stroke="#92400e" stroke-width="1.8"/>
+  <line x1="396" y1="231" x2="412" y2="231" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="404" y1="223" x2="404" y2="239" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="448" y="197" font-size="15.5" font-weight="700" fill="#b45309">含意二：阿散蒂族放下盾牌的傳說</text>
+  <text x="448" y="222" font-size="13.5" fill="#334155">相傳西非阿散蒂族勇士左手持盾，見面放下盾牌</text>
+  <text x="448" y="245" font-size="13.5" fill="#334155">伸出左手握手，代表毫無防備的勇敢與信任。</text>
+  <text x="448" y="274" font-size="12" font-weight="600" fill="#92400e">（後世流傳之象徵性傳說，非戰時日記實錄）</text>
 </svg>

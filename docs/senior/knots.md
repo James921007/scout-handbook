@@ -5,27 +5,29 @@
 
 ---
 
-### 1. 鞦韆結（Scaffold Hitch / Bowline on a Bight）
+### 1. 鞦韆結（Scaffold Hitch / 吊板結）
 <figure markdown="span">
-  ![鞦韆結](../assets/images/knots/swing_hitch.jpg)
-  <figcaption>雙圈固定結構示意（Wikimedia Commons）</figcaption>
+  ![鞦韆結步驟圖解](../assets/svg/senior/scaffold-hitch.svg)
+  <figcaption>鞦韆結（Scaffold Hitch / 吊板結）三步驟圖解</figcaption>
 </figure>
 
 - **用途**：將板子或橫木水平懸吊（如鞦韆板、高空工作跳板），受力平衡不翻轉。
 - **打法**：
-  1. 繩索平繞木板兩圈，將右側繩段拉過中間繩段上方再放到左側，翻轉後套在板端下方。
+  1. 繩索平繞木板兩圈，將右側繩段拉過中間繩段上方再放到左側，翻轉後套在板端下方形成十字交叉托底。
   2. 兩股向上拉緊於木板正上方打**稱人結**收尾，確保受力點在板子中軸線。
 
 ---
 
 ### 2. 漁人結（Fisherman's Knot）
 <figure markdown="span">
-  ![漁人結](../assets/images/knots/fishermans.jpg)
-  <figcaption>漁人結（Wikimedia Commons）</figcaption>
+  ![雙漁人結示範](../assets/images/knots/fishermans.jpg)
+  <figcaption>加強版「雙漁人結（Double Fisherman's Knot）」結構示意（每側纏繞兩圈，承重與防滑力更佳；Wikimedia Commons）</figcaption>
 </figure>
 
 - **用途**：連接**兩條細滑、潮濕或同粗細的繩線**（如釣魚線、傘繩、尼龍繩），越拉越緊。
-- **打法**：兩條繩尾相向重疊 → 用甲繩尾包住乙繩打一個單結 → 用乙繩尾包住甲繩打一個單結 → 拉動兩條主繩使兩個單結緊密靠攏。
+- **打法（單漁人結 vs 雙漁人結）**：
+  - **基礎「單漁人結」**：兩條繩尾相向重疊 → 用甲繩尾包住乙繩主幹打一個**單結** → 用乙繩尾包住甲繩主幹打一個**單結** → 拉動兩條主繩使兩個單結緊密靠攏。
+  - **加強版「雙漁人結」（如上圖所示）**：將上述兩側的單結改為各包住對方主繩**纏繞兩圈**再穿出拉緊，承重與防滑力更佳，常用於高強度繩索連接。
 
 ---
 

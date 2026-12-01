@@ -59,9 +59,10 @@
     <rect x="-2" y="-2" width="43" height="61" fill="none" stroke="#16a34a" stroke-width="2" stroke-dasharray="4,2"/>
   </g>
   <rect x="233" y="218" width="170" height="92" rx="7" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.2"/>
-  <text x="318" y="242" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">青天仍在左上方</text>
-  <text x="318" y="268" text-anchor="middle" font-size="13" fill="#334155">不可倒懸或置於右角</text>
-  <text x="318" y="290" text-anchor="middle" font-size="13" fill="#334155">保持平整絕不可觸地</text>
+  <text x="318" y="239" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">青天白日朝上勿倒懸</text>
+  <text x="318" y="261" text-anchor="middle" font-size="12" fill="#334155">置於左上方最符閱讀習慣</text>
+  <text x="318" y="280" text-anchor="middle" font-size="12" fill="#334155">順轉90°則在右上方，重點</text>
+  <text x="318" y="299" text-anchor="middle" font-size="12" fill="#334155">在於莊嚴、平整且不倒置</text>
 
   <!-- 卡片 3：與外國旗並列 -->
   <rect x="426" y="52" width="190" height="270" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6"/>

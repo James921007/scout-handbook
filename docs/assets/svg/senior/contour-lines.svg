@@ -16,49 +16,67 @@
   <text x="64" y="116" text-anchor="end" font-size="11" fill="#64748b">200m</text>
   <text x="64" y="144" text-anchor="end" font-size="11" fill="#64748b">100m</text>
 
-  <!-- 立體雙峰山勢（左陡坡 -> 主峰 300m x=180 -> 鞍部 200m x=290 -> 副峰 260m x=380 -> 右緩坡） -->
-  <path d="M96,166 L124,140 L150,112 L180,82 Q235,118 290,114 Q338,110 380,94 Q454,126 532,166 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- 立體雙峰山勢（左陡坡 100m@114, 200m@144 -> 主峰 300m@180 -> 鞍部 ~180m@290 -> 副峰 260m@380 -> 右緩坡 200m@436, 100m@512） -->
+  <path d="M98,166 L114,140 L144,112 L180,82 Q235,120 290,118 Q338,116 380,95 L436,112 L512,140 L544,166 Z" fill="#bbf7d0" stroke="#15803d" stroke-width="2.4" stroke-linejoin="round"/>
   <!-- 標記主峰、鞍部、副峰、陡坡、緩坡 -->
   <polygon points="180,74 175,83 185,83" fill="#dc2626"/>
   <text x="180" y="70" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">山峰 300m</text>
-  <text x="290" y="106" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">鞍部</text>
+  <text x="290" y="109" text-anchor="middle" font-size="13" font-weight="700" fill="#b45309">鞍部</text>
   <text x="380" y="86" text-anchor="middle" font-size="13" font-weight="700" fill="#15803d">副峰 260m</text>
-  <text x="116" y="116" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">坡陡</text>
-  <text x="488" y="128" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">坡緩</text>
+  <text x="108" y="114" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">坡陡</text>
+  <text x="496" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">坡緩</text>
 
-  <!-- 垂直對應投影虛線 -->
+  <!-- 垂直對應投影虛線（對齊外環 100m 左右邊界、主峰、鞍部、副峰） -->
   <g stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,4">
-    <line x1="180" y1="84" x2="180" y2="258"/>
-    <line x1="290" y1="114" x2="290" y2="258"/>
-    <line x1="380" y1="94" x2="380" y2="258"/>
+    <line x1="114" y1="140" x2="114" y2="258"/>
+    <line x1="180" y1="84" x2="180" y2="246"/>
+    <line x1="290" y1="118" x2="290" y2="246"/>
+    <line x1="380" y1="95" x2="380" y2="246"/>
+    <line x1="512" y1="140" x2="512" y2="258"/>
   </g>
 
   <!-- 平面等高線區（y=184~332） -->
   <text x="36" y="196" font-size="13" font-weight="700" fill="#92400e">▼ 對應等高線平面圖</text>
-  <!-- 100m 外圍大環（左密右疏） -->
-  <path d="M100,258 C100,196 220,194 290,212 C360,194 528,196 528,258 C528,320 360,322 290,304 C220,322 100,320 100,258 Z" fill="#fefce8" stroke="#b45309" stroke-width="2"/>
-  <!-- 150m 中環（腰身明顯內縮呈鞍部） -->
-  <path d="M122,258 C122,208 214,206 290,226 C356,208 486,210 486,258 C486,306 356,308 290,290 C214,310 122,308 122,258 Z" fill="#fef9c3" stroke="#b45309" stroke-width="1.8"/>
-  <!-- 200m 雙峰分開環（鞍部 x=290 位於兩峰間） -->
-  <ellipse cx="192" cy="258" rx="50" ry="36" fill="#fef08a" stroke="#b45309" stroke-width="1.8"/>
-  <ellipse cx="386" cy="258" rx="56" ry="34" fill="#fef08a" stroke="#b45309" stroke-width="1.8"/>
-  <!-- 250m / 300m 內圈 -->
-  <ellipse cx="184" cy="258" rx="28" ry="20" fill="#fde047" stroke="#92400e" stroke-width="1.8"/>
-  <ellipse cx="380" cy="258" rx="26" ry="18" fill="#fde047" stroke="#92400e" stroke-width="1.8"/>
+  <!-- 100m 外圍大環（左邊界 x=114，右邊界 x=512，左密右疏） -->
+  <path d="M114,258 C114,196 220,194 290,214 C360,194 512,196 512,258 C512,320 360,322 290,302 C220,322 114,320 114,258 Z" fill="#fefce8" stroke="#b45309" stroke-width="2"/>
+  <!-- 150m 中環（左邊界 x=129，右邊界 x=474，腰身內縮呈鞍部） -->
+  <path d="M129,258 C129,208 214,206 290,228 C356,208 474,210 474,258 C474,306 356,308 290,288 C214,310 129,308 129,258 Z" fill="#fef9c3" stroke="#b45309" stroke-width="1.8"/>
+  <!-- 200m 雙峰分開環（左 144..228，右 336..436，鞍部 x=290 位於兩峰間） -->
+  <ellipse cx="186" cy="258" rx="42" ry="35" fill="#fef08a" stroke="#b45309" stroke-width="1.8"/>
+  <ellipse cx="386" cy="258" rx="50" ry="34" fill="#fef08a" stroke="#b45309" stroke-width="1.8"/>
+  <!-- 250m 內圈（對齊主峰 x=180 與副峰 x=380） -->
+  <ellipse cx="180" cy="258" rx="22" ry="19" fill="#fde047" stroke="#92400e" stroke-width="1.8"/>
+  <ellipse cx="380" cy="258" rx="23" ry="18" fill="#fde047" stroke="#92400e" stroke-width="1.8"/>
   <!-- 三角點與標高 -->
-  <polygon points="184,244 179,253 189,253" fill="#dc2626"/>
-  <text x="184" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">300</text>
-  <text x="380" y="262" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">260</text>
+  <polygon points="180,244 175,253 185,253" fill="#dc2626"/>
+  <text x="180" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#991b1b">300</text>
+  <text x="380" y="261" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">260</text>
   <!-- 鞍部標註 -->
-  <rect x="266" y="246" width="48" height="22" rx="6" fill="#ffffff" stroke="#d97706"/>
-  <text x="290" y="261" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">鞍部</text>
+  <rect x="266" y="247" width="48" height="22" rx="6" fill="#ffffff" stroke="#d97706"/>
+  <text x="290" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">鞍部</text>
+
+  <!-- 各閉合環高程數值標示（100m、150m、200m、250m） -->
+  <g font-size="10.5" font-weight="700" fill="#78350f" text-anchor="middle">
+    <!-- 250m 標註於副峰 250m 內環下緣 -->
+    <rect x="362" y="270" width="36" height="14" rx="4" fill="#fef9c3" stroke="#b45309" stroke-width="0.9"/>
+    <text x="380" y="281">250m</text>
+    <!-- 200m 標註於副峰 200m 環右緣 -->
+    <rect x="416" y="256" width="36" height="14" rx="4" fill="#fefce8" stroke="#b45309" stroke-width="0.9"/>
+    <text x="434" y="267">200m</text>
+    <!-- 150m 標註於 150m 環右緣 -->
+    <rect x="456" y="238" width="36" height="14" rx="4" fill="#fefce8" stroke="#b45309" stroke-width="0.9"/>
+    <text x="474" y="249">150m</text>
+    <!-- 100m 標註於 100m 外環右緣 -->
+    <rect x="494" y="220" width="36" height="14" rx="4" fill="#ffffff" stroke="#b45309" stroke-width="0.9"/>
+    <text x="512" y="231">100m</text>
+  </g>
 
   <!-- 密陡疏緩標註 -->
-  <rect x="34" y="308" width="114" height="24" rx="12" fill="#fef2f2" stroke="#fca5a5"/>
-  <text x="91" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">等高線密＝坡陡</text>
+  <rect x="34" y="314" width="114" height="22" rx="11" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="91" y="329" text-anchor="middle" font-size="12" font-weight="700" fill="#b91c1c">等高線密＝坡陡</text>
 
-  <rect x="430" y="308" width="128" height="24" rx="12" fill="#f0f9ff" stroke="#7dd3fc"/>
-  <text x="494" y="324" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">等高線疏＝坡緩</text>
+  <rect x="434" y="314" width="128" height="22" rx="11" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="498" y="329" text-anchor="middle" font-size="12" font-weight="700" fill="#0369a1">等高線疏＝坡緩</text>
 
   <!-- ==================== 右側面板：山脊 vs 山谷 V 字口訣 ==================== -->
   <rect x="588" y="48" width="232" height="296" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>

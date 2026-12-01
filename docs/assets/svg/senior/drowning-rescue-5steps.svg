@@ -35,17 +35,19 @@
   <rect x="199" y="57" width="128" height="28" rx="14" fill="#ea580c"/>
   <text x="263" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2. 叫</text>
 
-  <!-- 插圖區：手機撥打 119/118 -->
+  <!-- 插圖區：手機撥打 119/118/112 -->
   <rect x="197" y="93" width="132" height="86" rx="8" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.2"/>
   <!-- 手機機身 -->
-  <rect x="233" y="101" width="60" height="72" rx="9" fill="#1e293b" stroke="#0f172a" stroke-width="1.8"/>
-  <rect x="239" y="109" width="48" height="50" rx="4" fill="#ffffff"/>
-  <circle cx="263" cy="166" r="3" fill="#94a3b8"/>
-  <!-- 螢幕顯示 119 / 118 -->
-  <rect x="242" y="113" width="42" height="19" rx="3" fill="#dc2626"/>
-  <text x="263" y="127" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">119</text>
-  <rect x="242" y="136" width="42" height="18" rx="3" fill="#0284c7"/>
-  <text x="263" y="149" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">118</text>
+  <rect x="233" y="99" width="60" height="75" rx="9" fill="#1e293b" stroke="#0f172a" stroke-width="1.8"/>
+  <rect x="239" y="105" width="48" height="58" rx="4" fill="#ffffff"/>
+  <circle cx="263" cy="168.5" r="2.8" fill="#94a3b8"/>
+  <!-- 螢幕顯示 119 / 118 / 112 -->
+  <rect x="242" y="108" width="42" height="16" rx="3" fill="#dc2626"/>
+  <text x="263" y="120" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">119</text>
+  <rect x="242" y="126" width="42" height="16" rx="3" fill="#0284c7"/>
+  <text x="263" y="138" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">118</text>
+  <rect x="242" y="144" width="42" height="16" rx="3" fill="#ea580c"/>
+  <text x="263" y="156" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ffffff">112</text>
   <!-- 通訊波紋 -->
   <path d="M224,116 Q216,128 224,140" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
   <path d="M302,116 Q310,128 302,140" fill="none" stroke="#ea580c" stroke-width="2.2" stroke-linecap="round"/>
@@ -53,9 +55,9 @@
   <path d="M310,110 Q320,128 310,146" fill="none" stroke="#f97316" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
 
   <!-- 文字說明 -->
-  <text x="263" y="202" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">撥打 119／118</text>
-  <text x="263" y="222" text-anchor="middle" font-size="12" fill="#334155">消防 119、海巡 118</text>
-  <text x="263" y="240" text-anchor="middle" font-size="11.5" fill="#64748b">冷靜通報精確地點</text>
+  <text x="263" y="202" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">撥打 119／118／112</text>
+  <text x="263" y="222" text-anchor="middle" font-size="11.5" fill="#334155">消防119、海巡118、110</text>
+  <text x="263" y="240" text-anchor="middle" font-size="10.8" fill="#64748b">無訊號／無SIM卡可撥112</text>
 
   <!-- 箭頭 2->3 -->
   <polygon points="342,144 352,150 342,156" fill="#64748b"/>
