@@ -4,6 +4,9 @@
     1. 能打繩頭結：**單結、8 字結、簡易繩頭結**。
     2. 能打下列各繩結，並能說出它的用途：**平結、接繩結、雙套結、稱人結、雙半結、縮短結、活索結、雀頭結**。
 
+!!! tip "3D 互動繩結動畫（本機小規模實驗版）"
+    本頁已為 **6 種初級繩結（單結、8 字結、平結、雙套結、稱人結、活索結）** 加入可 360° 旋轉、逐步慢動作播放的 3D 物理繩結動畫。點擊各繩結下方的「▶ 展開 3D 互動繩結動畫」即可載入（同時僅啟用 1 個 3D 視窗以節省效能），亦可直接開啟 [6 種初級繩結 3D 獨立實驗室](../assets/knots3d/index.html){ target="_blank" } 一次切換體驗。
+
 ---
 
 ## 一、繩頭結（3 種）
@@ -13,6 +16,14 @@
   ![單結](../assets/images/knots/overhand.jpg)
   <figcaption>單結（Wikimedia Commons）</figcaption>
 </figure>
+
+<div class="knot3d-box" data-knot="overhand" data-title="單結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 單結逐步打法動畫（可拖曳旋轉、切換步驟與 0.5× 慢動作）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
 
 - **用途**：最基礎的防滑止結，防止繩頭脫散或滑過孔洞。
 - **打法**：將繩頭繞成一個圈，再將繩端由圈內穿出拉緊。
@@ -25,6 +36,14 @@
   ![8字結](../assets/images/knots/figure8.jpg)
   <figcaption>8 字結（Wikimedia Commons）</figcaption>
 </figure>
+
+<div class="knot3d-box" data-knot="figure-eight" data-title="8 字結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 8 字結逐步打法動畫（可拖曳旋轉、切換步驟與 0.5× 慢動作）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
 
 - **用途**：止結效果比單結更佳、體積更大，且受力後較容易解開，常用於攀登與滑輪止擋。
 - **打法**：將繩頭繞成圈 → 繩端再繞過主繩後方 → 由原圈穿出拉緊，呈現數字「8」字形。
@@ -53,6 +72,14 @@
   <figcaption>平結雙色結構圖（Wikimedia Commons）</figcaption>
 </figure>
 
+<div class="knot3d-box" data-knot="square-knot" data-title="平結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 平結雙色繩逐步打法動畫（可拖曳旋轉、切換步驟與 0.5× 慢動作）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
+
 - **用途**：連接**兩條粗細、材質相同**的繩索，也是三角巾急救包紮的標準收尾結（平整不壓迫傷口）。
 - **口訣**：**「右壓左、下穿過；左壓右、下穿過」**（兩條繩尾須朝同側平貼）。
 - **提醒**：不可用於連接粗細不同的繩子或承受重載，否則容易滑脫；切勿打成「死結（奶奶結）」。
@@ -79,6 +106,14 @@
   <figcaption>雙套結（Wikimedia Commons）</figcaption>
 </figure>
 
+<div class="knot3d-box" data-knot="clove-hitch" data-title="雙套結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 雙套結繞桿逐步打法動畫（含 3D 橫桿模型、可拖曳旋轉）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
+
 - **用途**：將繩索快速固定在木樁、營柱上，為斥堠工程（方回結、十字結）的起結與收尾結。
 - **打法**：繩子繞柱一圈 → 交叉壓過主繩再繞一圈 → 將繩尾由第二圈下方穿出拉緊（形成一斜槓壓住兩平行線）。
 
@@ -89,6 +124,14 @@
   ![稱人結](../assets/images/knots/bowline.jpg)
   <figcaption>稱人結（Wikimedia Commons）</figcaption>
 </figure>
+
+<div class="knot3d-box" data-knot="bowline" data-title="稱人結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 稱人結（兔子洞口訣）逐步打法動畫（可 360° 旋轉觀察穿法）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
 
 - **用途**：繩結之王！形成一個**不會越拉越緊**的固定大繩圈，常用於緊急救生套腰、繫船與拉重物。
 - **經典口訣**：「先挖一個兔子洞（主繩折小圈），兔子從洞裡鑽出來（繩頭由下往上穿），繞過大樹後面（繞過主繩後方），再鑽回洞裡（由上往下穿回小圈）」，最後拉緊。
@@ -124,6 +167,14 @@
   <figcaption>活索結（Wikimedia Commons）</figcaption>
 </figure>
 
+<div class="knot3d-box" data-knot="slip-knot" data-title="活索結">
+  <div class="knot3d-bar">
+    <span class="knot3d-meta"><span class="knot3d-pill">3D 互動實驗</span> 活索結逐步打法動畫（可拖曳旋轉、切換步驟與 0.5× 慢動作）</span>
+    <button type="button" class="knot3d-toggle" aria-expanded="false" data-open-label="▶ 展開 3D 互動繩結動畫">▶ 展開 3D 互動繩結動畫</button>
+  </div>
+  <div class="knot3d-stage" hidden></div>
+</div>
+
 - **用途**：形成可自由縮小與快速解開的活圈，常用於臨時套物或營地快解固定。
 - **打法**：先折出一個繩圈，將工作端折成對折（繩耳）穿入圈中拉緊，拉動短端即可瞬間解開。
 
@@ -141,3 +192,4 @@
 ## 參考資料
 - 中華民國童軍總會《中華民國童軍進程合格標準》
 - 繩結實拍與結構圖：Wikimedia Commons（CC BY / CC BY-SA / Public Domain）
+- 3D 互動物理繩結引擎：改編自 [Knots Made Easy](https://github.com/behnamazimi/knots)（© 2026 Behnam Azimi，MIT License）
