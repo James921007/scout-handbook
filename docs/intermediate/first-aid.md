@@ -275,5 +275,7 @@
 ## 參考資料
 
 - 衛生福利部「民眾版心肺復甦術（CPR）暨 AED 教學指引」：[https://tw-aed.mohw.gov.tw/](https://tw-aed.mohw.gov.tw/)
-- 中華民國紅十字會（2023）。《急救員訓練教材》。
-- American Heart Association (AHA) Hands-Only CPR Guidelines：[https://cpr.heart.org/](https://cpr.heart.org/)
+- American Heart Association (AHA) & American Red Cross (2024). *2024 Guidelines for First Aid* (*Circulation*, 2024：止血法實證優先順序、休克抬腳無外傷條件、鼻出血指引)。
+- American Heart Association (2025). *2025 AHA Guidelines for CPR and Emergency Cardiovascular Care*（[cpr.heart.org](https://cpr.heart.org/)：民眾版壓胸與嬰兒按壓指引）。
+- 衛生福利部國民健康署／台灣高血壓學會：正常血壓標準（`<120 / <80 mmHg`）與生命徵象衛教資料。
+- 中華民國紅十字會：《急救員訓練教材》。

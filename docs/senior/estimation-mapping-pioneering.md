@@ -204,6 +204,7 @@
 - **比例縮放**：建議採 **1 : 10 或 1 : 20**（例：實際 3 公尺營柱，1 : 15 模型即用 20 公分竹筷）。
 
 ## 參考資料
-- 中華民國童軍總會《中華民國童軍進程合格標準》
-- 內政部國土測繪中心：台灣經建版地形圖圖例與等高線判讀指南
-- 斥堠工程照片：Wikimedia Commons
+- 中華民國童軍總會：《中華民國童軍進程合格標準》（民國 110 年 2 月 21 日修正版）。
+- NOAA National Centers for Environmental Information (NCEI)：*World Magnetic Model 2025 (WMM2025)* 台灣地區磁偏角數據（[ncei.noaa.gov](https://www.ncei.noaa.gov/products/world-magnetic-model)）。
+- 內政部國土測繪中心：台灣經建版地形圖圖例與等高線判讀指南。
+- 斥堠工程照片：Wikimedia Commons。

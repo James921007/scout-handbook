@@ -501,6 +501,10 @@
 ## 參考資料
 
 - 中華民國童軍總會：《中華民國童軍、行義童軍訓練進程合格標準》（民國 110 年 2 月 21 日修正版）。
-- 衛生福利部：《民眾版心肺復甦術參考指引》（叫叫壓電 CPR+AED）。
-- 衛生福利部疾病管制署：台灣六大毒蛇抗蛇毒血清與恙蟲病防治宣導手冊。
+- American Heart Association (AHA) & American Red Cross (2024). *2024 Guidelines for First Aid*（休克無外傷限制、鼻出血與出血處置指引）。
+- American Heart Association (2025). *2025 AHA Guidelines for CPR and ECC*（[cpr.heart.org](https://cpr.heart.org/)：成人／兒童異物梗塞「5 拍背＋5 腹推」循環與 1 歲以下嬰兒處置規範）。
+- 衛生福利部：《民眾版心肺復甦術參考指引》（叫叫壓電 CPR+AED，[tw-aed.mohw.gov.tw](https://tw-aed.mohw.gov.tw/)）與燒燙傷「沖、脫、泡、蓋、送」原則。
+- 衛生福利部疾病管制署（CDC）：台灣六大毒蛇四種抗蛇毒血清與「五要五不」、恙蟲病（*Orientia tsutsugamushi*）與第四類法定傳染病 SFTS 防治指引（[cdc.gov.tw](https://www.cdc.gov.tw/)）。
+- 衛生福利部食品藥物管理署（TFDA）與農業部林業試驗所（TFRI，2023）：姑婆芋（非盾狀葉）、食用芋頭與千年芋官方辨識澄清與綠褶菇毒蕈宣導。
+- 農業部林業及自然保育署與臨床野外醫學指引：山林螞蝗安全移除（禁止滴酒精／食鹽防產氣單胞桿菌反吐）、咬人貓（禁塗姑婆芋汁液）與虎頭蜂防範。
 - 中華民國紅十字會：《急救員訓練教材》。

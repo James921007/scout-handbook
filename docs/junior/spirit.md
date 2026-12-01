@@ -156,6 +156,11 @@
 
 ### 2. 中華民國童軍的歷史里程碑
 
+<figure markdown="span">
+  ![中華民國童軍總會會旗](../assets/images/official/roc_scout_flag.jpg)
+  <figcaption>中華民國童軍總會會旗（圖片來源：中華民國童軍總會官網 scout.org.tw）</figcaption>
+</figure>
+
 <div class="timeline" markdown>
 
 <div class="timeline-item" markdown>
@@ -206,11 +211,11 @@
 ### 1. 中華民國童軍徽的意義
 
 <figure markdown="span">
-  ![中華民國童軍徽六大部位意義標示圖解](../assets/svg/junior/scout-emblem-meaning.svg)
-  <figcaption>圖 1：中華民國童軍徽六大部位意涵標示圖</figcaption>
+  ![中華民國童軍徽官方標準圖](../assets/images/official/roc_scout_emblem.png)
+  <figcaption>圖 1：中華民國童軍徽官方標準圖（圖片來源：中華民國童軍總會官網 scout.org.tw）</figcaption>
 </figure>
 
-中華民國童軍徽融合了世界童軍百合花徽與我國文化精神：
+中華民國童軍徽融合了世界童軍百合花徽與我國文化精神（注意：外圍加上圓形白繩與平結的是「世界童軍徽」，中華民國童軍徽並無外圍繩圈）：
 
 1. **三瓣百合花（Fleur-de-lis）**：源於古代羅盤指北針，象徵童軍「指明正確方向、不偏離正道」；三片花瓣代表**童軍諾言的三件事**。
 2. **青天白日國徽**：位於中央，代表**中華民國**，象徵光明正大、博愛與奉獻的精神。
@@ -220,6 +225,17 @@
 6. **日行一善繩結**：捲帶下方垂掛一個**八字結（俗稱「日行一善」結）**，提醒童軍每天都要「**日行一善**」。
 
 ### 2. 童軍制服的榮譽表徵與標準佩戴法
+
+<div class="photo-grid" markdown>
+<figure markdown="span">
+  ![中華民國童軍標準制服實拍](../assets/images/official/roc_uniform_1.jpg)
+  <figcaption>官方童軍標準制服實拍（來源：中華民國童軍總會官網 scout.org.tw）</figcaption>
+</figure>
+<figure markdown="span">
+  ![世界童軍徽 WOSM 官方標準圖](../assets/images/official/wosm_emblem.png)
+  <figcaption>左胸口袋上方佩戴之「世界童軍徽」（來源：WOSM 2024 官方標準徽章）</figcaption>
+</figure>
+</div>
 
 <figure markdown="span">
   ![童軍制服正面標準佩戴位置示意圖](../assets/svg/junior/scout-uniform-badges.svg)
@@ -346,6 +362,8 @@
 
 ## 參考資料
 
-1. 中華民國童軍總會，《童軍諾言、規律、銘言》標準文本：[https://www.scout.org.tw](https://www.scout.org.tw)
-2. 中華民國童軍總會，《中華民國童軍歷史與服裝規範》。
-3. 中華民國總統府官方網站（正副總統簡介）：[https://www.president.gov.tw](https://www.president.gov.tw)
+1. 中華民國童軍總會官網：[童軍徽](https://www.scout.org.tw/autopage/70/464)、[諾言、規律、銘言](https://www.scout.org.tw/autopage/70/468)、[會旗](https://www.scout.org.tw/autopage/70/469)、[制服](https://www.scout.org.tw/autopage/70/470)（含官方童軍徽、會旗與童軍標準制服圖片授權引用）。
+2. World Organization of the Scout Movement (WOSM)：2024 官方世界童軍徽（Wikimedia Commons `File:WOSM_2024.svg`）與國際童軍歷史檔案（[scout.org](https://www.scout.org/)）。
+3. 國家教育研究院《臺灣大百科／教育大辭書》：「中華民國童軍節」歷史沿革（1926 年淵源與 1935 年議決）。
+4. Scouting Milestones / Pine Tree Web：*The Left Handshake* 與貝登堡 1895–1896 年阿散蒂戰役（*The Downfall of Prempeh*）歷史考據。
+5. 中華民國總統府官方網站（正副總統簡介，查證基準：2026 年 11 月）：[https://www.president.gov.tw](https://www.president.gov.tw)

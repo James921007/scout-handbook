@@ -244,6 +244,19 @@ figcaption {
   border-radius: 6px;
 }
 
+/* 官方徽章與制服實拍於網格中維持完整比例不裁切 */
+.photo-grid figure img[src*="official/"],
+figure img[src*="official/"] {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 0.35rem;
+}
+
+.photo-grid figure img[src*="official/"] {
+  height: 220px;
+  max-height: 220px;
+}
+
 /* 表格可橫向捲動且美觀 */
 .md-typeset table:not([class]) th {
   background-color: rgba(46, 107, 62, 0.1);

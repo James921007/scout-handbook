@@ -185,6 +185,11 @@
 
 #### 1. 世界童軍運動組織（WOSM）
 
+<figure markdown="span">
+  ![世界童軍運動組織 WOSM 2024 官方徽章](../assets/images/official/wosm_emblem.png)
+  <figcaption>世界童軍徽（WOSM 2024 官方標準徽章，外圍環繞繩圈與平結象徵全球童軍團結；來源：WOSM / Wikimedia Commons）</figcaption>
+</figure>
+
 - **全名**：World Organization of the Scout Movement（簡稱 **WOSM**，對外品牌稱 **World Scouting**），**1920 年設立國際童軍局、1922 年確立國際組織架構**（起源自 1907 年貝登堡於英國白浪島舉辦的首次實驗露營）。
 - **規模**：目前共有 **176 個會員國／國家童軍組織（NSOs）**，全球活躍青少年與成人志工**約 6,000 萬人**（中華民國童軍總會以 *Scouts of China* 名義於 **1937 年正式加入，為亞太區重要會員國之一**）。
 - **三大核心機構**：
@@ -227,6 +232,7 @@
 
 ## 參考資料
 
-- 中華民國童軍總會：《中華民國童軍、行義童軍訓練進程合格標準》（民國 110 年 2 月 21 日修正版）。
-- World Organization of the Scout Movement (WOSM) 官方網站：[scout.org](https://www.scout.org/)（會員國統計、總部架構、2023 年歐亞區整併公告與 2027 波蘭世界童軍大露營資訊）。
-- World Association of Girl Guides and Girl Scouts (WAGGGS) 官方網站：[wagggs.org](https://www.wagggs.org/)。
+- 中華民國童軍總會：《中華民國童軍、行義童軍訓練進程合格標準》（民國 110 年 2 月 21 日修正版）與[總會沿革](https://www.scout.org.tw/)（1937 年正式加入 WOSM）。
+- World Organization of the Scout Movement (WOSM) 官方網站：[scout.org](https://www.scout.org/)（1920/1922 創立史、176 會員國與約 6,000 萬人統計、2023 年 10 月 1 日歐亞區整併生效公告、2024 世界童軍徽與 2027 波蘭格但斯克世界童軍大露營資訊）。
+- World Association of Girl Guides and Girl Scouts (WAGGGS) 官方網站：[wagggs.org](https://www.wagggs.org/)（153 個會員組織與五大世界女童軍中心）。
+- Scouting Milestones / Pine Tree Web：童軍左握（*The Left Handshake*）起源傳說與史料考據。
