@@ -80,6 +80,10 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
 
+extra_javascript:
+  - javascripts/knots3d-embed.js
+  - javascripts/knot-video.js
+
 nav:
   - 首頁: index.md
   - 初級童軍:
