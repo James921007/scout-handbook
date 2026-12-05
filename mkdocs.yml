@@ -82,6 +82,7 @@ extra_css:
 
 extra_javascript:
   - javascripts/knots3d-embed.js
+  - javascripts/knot-video.js
 
 nav:
   - 首頁: index.md
